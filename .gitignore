@@ -1,0 +1,6 @@
+models/
+__pycache__/
+test/
+kaggle_out/
+series/*/out/
+series/*/bg_pollinations/
