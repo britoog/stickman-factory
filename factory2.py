@@ -1,0 +1,1104 @@
+"""Stickman factory v2 - flat vector cartoon style.
+
+Usage: python3 factory2.py series/water-war 1 [--fps 30] [--preview] [--workers 4]
+
+Everything is drawn by code (no GPU needed):
+  narration (Kokoro, CPU) -> lip-sync envelope from the voice track ->
+  frames (code-drawn illustrated backgrounds + vector characters with
+  talking mouths, blinking eyes, brows + effects + camera + crossfades +
+  karaoke captions, name tags, title card) -> ffmpeg (parallel segments).
+"""
+import argparse, json, math, os, pathlib, random, subprocess, sys
+from multiprocessing import Pool
+
+import numpy as np
+import soundfile as sf
+from PIL import Image, ImageDraw, ImageFont
+
+W, H = 1080, 1920
+ROOT = pathlib.Path(__file__).parent
+FONTS = ROOT / "fonts"
+
+
+def _font(name, fallback):
+    p = FONTS / name
+    return str(p if p.exists() else fallback)
+
+
+FONT = _font("Inter-ExtraBold.otf", "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf")
+MONO = _font("JetBrainsMono-ExtraBold.ttf", "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf")
+SS = 2          # supersampling for characters
+K = 1.5         # background cache resolution factor (keeps camera zooms crisp)
+UNIT = 1.15     # pixels per character unit at s=1
+YELLOW = (255, 210, 63)
+_fonts = {}
+
+
+def font(path, size):
+    key = (path, int(size))
+    if key not in _fonts:
+        _fonts[key] = ImageFont.truetype(path, int(size))
+    return _fonts[key]
+
+
+# ---------------------------------------------------------------- helpers
+def ease(t):
+    t = max(0.0, min(1.0, t))
+    return t * t * (3 - 2 * t)
+
+
+def back_out(t):
+    t = max(0.0, min(1.0, t))
+    c = 1.9
+    return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
+
+
+def lerp(a, b, t):
+    return a + (b - a) * t
+
+
+def rgb(c):
+    if isinstance(c, tuple):
+        return c[:3]
+    c = c.lstrip("#")
+    return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def shade(c, f):
+    r, g, b = rgb(c)
+    if f < 1:
+        return (int(r * f), int(g * f), int(b * f))
+    return tuple(int(v + (255 - v) * (f - 1)) for v in (r, g, b))
+
+
+def mix(a, b, t):
+    a, b = rgb(a), rgb(b)
+    return tuple(int(lerp(a[i], b[i], t)) for i in range(3))
+
+
+# ---------------------------------------------------------------- narration
+def narrate(series, part, workdir):
+    from factory import narrate as _n
+    return _n(series, part, workdir)
+
+
+def mouth_envelope(wav, fps, n):
+    audio, sr = sf.read(str(wav))
+    if audio.ndim > 1:
+        audio = audio.mean(1)
+    hop = sr / fps
+    env = np.zeros(n)
+    for i in range(n):
+        a = int(i * hop - hop * 0.6)
+        b = int(i * hop + hop * 0.6)
+        seg = audio[max(0, a):max(0, b)]
+        env[i] = math.sqrt(float(np.mean(seg ** 2))) if len(seg) else 0
+    voiced = env[env > 0.01]
+    ref = np.percentile(voiced, 90) if len(voiced) else 1
+    o = np.clip((env / ref - 0.12) / 0.75, 0, 1)
+    # cartoon feel: update mouth at 15 fps and quantize to 4 shapes
+    step = max(1, fps // 15)
+    for i in range(0, n, step):
+        o[i:i + step] = o[i]
+    return np.round(o * 3) / 3
+
+
+# ---------------------------------------------------------------- items
+def draw_item(d, item, hx, hy, u, t, anim):
+    """Held item at hand (character facing right). Returns nozzle tip."""
+    def R(x0, y0, x1, y1, r, fill, ow=4):
+        d.rounded_rectangle([hx + x0 * u, hy + y0 * u, hx + x1 * u, hy + y1 * u], r * u,
+                            fill=fill, outline=shade(fill, 0.6), width=max(1, int(ow * u)))
+
+    def E(x0, y0, x1, y1, fill, ow=4):
+        d.ellipse([hx + x0 * u, hy + y0 * u, hx + x1 * u, hy + y1 * u], fill=fill,
+                  outline=shade(fill, 0.6), width=max(1, int(ow * u)))
+
+    if item == "pistol":
+        R(-10, -22, 75, 4, 10, (255, 122, 26))
+        R(-6, 0, 16, 36, 6, (255, 122, 26))
+        E(14, -54, 50, -18, (64, 170, 255))
+        d.ellipse([hx + 22 * u, hy - 48 * u, hx + 32 * u, hy - 38 * u], fill=(220, 240, 255))
+        return (hx + 76 * u, hy - 9 * u)
+    if item == "cannon":
+        pump = math.sin(t * 12) * 20 if anim == "pump" else 0
+        E(-80, -125, 30, -30, (120, 210, 255))
+        d.ellipse([hx - 60 * u, hy - 110 * u, hx - 30 * u, hy - 80 * u], fill=(225, 245, 255))
+        R(-70, -42, 160, 12, 18, (40, 110, 255))
+        R(158, -32, 196, 2, 8, (255, 204, 0))
+        R(20 + pump, 8, 115 + pump, 34, 10, (255, 122, 26))
+        d.line([hx - 50 * u, hy - 15 * u, hx + 140 * u, hy - 15 * u], fill=(110, 170, 255), width=int(6 * u))
+        return (hx + 198 * u, hy - 15 * u)
+    if item == "hose":
+        d.line([hx, hy, hx + 40 * u, hy + 70 * u, hx + 10 * u, hy + 190 * u], fill=(40, 160, 70), width=int(18 * u), joint="curve")
+        R(-8, -18, 62, 10, 8, (255, 212, 0))
+        return (hx + 64 * u, hy - 4 * u)
+    if item == "balloon":
+        E(-12, -88, 64, 0, (255, 79, 163))
+        d.ellipse([hx + 2 * u, hy - 76 * u, hx + 18 * u, hy - 56 * u], fill=(255, 190, 220))
+        return (hx + 26 * u, hy - 44 * u)
+    if item == "bucket":
+        fill = (170, 182, 196)
+        d.polygon([(hx - 22 * u, hy - 72 * u), (hx + 82 * u, hy - 72 * u), (hx + 66 * u, hy + 22 * u), (hx - 6 * u, hy + 22 * u)],
+                  fill=fill, outline=shade(fill, 0.6), width=int(4 * u))
+        E(-22, -84, 82, -60, (80, 180, 255))
+        return (hx + 30 * u, hy - 72 * u)
+    if item == "phone":
+        R(-8, -70, 40, 10, 8, (40, 40, 48))
+        d.rectangle([hx - 2 * u, hy - 62 * u, hx + 34 * u, hy - 2 * u], fill=(110, 200, 255))
+        return (hx + 16 * u, hy - 30 * u)
+    return (hx, hy)
+
+
+# ---------------------------------------------------------------- characters
+def render_char(spec, c, t, st, mouth_open, z, pop):
+    """Draw a flat vector character. Returns (layer, feet anchor, item tip, head top), all in layer px."""
+    s = c.get("s", 1.0) * UNIT * z * pop
+    u = s * SS
+    kid = spec.get("build") == "kid"
+    th = 165 if kid else 225                     # torso height
+    lw, lh = int(760 * u), int(900 * u)
+    img = Image.new("RGBA", (lw, lh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    ox, oy = lw / 2, lh - 40 * u
+    anim = c.get("anim", "idle")
+    phase = (sum(map(ord, c["id"])) % 97) / 13.0
+    skin = rgb(spec.get("skin", "#f1c27d"))
+    skin_d = shade(skin, 0.8)
+    shirt = rgb(spec.get("shirt", "#f5c518"))
+    pants = rgb(spec.get("pants", "#3b4a6b"))
+    hair_c = rgb(spec.get("hair_color", "#3a2a1a"))
+
+    def P(x, y):
+        return (ox + x * u, oy + y * u)
+
+    def box(x0, y0, x1, y1):
+        return [ox + x0 * u, oy + y0 * u, ox + x1 * u, oy + y1 * u]
+
+    def ow(w=5):
+        return max(1, int(w * u))
+
+    # ---- body motion
+    breathe = math.sin((t + phase) * 2 * math.pi * 0.5) * 3
+    bob, step = 0.0, 0.0
+    if anim == "walk":
+        step = math.sin(t * 2 * math.pi * 2.0)
+        bob = -abs(step) * 10
+    if anim == "jump":
+        bob = -abs(math.sin(t * 2 * math.pi * 1.6)) * 60
+    talk_nod = -mouth_open * 5
+
+    # ---- legs + shoes
+    leg_top = -125 + bob
+    for side in (-1, 1):
+        lift = max(0, step * side) * 22
+        x0 = 18 if side > 0 else -62
+        d.rounded_rectangle(box(x0, leg_top, x0 + 44, -22 - lift), 16 * u, fill=pants, outline=shade(pants, 0.65), width=ow())
+        d.ellipse(box(x0 - 14 + (8 if side > 0 else -2), -40 - lift, x0 + 58 + (8 if side > 0 else -2), -2 - lift),
+                  fill=(55, 50, 60), outline=(30, 28, 34), width=ow(4))
+
+    # ---- torso
+    top = -125 - th + bob - breathe
+    body = box(-100, top, 100, -100 + bob)
+    d.rounded_rectangle(body, 70 * u, fill=shade(shirt, 0.82))
+    d.rounded_rectangle(box(-100, top, 62, -100 + bob), 70 * u, fill=shirt)
+    if spec.get("belt"):
+        bc = rgb(spec["belt"])
+        d.rectangle(box(-98, -150 + bob, 98, -128 + bob), fill=bc)
+    if spec.get("stripe"):
+        sc_ = rgb(spec["stripe"])
+        d.rectangle(box(-99, top + th * 0.42, 99, top + th * 0.42 + 26), fill=sc_)
+    d.rounded_rectangle(body, 70 * u, outline=shade(shirt, 0.6), width=ow())
+
+    # ---- arms
+    pose = c.get("pose", "down")
+    sway = math.sin((t + phase) * 2 * math.pi * 0.7) * 5
+    sh_y = top + 48
+    shR, shL = (84, sh_y), (-84, sh_y)
+    wob = math.sin(t * 16) * 12 if anim == "shake" else sway
+    talk_gest = mouth_open * 8
+    if pose == "up":
+        ra, la = 155 + wob, -155 - wob
+    elif pose == "open":
+        ra, la = 62 + wob * 0.5 + talk_gest, -62 - wob * 0.5 - talk_gest
+    elif pose == "hold":
+        ra, la = 92 + sway * 0.3, 40
+    elif pose == "point":
+        ra, la = 112, -12 - sway
+    elif pose == "hips":
+        ra, la = 35, -35
+    elif pose == "face":          # facepalm
+        ra, la = 175, -14 - sway
+    else:
+        ra, la = 14 + sway + talk_gest * 0.5, -14 - sway - talk_gest * 0.5
+    arm_len = 140 if kid else 160
+
+    def limb(o, L, a):
+        r = math.radians(a)
+        return (o[0] + math.sin(r) * L, o[1] + math.cos(r) * L)
+
+    hR = limb(shR, arm_len, ra)
+    if pose == "face":
+        hR = (14, top - 150)
+    if pose == "hold":
+        hL = limb(shR, arm_len * 0.55, la) if c.get("item") != "cannon" else (hR[0] + 40, hR[1] + 6)
+        hL = (hL[0] - 30, hL[1])
+    else:
+        hL = limb(shL, arm_len, la)
+    if pose == "hips":
+        hR, hL = (112, sh_y + 110), (-112, sh_y + 110)
+
+    def arm(a, b):
+        d.line([P(*a), P(*b)], fill=shirt, width=int(46 * u))
+        for p in (a, b):
+            d.ellipse(box(p[0] - 23, p[1] - 23, p[0] + 23, p[1] + 23), fill=shirt)
+
+    def hand(p):
+        d.ellipse(box(p[0] - 24, p[1] - 24, p[0] + 24, p[1] + 24), fill=skin, outline=skin_d, width=ow(4))
+
+    tip = None
+    item = c.get("item")
+    arm(shL if pose != "hold" else (shL[0] + 20, shL[1]), hL)
+    hand(hL)
+
+    # ---- head
+    hr_x, hr_y = (150, 140) if not kid else (140, 132)
+    hc = (0, top - 112 + talk_nod)
+    look = c.get("look", 0.55 if c.get("face", "right") == "right" else 0.55)
+    lx = look
+    if c.get("hair") or spec.get("hair") == "bun":
+        pass
+    hair = spec.get("hair", "none")
+    if hair == "bun":
+        d.ellipse(box(-55, hc[1] - hr_y - 70, 55, hc[1] - hr_y + 30), fill=hair_c, outline=shade(hair_c, 0.7), width=ow())
+    if hair == "long":
+        d.rounded_rectangle(box(-hr_x - 14, hc[1] - hr_y * 0.6, hr_x + 14, hc[1] + hr_y + 60), 60 * u, fill=hair_c)
+    for side in (-1, 1):  # ears
+        ex = side * (hr_x - 6)
+        d.ellipse(box(ex - 26, hc[1] - 10, ex + 26, hc[1] + 40), fill=skin, outline=skin_d, width=ow(4))
+    d.ellipse(box(-hr_x, hc[1] - hr_y, hr_x, hc[1] + hr_y), fill=skin, outline=skin_d, width=ow())
+    if spec.get("beard"):
+        bc = rgb(spec["beard"])
+        d.chord(box(-hr_x + 6, hc[1] - hr_y * 0.6, hr_x - 6, hc[1] + hr_y + 18), 15, 165, fill=bc)
+    if spec.get("blush", True):
+        for side in (-1, 1):
+            bx = side * 85 + lx * 10
+            d.ellipse(box(bx - 26, hc[1] + 40, bx + 26, hc[1] + 62), fill=mix(skin, (255, 120, 120), 0.35))
+
+    # hair on top
+    hcol_o = shade(hair_c, 0.7)
+    def cap_shape(bb, a0, a1, fill, outline):
+        d.chord(bb, a0, a1, fill=fill)
+        d.arc(bb, a0, a1, fill=outline, width=ow())
+
+    if hair == "bowl":
+        cap_shape(box(-hr_x - 8, hc[1] - hr_y - 16, hr_x + 8, hc[1] + hr_y * 0.35), 178, 362, hair_c, hcol_o)
+        for i in range(5):  # fringe
+            fx0 = -hr_x + 40 + i * 52 + lx * 10
+            d.chord(box(fx0 - 36, hc[1] - hr_y * 0.62, fx0 + 36, hc[1] - hr_y * 0.28), 0, 180, fill=hair_c)
+    elif hair == "spiky":
+        pts = []
+        for i in range(13):
+            a = math.pi + i * math.pi / 12
+            r = (hr_x * 1.18) if i % 2 else hr_x * 0.96
+            pts.append(P(math.cos(a) * r, hc[1] - 20 + math.sin(a) * r * 0.95))
+        d.polygon(pts, fill=hair_c, outline=hcol_o, width=ow(4))
+    elif hair in ("bun", "short"):
+        cap_shape(box(-hr_x - 4, hc[1] - hr_y - 8, hr_x + 4, hc[1] + hr_y * 0.2), 185, 355, hair_c, hcol_o)
+    elif hair == "long":
+        cap_shape(box(-hr_x - 10, hc[1] - hr_y - 14, hr_x + 10, hc[1] + hr_y * 0.4), 180, 360, hair_c, hcol_o)
+    elif hair == "cap":
+        cc = rgb(spec.get("cap", "#e74c3c"))
+        cap_shape(box(-hr_x - 4, hc[1] - hr_y - 14, hr_x + 4, hc[1] + hr_y * 0.25), 180, 360, cc, shade(cc, 0.6))
+        d.rounded_rectangle(box(20, hc[1] - 52, hr_x + 70, hc[1] - 26), 12 * u, fill=shade(cc, 0.85), outline=shade(cc, 0.6), width=ow(4))
+
+    # ---- face
+    expr = c.get("expr", "normal")
+    fxo = lx * 14
+    ey = hc[1] + 2
+    exs = (-52 + fxo, 52 + fxo)
+    blink = ((t + phase) % 3.6) < 0.13 and expr not in ("happy", "shock")
+    ew, eh = (30, 36) if expr in ("wide", "shock") else (25, 31)
+    brow_c = hair_c if hair not in ("none", "cap") else shade(skin, 0.45)
+    if spec.get("hair") == "bun":
+        brow_c = shade(hair_c, 0.6)
+    glasses = spec.get("glasses")
+    for i, ex in enumerate(exs):
+        side = -1 if i == 0 else 1
+        if expr == "happy":
+            d.arc(box(ex - 26, ey - 14, ex + 26, ey + 26), 200, 340, fill=(45, 30, 25), width=ow(8))
+            continue
+        if blink:
+            d.arc(box(ex - 26, ey - 18, ex + 26, ey + 16), 20, 160, fill=(45, 30, 25), width=ow(7))
+            continue
+        d.ellipse(box(ex - ew, ey - eh, ex + ew, ey + eh), fill="white", outline=(60, 45, 40), width=ow(3))
+        pr = 15 if expr not in ("shock",) else 11
+        px, py = ex + lx * 9, ey + 4
+        d.ellipse(box(px - pr, py - pr, px + pr, py + pr), fill=(40, 26, 20))
+        d.ellipse(box(px - 9, py - 11, px - 1, py - 3), fill="white")
+        if expr == "smug" or (expr == "angry"):
+            # heavy lid
+            if expr == "smug":
+                d.chord(box(ex - ew - 3, ey - eh - 3, ex + ew + 3, ey + eh + 3), 180, 360, fill=skin)
+                d.line([P(ex - ew, ey), P(ex + ew, ey)], fill=(60, 45, 40), width=ow(5))
+            else:
+                inner = ex - side * ew
+                outer = ex + side * ew
+                d.polygon([P(inner - side * 4, ey - 2), P(outer + side * 4, ey - eh - 6), P(inner - side * 4, ey - eh - 8)], fill=skin)
+        if expr == "sad":
+            outer = ex + side * ew
+            d.polygon([P(outer + side * 4, ey - 4), P(ex - side * ew, ey - eh - 6), P(outer + side * 4, ey - eh - 8)], fill=skin)
+    if glasses == "sun":
+        for ex in exs:
+            d.rounded_rectangle(box(ex - 40, ey - 26, ex + 40, ey + 26), 16 * u, fill=(25, 25, 32))
+            d.line([P(ex - 22, ey - 14), P(ex - 6, ey - 20)], fill=(120, 120, 140), width=ow(5))
+        d.line([P(exs[0] + 36, ey - 10), P(exs[1] - 36, ey - 10)], fill=(25, 25, 32), width=ow(8))
+    elif glasses == "round":
+        for ex in exs:
+            d.ellipse(box(ex - 36, ey - 36, ex + 36, ey + 36), outline=(70, 50, 40), width=ow(5))
+        d.line([P(exs[0] + 36, ey - 4), P(exs[1] - 36, ey - 4)], fill=(70, 50, 40), width=ow(5))
+    # brows
+    by = ey - eh - 22 - (12 if expr in ("wide", "shock") else 0)
+    for i, ex in enumerate(exs):
+        side = -1 if i == 0 else 1
+        if expr == "angry":
+            a, b = (ex - side * 28, by + 14), (ex + side * 26, by - 8)
+        elif expr == "sad":
+            a, b = (ex - side * 28, by - 10), (ex + side * 26, by + 8)
+        elif expr == "smug" and side == 1:
+            a, b = (ex - 26, by - 10), (ex + 26, by - 16)
+        else:
+            a, b = (ex - 26, by), (ex + 26, by - 4)
+        d.line([P(*a), P(*b)], fill=brow_c, width=ow(11))
+        for p in (a, b):
+            d.ellipse(box(p[0] - 5.5, p[1] - 5.5, p[0] + 5.5, p[1] + 5.5), fill=brow_c)
+    # nose
+    d.ellipse(box(fxo - 12 + lx * 6, ey + 38, fxo + 12 + lx * 6, ey + 56), fill=skin_d)
+    # mouth
+    mx, my = fxo + lx * 6, ey + 86
+    lip = (90, 40, 40) if not spec.get("beard") else (70, 30, 30)
+    if mouth_open > 0.05:
+        mw = 30 + 10 * mouth_open + (8 if expr == "happy" else 0)
+        mh = 8 + 34 * mouth_open
+        d.ellipse(box(mx - mw, my - mh * 0.45, mx + mw, my + mh), fill=(95, 30, 40), outline=lip, width=ow(4))
+        if mouth_open > 0.4:
+            d.chord(box(mx - mw * 0.75, my - mh * 0.4, mx + mw * 0.75, my + mh * 0.35), 180, 360, fill="white")
+        d.chord(box(mx - mw * 0.6, my + mh * 0.2, mx + mw * 0.6, my + mh * 1.05), 180, 360, fill=(235, 110, 120))
+    elif expr == "shock":
+        d.ellipse(box(mx - 18, my - 14, mx + 18, my + 34), fill=(95, 30, 40), outline=lip, width=ow(4))
+    elif expr == "happy":
+        d.chord(box(mx - 42, my - 30, mx + 42, my + 34), 0, 180, fill=(95, 30, 40), outline=lip, width=ow(4))
+        d.chord(box(mx - 34, my - 2, mx + 34, my + 14), 0, 180, fill="white")
+    elif expr == "smug":
+        d.arc(box(mx - 34, my - 34, mx + 30, my + 8), 25, 115, fill=lip, width=ow(7))
+    elif expr == "sad":
+        d.arc(box(mx - 26, my + 2, mx + 26, my + 34), 205, 335, fill=lip, width=ow(7))
+    elif expr == "angry":
+        d.rounded_rectangle(box(mx - 28, my - 2, mx + 28, my + 20), 8 * u, fill="white", outline=lip, width=ow(4))
+        d.line([P(mx - 26, my + 9), P(mx + 26, my + 9)], fill=lip, width=ow(3))
+    elif expr == "wide":
+        d.ellipse(box(mx - 12, my - 4, mx + 12, my + 16), fill=(95, 30, 40))
+    else:
+        d.arc(box(mx - 26, my - 22, mx + 26, my + 10), 25, 155, fill=lip, width=ow(7))
+
+    # ---- front arm + item
+    arm(shR, hR)
+    if item:
+        tip = draw_item(d, item, *P(*hR), u, t, anim)
+    hand(hR)
+    if pose == "hold" and item == "cannon":
+        hand(hL)
+
+    # ---- extras
+    if c.get("sweat"):
+        sx, sy = -hr_x * 0.8, hc[1] - hr_y * 0.4 + (t * 50) % 30
+        d.polygon([P(sx, sy - 30), P(sx - 15, sy + 4), P(sx + 15, sy + 4)], fill=(140, 210, 255))
+        d.ellipse(box(sx - 15, sy - 8, sx + 15, sy + 20), fill=(140, 210, 255))
+    if c.get("wet"):
+        rnd = random.Random(c["id"])
+        for _ in range(12):
+            px = rnd.uniform(-130, 130)
+            py = rnd.uniform(hc[1] - hr_y, -60) + (t * 140 + rnd.uniform(0, 300)) % 70
+            d.ellipse(box(px - 7, py - 11, px + 7, py + 9), fill=(150, 215, 255, 230))
+            d.ellipse(box(px - 3, py - 7, px + 1, py - 3), fill=(235, 248, 255, 230))
+
+    img = img.reduce(SS)
+    anchor = (ox / SS, oy / SS)
+    head_top = (ox / SS, (oy + (hc[1] - hr_y - 30) * u) / SS)
+    chin = (oy + (hc[1] + hr_y) * u) / SS
+    tip = (tip[0] / SS, tip[1] / SS) if tip else None
+    if c.get("face", "right") == "left":
+        img = img.transpose(Image.FLIP_LEFT_RIGHT)
+        anchor = (img.width - anchor[0], anchor[1])
+        head_top = (img.width - head_top[0], head_top[1])
+        tip = (img.width - tip[0], tip[1]) if tip else None
+    return img, anchor, tip, head_top, chin
+
+
+# ---------------------------------------------------------------- backgrounds
+SKIES = {
+    "day": ((96, 180, 245), (205, 236, 255), (255, 244, 200)),
+    "sunset": ((120, 92, 170), (250, 170, 130), (255, 220, 150)),
+    "night": ((22, 30, 62), (58, 72, 120), (230, 230, 255)),
+}
+
+
+class BG:
+    """Static illustrated background drawn once at K x resolution in world coords (W x H)."""
+
+    def __init__(self, name, mood="day", seed=0):
+        self.name, self.mood = name, mood
+        self.img = Image.new("RGB", (int(W * K), int(H * K)))
+        self.d = ImageDraw.Draw(self.img)
+        self.rnd = random.Random(f"{name}{seed}")
+        self.sun = None
+        getattr(self, "bg_" + name, self.bg_yard)()
+        self.img = self.img.convert("RGBA")
+
+    # coordinate helpers (world px -> cache px)
+    def B(self, x0, y0, x1, y1):
+        return [x0 * K, y0 * K, x1 * K, y1 * K]
+
+    def poly(self, pts, fill, outline=None, w=0):
+        self.d.polygon([(x * K, y * K) for x, y in pts], fill=fill, outline=outline, width=int(w * K))
+
+    def rr(self, x0, y0, x1, y1, r, fill, outline=None, w=0):
+        self.d.rounded_rectangle(self.B(x0, y0, x1, y1), r * K, fill=fill, outline=outline, width=int(w * K))
+
+    def ell(self, x0, y0, x1, y1, fill, outline=None, w=0):
+        self.d.ellipse(self.B(x0, y0, x1, y1), fill=fill, outline=outline, width=int(w * K))
+
+    # building blocks
+    def sky(self, horizon):
+        top, bot, sun = SKIES[self.mood]
+        hh = int(horizon * K)
+        for y in range(hh):
+            self.d.line([(0, y), (self.img.width, y)], fill=mix(top, bot, (y / hh) ** 1.3))
+        sx, sy = (790, 330) if self.mood != "sunset" else (700, horizon - 140)
+        self.sun = (sx, sy)
+        for r, a in ((260, 0.10), (190, 0.18), (130, 0.3)):
+            self.ell(sx - r, sy - r, sx + r, sy + r, mix(bot if self.mood != "night" else top, sun, a))
+        self.ell(sx - 85, sy - 85, sx + 85, sy + 85, sun)
+        if self.mood == "night":
+            for _ in range(60):
+                x, y = self.rnd.uniform(0, W), self.rnd.uniform(0, horizon * 0.8)
+                self.ell(x - 3, y - 3, x + 3, y + 3, (255, 255, 230))
+        for _ in range(3):
+            self.cloud(self.rnd.uniform(60, W - 60), self.rnd.uniform(140, horizon * 0.55), self.rnd.uniform(0.7, 1.2))
+
+    def cloud(self, x, y, s):
+        base = (255, 255, 255) if self.mood == "day" else (255, 225, 215) if self.mood == "sunset" else (80, 92, 140)
+        sh = shade(base, 0.9)
+        for dx, dy, r in ((-70, 10, 50), (-20, -20, 65), (45, -5, 55), (90, 15, 40)):
+            self.ell(x + (dx - r) * s, y + (dy - r + 10) * s, x + (dx + r) * s, y + (dy + r + 10) * s, sh)
+        for dx, dy, r in ((-70, 10, 50), (-20, -20, 65), (45, -5, 55), (90, 15, 40)):
+            self.ell(x + (dx - r) * s, y + (dy - r) * s, x + (dx + r) * s, y + (dy + r) * s, base)
+        self.rr(x - 120 * s, y + 10 * s, x + 130 * s, y + 55 * s, 22 * s, base)
+
+    def hills(self, horizon):
+        g1, g2 = (110, 175, 95), (80, 150, 80)
+        if self.mood == "sunset":
+            g1, g2 = (150, 130, 140), (120, 105, 125)
+        if self.mood == "night":
+            g1, g2 = (40, 60, 70), (30, 46, 58)
+        for i in range(6):
+            x = i * 220 - 40 + self.rnd.uniform(-30, 30)
+            r = self.rnd.uniform(150, 230)
+            self.ell(x - r, horizon - r * 0.55, x + r, horizon + r, g1)
+        for i in range(9):
+            x = i * 140 + self.rnd.uniform(-20, 20)
+            r = self.rnd.uniform(70, 110)
+            self.ell(x - r, horizon - r * 0.8, x + r, horizon + r, g2)
+
+    def lawn(self, y0, y1=H):
+        base = {"day": (120, 195, 90), "sunset": (140, 165, 90), "night": (50, 80, 60)}[self.mood]
+        self.d.rectangle(self.B(0, y0, W, y1), fill=base)
+        for i in range(10):  # mowed stripes in perspective
+            xa = -400 + i * 200
+            xb = -900 + i * 330
+            if i % 2:
+                self.poly([(xa, y0), (xa + 100, y0), (xb + 165, y1), (xb, y1)], shade(base, 1.08))
+        dark = shade(base, 0.78)
+        for _ in range(140):
+            x, y = self.rnd.uniform(0, W), self.rnd.uniform(y0 + 20, y1)
+            s = 0.6 + (y - y0) / (y1 - y0) * 0.9
+            self.poly([(x - 8 * s, y), (x - 3 * s, y - 20 * s), (x, y)], dark)
+            self.poly([(x, y), (x + 4 * s, y - 26 * s), (x + 8 * s, y)], dark)
+        for _ in range(16):
+            x, y = self.rnd.uniform(0, W), self.rnd.uniform(y0 + 40, y1)
+            c = self.rnd.choice([(255, 255, 255), (255, 220, 80), (255, 140, 180)])
+            self.ell(x - 7, y - 7, x + 7, y + 7, c)
+
+    def tree(self, x, y, s=1.0):
+        trunk = (125, 85, 55)
+        self.rr(x - 26 * s, y - 330 * s, x + 26 * s, y, 12 * s, trunk, shade(trunk, 0.7), 4)
+        g = (70, 150, 75) if self.mood == "day" else (85, 120, 90) if self.mood == "sunset" else (35, 60, 55)
+        for dx, dy, r in ((-90, -360, 110), (80, -380, 115), (0, -470, 140), (-40, -300, 90), (60, -290, 95)):
+            self.ell(x + (dx - r) * s, y + (dy - r) * s, x + (dx + r) * s, y + (dy + r) * s, shade(g, 0.85))
+        for dx, dy, r in ((-80, -380, 95), (70, -400, 100), (-5, -490, 120)):
+            self.ell(x + (dx - r) * s, y + (dy - r) * s, x + (dx + r) * s, y + (dy + r) * s, g)
+
+    def bush(self, x, y, s=1.0):
+        g = (60, 140, 70) if self.mood != "night" else (30, 55, 50)
+        for dx, r in ((-60, 55), (0, 75), (60, 55)):
+            self.ell(x + (dx - r) * s, y - (r * 1.6) * s, x + (dx + r) * s, y + 10 * s, g)
+
+    def house(self, x0, y1, w, h, wall, roof, door=True):
+        self.rr(x0, y1 - h, x0 + w, y1, 6, wall, shade(wall, 0.7), 4)
+        for yy in range(int(y1 - h + 30), int(y1), 34):
+            self.d.line([(x0 * K, yy * K), ((x0 + w) * K, yy * K)], fill=shade(wall, 0.92), width=int(3 * K))
+        self.poly([(x0 - 40, y1 - h + 4), (x0 + w / 2, y1 - h - h * 0.55), (x0 + w + 40, y1 - h + 4)], roof, shade(roof, 0.65), 4)
+        ww = w * 0.22
+        for wx in (x0 + w * 0.15, x0 + w * 0.63):
+            self.rr(wx, y1 - h * 0.78, wx + ww, y1 - h * 0.45, 6, (255, 236, 170) if self.mood == "night" else (170, 215, 245), (255, 255, 255), 6)
+        if door:
+            self.rr(x0 + w * 0.42, y1 - h * 0.48, x0 + w * 0.58, y1, 6, shade(roof, 0.8), shade(roof, 0.55), 4)
+
+    def fence(self, y0, y1, color=(205, 150, 95)):
+        dark = shade(color, 0.72)
+        self.rr(-10, y0 + (y1 - y0) * 0.22, W + 10, y0 + (y1 - y0) * 0.32, 4, dark)
+        self.rr(-10, y0 + (y1 - y0) * 0.68, W + 10, y0 + (y1 - y0) * 0.78, 4, dark)
+        x = -20
+        while x < W + 20:
+            pw = 74
+            self.poly([(x, y1), (x, y0 + 30), (x + pw / 2, y0), (x + pw, y0 + 30), (x + pw, y1)], color, dark, 4)
+            self.d.line([((x + 18) * K, (y0 + 60) * K), ((x + 18) * K, (y1 - 20) * K)], fill=shade(color, 1.12), width=int(5 * K))
+            x += pw + 10
+
+    # scenes
+    def bg_fence(self):
+        hz = 1000
+        self.sky(hz)
+        self.hills(hz)
+        self.house(620, 1010, 380, 300, (245, 225, 190), (200, 80, 70))
+        self.tree(140, 1030, 0.9)
+        self.fence(820, 1240)
+        self.lawn(1240)
+
+    def bg_yard(self):
+        hz = 1050
+        self.sky(hz)
+        self.hills(hz)
+        self.house(-120, 1260, 520, 520, (120, 170, 225), (90, 95, 120))
+        self.tree(880, 1270, 1.0)
+        self.lawn(1240)
+        self.bush(520, 1265, 0.9)
+        self.d.rectangle(self.B(0, 1240, W, 1252), fill=(150, 120, 90))
+        self.ell(860, 1290, 960, 1340, (60, 150, 80), (40, 110, 60), 6)  # hose reel
+        self.ell(890, 1305, 930, 1325, (40, 110, 60))
+
+    def bg_sprinklers(self):
+        self.bg_yard()
+        for x, y in ((120, 1700), (540, 1760), (960, 1700), (330, 1580), (760, 1580)):
+            self.rr(x - 14, y - 26, x + 14, y, 5, (90, 90, 100), (50, 50, 60), 3)
+
+    def bg_porch(self):
+        wall = (236, 220, 186)
+        self.d.rectangle(self.B(0, 0, W, 1380), fill=wall)
+        for y in range(40, 1380, 46):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=shade(wall, 0.9), width=int(4 * K))
+        door = (40, 120, 130)
+        self.rr(120, 560, 470, 1385, 10, door, shade(door, 0.6), 8)
+        self.rr(170, 620, 420, 860, 14, (175, 220, 240), (255, 255, 255), 10)
+        for y in (930, 1130):
+            self.rr(170, y, 420, y + 160, 10, shade(door, 0.9), shade(door, 0.7), 5)
+        self.ell(420, 980, 450, 1010, (230, 190, 80))
+        self.rr(620, 520, 1000, 960, 10, (175, 220, 240), (255, 255, 255), 14)
+        self.d.line([(810 * K, 520 * K), (810 * K, 960 * K)], fill=(255, 255, 255), width=int(10 * K))
+        self.rr(600, 500, 680, 980, 10, (200, 90, 90))   # curtains
+        self.rr(940, 500, 1020, 980, 10, (200, 90, 90))
+        self.ell(520, 520, 570, 600, (255, 230, 150), (180, 150, 90), 4)  # lamp
+        floor = (180, 125, 80)
+        self.d.rectangle(self.B(0, 1380, W, H), fill=floor)
+        y = 1380
+        gap = 40
+        while y < H:
+            self.d.line([(0, y * K), (W * K, y * K)], fill=shade(floor, 0.8), width=int(4 * K))
+            y += gap
+            gap *= 1.12
+        self.rr(160, 1395, 430, 1440, 10, (190, 70, 60))  # mat
+        pot = (200, 110, 70)
+        self.poly([(840, 1270), (980, 1270), (960, 1400), (860, 1400)], pot, shade(pot, 0.7), 4)
+        self.bush(910, 1280, 0.8)
+
+    def bg_street(self):
+        hz = 1100
+        self.sky(hz)
+        self.hills(hz)
+        cols = [((240, 200, 160), (170, 70, 60)), ((190, 220, 240), (70, 90, 130)), ((250, 235, 170), (160, 100, 60)),
+                ((210, 240, 200), (80, 120, 90)), ((245, 205, 215), (150, 80, 110))]
+        for i, (wall, roof) in enumerate(cols):
+            self.house(-60 + i * 235, 1180, 200, 170, wall, roof)
+        self.d.rectangle(self.B(0, 1180, W, 1250), fill=(120, 190, 95))
+        self.d.rectangle(self.B(0, 1250, W, 1380), fill=(205, 205, 210))
+        for x in range(0, W, 120):
+            self.d.line([(x * K, 1250 * K), (x * K, 1380 * K)], fill=(175, 175, 182), width=int(4 * K))
+        self.d.rectangle(self.B(0, 1380, W, 1410), fill=(160, 160, 168))
+        self.d.rectangle(self.B(0, 1410, W, H), fill=(80, 82, 92))
+        for x in range(-40, W, 220):
+            self.rr(x, 1640, x + 130, 1660, 8, (250, 210, 70))
+        self.rr(900, 1100, 916, 1260, 4, (90, 90, 100))  # mailbox
+        self.rr(860, 1060, 960, 1110, 20, (60, 110, 200), (40, 70, 140), 4)
+
+    def bg_window(self):
+        wall = (246, 226, 196)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        for x in range(0, W, 90):
+            self.d.rectangle(self.B(x, 0, x + 40, 1450), fill=shade(wall, 0.97))
+        # window with outside view
+        wx0, wy0, wx1, wy1 = 90, 260, 640, 960
+        top, bot, sun = SKIES[self.mood]
+        for y in range(wy0, wy1):
+            self.d.line([(wx0 * K, y * K), (wx1 * K, y * K)], fill=mix(top, bot, (y - wy0) / (wy1 - wy0)))
+        self.ell(470, 330, 580, 440, sun)
+        self.ell(wx0 - 60, 800, wx0 + 260, 1060, (90, 165, 85))
+        self.ell(wx0 + 200, 820, wx1 + 80, 1080, (110, 180, 95))
+        self.d.rectangle(self.B(wx0, wy0, wx1, wy1), outline=(255, 255, 255), width=int(22 * K))
+        self.d.line([((wx0 + wx1) / 2 * K, wy0 * K), ((wx0 + wx1) / 2 * K, wy1 * K)], fill=(255, 255, 255), width=int(14 * K))
+        self.d.line([(wx0 * K, (wy0 + wy1) / 2 * K), (wx1 * K, (wy0 + wy1) / 2 * K)], fill=(255, 255, 255), width=int(14 * K))
+        self.rr(wx0 - 30, wy1, wx1 + 30, wy1 + 30, 8, (235, 235, 240))
+        # shelf + frames
+        self.rr(720, 520, 1020, 545, 6, (170, 120, 80))
+        for i, c in enumerate([(230, 90, 80), (80, 140, 220), (250, 200, 70)]):
+            self.rr(740 + i * 90, 400 + (i % 2) * 20, 810 + i * 90, 520, 6, c, shade(c, 0.7), 4)
+        self.rr(760, 640, 980, 820, 8, (255, 255, 255), (170, 120, 80), 12)
+        self.ell(830, 690, 910, 770, (250, 180, 80))
+        # floor + desk
+        floor = (200, 150, 105)
+        self.d.rectangle(self.B(0, 1450, W, H), fill=floor)
+        for y in (1520, 1610, 1720, 1850):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=shade(floor, 0.85), width=int(4 * K))
+        desk = (150, 100, 65)
+        self.rr(560, 1260, 1100, 1300, 10, desk, shade(desk, 0.7), 4)
+        self.rr(600, 1300, 630, 1480, 6, shade(desk, 0.8))
+        self.rr(1040, 1300, 1070, 1480, 6, shade(desk, 0.8))
+        self.poly([(700, 1258), (980, 1258), (1000, 1272), (680, 1272)], (70, 70, 80))
+        self.rr(720, 1080, 960, 1258, 10, (45, 45, 55))
+        self.rr(734, 1094, 946, 1244, 6, (120, 205, 255))
+        self.rr(780, 1140, 900, 1180, 10, (255, 210, 63))
+
+
+_bg_cache = {}
+
+
+def get_bg(name, mood):
+    key = (name, mood)
+    if key not in _bg_cache:
+        _bg_cache[key] = BG(name, mood)
+    return _bg_cache[key]
+
+
+# ---------------------------------------------------------------- effects (screen space)
+def droplet(d, x, y, r, a=235):
+    d.ellipse([x - r, y - r * 1.2, x + r, y + r], fill=(140, 210, 255, a))
+    d.ellipse([x - r * 0.45, y - r * 0.8, x - r * 0.05, y - r * 0.35], fill=(240, 250, 255, a))
+
+
+def bubble(d, x, y, r, a=230):
+    d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, a), outline=(200, 230, 250, a), width=3)
+
+
+def fx_spray(d, p0, p1, t, z):
+    if not p0 or not p1:
+        return
+    for i in range(30):
+        u = ((t * 1.8) + i / 30) % 1.0
+        x = lerp(p0[0], p1[0], u)
+        y = lerp(p0[1], p1[1], u) - math.sin(u * math.pi) * 110 * z
+        droplet(d, x + random.uniform(-5, 5), y + random.uniform(-5, 5), (8 + 5 * (1 - u)) * z)
+    if t > 0.25:
+        for _ in range(9):
+            ang = random.uniform(-math.pi, 0)
+            r = random.uniform(10, 70) * z
+            bubble(d, p1[0] + math.cos(ang) * r, p1[1] + math.sin(ang) * r, random.uniform(6, 16) * z)
+
+
+def fx_dud(d, p0, t, z):
+    if not p0:
+        return
+    for i in range(3):
+        u = ((t * 0.9) + i / 3) % 1.0
+        droplet(d, p0[0] + 4, p0[1] + u * 140 * z, 7 * z, int(255 * (1 - u)))
+    if t < 0.6:  # puff
+        for k in range(6):
+            a = k * math.pi / 3 + t
+            r = (20 + t * 80) * z
+            bubble(d, p0[0] + math.cos(a) * r, p0[1] + math.sin(a) * r, (14 - t * 10) * z, int(200 * (1 - t / 0.6)))
+
+
+def fx_sprinklers(d, t, to_screen, z):
+    for k, (sx, sy) in enumerate([(120, 1690), (540, 1750), (960, 1690), (330, 1570), (760, 1570)]):
+        ang0 = math.sin(t * 2.2 + k) * 1.0
+        for i in range(22):
+            u = ((t * 1.4) + i / 22) % 1.0
+            x = sx + math.sin(ang0) * u * 600
+            y = sy - math.sin(u * math.pi) * 700 * (0.8 + 0.2 * math.cos(k))
+            px, py = to_screen(x, y)
+            droplet(d, px, py, (8 + 4 * u) * z, int(240 * (1 - u * 0.5)))
+
+
+def fx_box(d, e, to_screen, z):
+    bx, by = to_screen(e.get("x", 0.35) * W, e.get("y", 0.88) * H)
+    s = e.get("s", 1.0) * z
+    c = (200, 150, 95)
+    d.polygon([(bx - 170 * s, by), (bx + 170 * s, by), (bx + 170 * s, by - 230 * s), (bx - 170 * s, by - 230 * s)], fill=c, outline=shade(c, 0.65), width=int(5 * s))
+    d.polygon([(bx - 170 * s, by - 230 * s), (bx + 170 * s, by - 230 * s), (bx + 125 * s, by - 295 * s), (bx - 125 * s, by - 295 * s)], fill=shade(c, 1.15), outline=shade(c, 0.65), width=int(5 * s))
+    d.rectangle([bx - 26 * s, by - 295 * s, bx + 26 * s, by], fill=(232, 212, 170))
+    f = font(FONT, 30 * s)
+    d.rounded_rectangle([bx - 150 * s, by - 170 * s, bx + 150 * s, by - 110 * s], 10 * s, fill=(40, 110, 255))
+    tw = d.textlength("MEGA SOAKER 9000", font=f)
+    d.text((bx - tw / 2, by - 158 * s), "MEGA SOAKER 9000", font=f, fill="white")
+
+
+def fx_rain(d, t):
+    rnd = random.Random(7)
+    for _ in range(90):
+        x, y0, sp = rnd.uniform(-100, W), rnd.uniform(0, H), rnd.uniform(1400, 2000)
+        y = (y0 + t * sp) % (H + 200) - 100
+        d.line([(x, y), (x + 12, y + 46)], fill=(220, 235, 255, 120), width=3)
+
+
+def sun_rays(d, sx, sy, t, z, alpha=26):
+    n = 14
+    rot = t * 0.12
+    R = 2600
+    for i in range(n):
+        a0 = rot + i * 2 * math.pi / n
+        a1 = a0 + math.pi / n * 0.55
+        d.polygon([(sx, sy), (sx + math.cos(a0) * R, sy + math.sin(a0) * R), (sx + math.cos(a1) * R, sy + math.sin(a1) * R)],
+                  fill=(255, 250, 225, alpha))
+
+
+# ---------------------------------------------------------------- overlays
+def draw_caption(img, words, cur, t_in, faces=()):
+    """Karaoke caption: group of words, current word yellow, earlier words white."""
+    if not words:
+        return
+    words = [w.upper() for w in words]
+    f = font(FONT, 80)
+    d = ImageDraw.Draw(img)
+    space = d.textlength(" ", font=f)
+    lines, line, lw_ = [], [], 0
+    for i, w in enumerate(words):
+        wl = d.textlength(w, font=f)
+        if line and lw_ + space + wl > 900:
+            lines.append((line, lw_))
+            line, lw_ = [], 0
+        line.append((i, w, wl))
+        lw_ += (space if lw_ else 0) + wl
+    lines.append((line, lw_))
+    band = len(lines) * 98
+    def overlap(y):
+        return sum(max(0, min(y + band, fb) - max(y, ft)) for ft, fb in faces)
+    cands = [1430 - band / 2] + [fb + 25 for _, fb in faces] + [ft - 25 - band for ft, _ in faces] + [1690 - band]
+    cands = [c for c in cands if 300 <= c and c + band <= 1690]
+    y = min(cands, key=lambda c: (overlap(c), abs(c - (1430 - band / 2))))
+    for line, lw_ in lines:
+        x = (W - lw_) / 2
+        for i, w, wl in line:
+            col = YELLOW if i == cur else (255, 255, 255)
+            dy = -6 * (1 - ease(t_in / 0.1)) if i == cur else 0
+            d.text((x + 4, y + 7 + dy), w, font=f, fill=(0, 0, 0, 120), stroke_width=9, stroke_fill=(0, 0, 0, 120))
+            d.text((x, y + dy), w, font=f, fill=col, stroke_width=9, stroke_fill=(12, 12, 16))
+            x += wl + space
+        y += 98
+
+
+def caption_groups(words, max_words=4):
+    """Split a scene's words into display groups (break on punctuation)."""
+    groups, g = [], []
+    for w in words:
+        g.append(w)
+        if len(g) >= max_words or w[0][-1] in ".,!?;:":
+            groups.append(g)
+            g = []
+    if g:
+        groups.append(g)
+    return groups
+
+
+def draw_badge(img, part, total):
+    f = font(FONT, 42)
+    d = ImageDraw.Draw(img)
+    text = f"PART {part}/{total}"
+    tw = d.textlength(text, font=f)
+    x, y = 56, 200
+    d.rounded_rectangle([x + 5, y + 7, x + tw + 49, y + 79], 20, fill=(0, 0, 0, 90))
+    d.rounded_rectangle([x, y, x + tw + 44, y + 72], 20, fill=YELLOW + (255,))
+    d.text((x + 22, y + 12), text, font=f, fill=(20, 20, 24))
+
+
+def draw_title_card(img, title, sub, t):
+    k = back_out(t / 0.35)
+    if k <= 0:
+        return
+    f1, f2 = font(FONT, 92), font(FONT, 44)
+    tmp = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tmp)
+    lines = title.split("\n")
+    widths = [d.textlength(l, font=f1) for l in lines]
+    bw = max(max(widths), d.textlength(sub, font=f2) if sub else 0) + 90
+    bh = len(lines) * 100 + (64 if sub else 0) + 50
+    x0, y0 = (W - bw) / 2, 30
+    d.rounded_rectangle([x0 + 8, y0 + 10, x0 + bw + 8, y0 + bh + 10], 22, fill=(0, 0, 0, 90))
+    d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], 22, fill=YELLOW + (255,))
+    y = y0 + 22
+    for l, lw_ in zip(lines, widths):
+        d.text(((W - lw_) / 2, y), l, font=f1, fill=(25, 25, 30))
+        y += 100
+    if sub:
+        sw = d.textlength(sub, font=f2)
+        d.text(((W - sw) / 2, y + 4), sub, font=f2, fill=(110, 60, 20))
+    tmp = tmp.rotate(-2.5, resample=Image.BICUBIC, center=(W / 2, 200))
+    if k != 1:
+        nw, nh = max(1, int(W * k)), max(1, int(420 * k))
+        tmp = tmp.resize((nw, nh), Image.BILINEAR)
+        img.alpha_composite(tmp, (int((W - nw) / 2), int(300 + 200 - nh / 2)))
+    else:
+        img.alpha_composite(tmp, (0, 300))
+
+
+def draw_label(img, text, color, size, t, y=470):
+    """Big callout label (e.g. '$400', 'FANTASMA?!'): dark box, colored border + text, pop-in."""
+    k = back_out(t / 0.3)
+    if k <= 0:
+        return
+    color = rgb(color)
+    f = font(MONO, size)
+    d0 = ImageDraw.Draw(img)
+    tw = d0.textlength(text, font=f)
+    if tw > W - 160:
+        size = int(size * (W - 160) / tw)
+        f = font(MONO, size)
+        tw = d0.textlength(text, font=f)
+    bw, bh = tw + 70, size * 1.35 + 30
+    tmp = Image.new("RGBA", (int(bw + 30), int(bh + 30)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tmp)
+    d.rounded_rectangle([8, 10, bw + 8, bh + 10], 18, fill=(0, 0, 0, 100))
+    d.rounded_rectangle([0, 0, bw, bh], 18, fill=(28, 26, 34, 240), outline=color, width=6)
+    d.text((35, 12), text, font=f, fill=color)
+    wob = math.sin(t * 5) * 1.5
+    tmp = tmp.rotate(-3 + wob, resample=Image.BICUBIC, expand=True)
+    if k != 1:
+        tmp = tmp.resize((max(1, int(tmp.width * k)), max(1, int(tmp.height * k))), Image.BILINEAR)
+    img.alpha_composite(tmp, (int((W - tmp.width) / 2), int(y - tmp.height / 2)))
+
+
+def draw_name_tag(img, name, role, x, y, t, dur=2.2):
+    if t < 0 or t > dur:
+        return
+    a = min(1, t / 0.15, (dur - t) / 0.25)
+    k = back_out(t / 0.25)
+    f1, f2 = font(MONO, 44), font(MONO, 26)
+    d0 = ImageDraw.Draw(img)
+    w = max(d0.textlength(name, font=f1), d0.textlength(role, font=f2) if role else 0) + 44
+    h = 64 + (36 if role else 0)
+    tmp = Image.new("RGBA", (int(w), int(h)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tmp)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 12, fill=(24, 24, 30, int(235 * a)))
+    d.text(((w - d.textlength(name, font=f1)) / 2, 8), name, font=f1, fill=(255, 255, 255, int(255 * a)))
+    if role:
+        d.text(((w - d.textlength(role, font=f2)) / 2, 62), role, font=f2, fill=(200, 200, 210, int(255 * a)))
+    tmp = tmp.resize((max(1, int(w * k)), max(1, int(h * k))), Image.BILINEAR)
+    px = min(max(20, x - tmp.width / 2), W - tmp.width - 20)
+    py = max(300, y - tmp.height)
+    img.alpha_composite(tmp, (int(px), int(py)))
+
+
+_vig = None
+
+
+def vignette():
+    global _vig
+    if _vig is None:
+        yy, xx = np.mgrid[0:H, 0:W]
+        r = np.sqrt(((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.75)) ** 2)
+        a = np.clip((r - 0.55) * 160, 0, 90).astype(np.uint8)
+        arr = np.zeros((H, W, 4), np.uint8)
+        arr[..., 3] = a
+        _vig = Image.fromarray(arr, "RGBA")
+    return _vig
+
+
+# ---------------------------------------------------------------- scene frame
+def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
+    seg = timeline[seg_i]
+    sc = seg["scene"]
+    sd = seg["end"] - seg["start"]
+    u = min(1.0, st / sd)
+    mood = sc.get("mood", series.get("mood", "day"))
+    bg = get_bg(sc["bg"], mood)
+    cam = sc.get("cam", {})
+    ce = ease(u)
+    z = lerp(*cam.get("z", [1, 1]), ce)
+    cx = lerp(*cam.get("x", [0.5, 0.5]), ce) * W
+    cy = lerp(*cam.get("y", [0.5, 0.5]), ce) * H
+    if sc.get("shake_cam") and st < 0.6:
+        cx += math.sin(t * 60) * 10 * (1 - st / 0.6)
+    cw, chh = W / z, H / z
+    x0 = min(max(cx - cw / 2, 0), W - cw)
+    y0 = min(max(cy - chh / 2, 0), H - chh)
+    frame = bg.img.resize((W, H), Image.BILINEAR, box=(x0 * K, y0 * K, (x0 + cw) * K, (y0 + chh) * K))
+
+    def to_screen(x, y):
+        return ((x - x0) * z, (y - y0) * z)
+
+    dyn = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dd = ImageDraw.Draw(dyn)
+    if bg.sun and mood != "night":
+        sun_rays(dd, *to_screen(*bg.sun), t, z)
+    frame.alpha_composite(dyn)
+
+    prev_ids = {c["id"] for c in timeline[seg_i - 1]["scene"].get("chars", [])} if seg_i > 0 else set()
+    speaker = sc.get("speaker", "me" if any(c["id"] == "me" for c in sc.get("chars", [])) else None)
+    fi = min(len(env) - 1, int(t * fps))
+    tips, heads, tags, faces = {}, {}, [], []
+    for c in sorted(sc.get("chars", []), key=lambda c: (c.get("y", 0.86), c.get("s", 1))):
+        spec = series["characters"][c["id"]]
+        pop = 1.0 if c["id"] in prev_ids else (0.55 + 0.45 * back_out(st / 0.28))
+        mo = float(env[fi]) if c["id"] == speaker else 0.0
+        layer, anc, tip, htop, chin = render_char(spec, c, t, st, mo, z, pop)
+        x = c["x"]
+        if c.get("anim") == "walk":
+            x = lerp(c["x"], c.get("to", c["x"]), ease(u))
+        gx, gy = to_screen(x * W, c["y"] * H)
+        if c.get("anim") == "shake":
+            gx += math.sin(t * 50) * 6
+        s = c.get("s", 1) * z * UNIT * pop
+        sh = Image.new("RGBA", (int(260 * s) + 2, int(44 * s) + 2), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).ellipse([0, 0, sh.width - 1, sh.height - 1], fill=(0, 0, 0, 60))
+        frame.alpha_composite(sh, (int(gx - sh.width / 2), int(gy - sh.height / 2)))
+        ox, oy = int(gx - anc[0]), int(gy - anc[1])
+        frame.alpha_composite(layer, (max(0, ox), max(0, oy)), (max(0, -ox), max(0, -oy)))
+        if tip:
+            tips[c["id"]] = (ox + tip[0], oy + tip[1])
+        heads[c["id"]] = (ox + htop[0], oy + htop[1] + 180 * s)
+        faces.append((oy + htop[1] + 30 * s, oy + chin))
+        if first_seen.get(c["id"]) == seg_i and spec.get("name"):
+            tags.append((spec["name"], spec.get("role", ""), ox + htop[0], oy + htop[1]))
+
+    fxl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fxl)
+    random.seed(int(t * 1000))
+    labels = []
+    for e in sc.get("fx", []):
+        if u < e.get("start", 0):
+            continue
+        et = st - e.get("start", 0) * sd
+        typ = e["type"]
+        if typ == "spray":
+            fx_spray(fd, tips.get(e["from"]), heads.get(e["to"]), et, z)
+        elif typ == "dud":
+            fx_dud(fd, tips.get(e["from"]), et, z)
+        elif typ == "sprinklers":
+            fx_sprinklers(fd, et, to_screen, z)
+        elif typ == "box":
+            fx_box(fd, e, to_screen, z)
+        elif typ == "rain":
+            fx_rain(fd, t)
+        elif typ in ("bigtext", "label"):
+            labels.append((e, et))
+    frame.alpha_composite(fxl)
+    return frame, labels, tags, faces
+
+
+# ---------------------------------------------------------------- worker
+def make_composer(series_dir, part_no, fps, timeline, env):
+    series = json.loads((pathlib.Path(series_dir) / "series.json").read_text())
+    part = next(p for p in series["parts"] if p["part"] == part_no)
+    total = len(series["parts"])
+    first_seen = {}
+    for i, seg in enumerate(timeline):
+        for c in seg["scene"].get("chars", []):
+            first_seen.setdefault(c["id"], i)
+    groups = [caption_groups(seg["words"]) for seg in timeline]
+    XF = 0.16  # crossfade seconds
+
+    def compose(t):
+        seg_i = 0
+        while seg_i < len(timeline) - 1 and t >= timeline[seg_i]["end"]:
+            seg_i += 1
+        seg = timeline[seg_i]
+        st = t - seg["start"]
+        frame, labels, tags, faces = scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen)
+        if seg_i > 0 and st < XF:
+            pseg = timeline[seg_i - 1]
+            pf, _, _, _ = scene_frame(series, timeline, seg_i - 1, pseg["end"] - pseg["start"], t, env, fps, {})
+            frame = Image.blend(pf, frame, ease(st / XF))
+        frame.alpha_composite(vignette())
+        if seg_i == 0 and part.get("card"):
+            draw_title_card(frame, part["card"]["title"], part["card"].get("sub", ""), st)
+        for e, et in labels:
+            draw_label(frame, e["text"], e.get("color", "#ffffff"), int(e.get("size", 120) * 0.8), et, e.get("y", 560))
+        for name, role, x, y in tags:
+            draw_name_tag(frame, name, role, x, y - 10, st - 0.2)
+        draw_badge(frame, part_no, total)
+        for g in groups[seg_i]:
+            if g[0][1] <= t < (g[-1][2] + 0.25):
+                cur, t_in = len(g) - 1, 0
+                for j, (w, ws, we) in enumerate(g):
+                    if t >= ws:
+                        cur, t_in = j, t - ws
+                draw_caption(frame, [w for w, _, _ in g[:cur + 1]], cur, t_in, faces)
+                break
+        return frame.convert("RGB")
+    return compose
+
+
+def render_range(args):
+    series_dir, part_no, fps, f0, f1, timeline, env_path, out = args
+    compose = make_composer(series_dir, part_no, fps, timeline, np.load(env_path))
+    ff = subprocess.Popen([
+        "ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+        "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+        str(out)], stdin=subprocess.PIPE)
+    for f in range(f0, f1):
+        ff.stdin.write(compose(f / fps).tobytes())
+    ff.stdin.close()
+    ff.wait()
+    return str(out)
+
+
+def render(series_dir, part_no, fps, preview, workers):
+    series = json.loads((series_dir / "series.json").read_text())
+    part = next(p for p in series["parts"] if p["part"] == part_no)
+    workdir = series_dir / "out"
+    workdir.mkdir(exist_ok=True)
+    print("narrating...", flush=True)
+    timeline, wav, dur = narrate(series, part, workdir)
+    print(f"duration {dur:.1f}s", flush=True)
+    nframes = int(dur * fps)
+    env = mouth_envelope(wav, fps, nframes + 2)
+    env_path = workdir / f"part{part_no}_mouth.npy"
+    np.save(env_path, env)
+    if preview:
+        nframes = min(nframes, int(preview * fps))
+    chunk = math.ceil(nframes / workers)
+    jobs = []
+    for i in range(workers):
+        f0, f1 = i * chunk, min(nframes, (i + 1) * chunk)
+        if f0 < f1:
+            jobs.append((str(series_dir), part_no, fps, f0, f1, timeline, str(env_path), str(workdir / f"seg{i}.mp4")))
+    with Pool(len(jobs)) as pool:
+        segs = pool.map(render_range, jobs)
+    lst = workdir / "segs.txt"
+    lst.write_text("".join(f"file '{pathlib.Path(s).name}'\n" for s in segs))
+    out = workdir / f"part{part_no}_v2{'_preview' if preview else ''}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav),
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    for s in segs:
+        os.remove(s)
+    lst.unlink()
+    print("done", out, flush=True)
+    return out
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("series_dir")
+    ap.add_argument("part", type=int)
+    ap.add_argument("--fps", type=int, default=30)
+    ap.add_argument("--preview", type=float, default=0, help="render only the first N seconds")
+    ap.add_argument("--workers", type=int, default=os.cpu_count() or 4)
+    a = ap.parse_args()
+    render(ROOT / a.series_dir, a.part, a.fps, a.preview, a.workers)

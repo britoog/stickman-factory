@@ -23,3 +23,22 @@ Saída: `series/<nome>/out/partN.mp4`
 - Parte 1 termina em gancho + "PART 2 →" e selo "PART 1/3" fixo no canto.
 - Partes 2 e 3 abrem com recap de 1 frase ("Last time, ...").
 - Cada parte tem mais de 60 s (requisito do TikTok Creator Rewards).
+
+## Motor v2 (`factory2.py`) — estilo flat vector
+
+```
+python3 factory2.py series/water-war 1              # vídeo completo (usa todos os núcleos)
+python3 factory2.py series/water-war 1 --preview 8  # só os primeiros 8 s
+```
+
+Tudo é desenhado por código, então não precisa de GPU (cerca de 2–3 min por vídeo de 1 min em 4 núcleos). O motor faz:
+- personagens vetoriais com a **boca sincronizada à voz**, olhos que piscam, sobrancelhas e expressões;
+- cenários ilustrados (`fence`, `yard`, `porch`, `street`, `window`, `sprinklers`), com `mood` `day`, `sunset` ou `night`;
+- legenda karaokê com a palavra atual em amarelo, que desvia dos rostos;
+- placa de nome na primeira aparição, card de título (`card` na parte), callouts (`bigtext`) e transições.
+
+Campos novos nos personagens: `name`, `role`, `skin`, `pants`, `build: kid`, `hair` (`bowl`/`spiky`/`bun`/`short`/`long`/`cap`/`none`), `beard`, `glasses` (`sun`/`round`), `belt`, `stripe`.
+
+Campos novos nas cenas: `speaker`, `mood`, `shake_cam`, poses `open`/`hips`/`face`, `anim: jump` e fx `rain`.
+
+As fontes em `fonts/` (Inter e JetBrains Mono) têm licença SIL Open Font License.

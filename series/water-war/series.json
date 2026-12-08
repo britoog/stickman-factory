@@ -6,27 +6,53 @@
   "me": {
    "shirt": "#f5c518",
    "hair": "bowl",
-   "hair_color": "#6b3e1f"
+   "hair_color": "#6b3e1f",
+   "name": "ME",
+   "role": "the narrator",
+   "skin": "#f1c27d",
+   "pants": "#3b4a6b"
   },
   "gary": {
    "shirt": "#3fae4a",
    "hair": "spiky",
    "hair_color": "#222222",
-   "glasses": "sun"
+   "glasses": "sun",
+   "name": "GARY",
+   "role": "the neighbor",
+   "skin": "#d9a066",
+   "pants": "#5a4a3a",
+   "stripe": "#2e8a3a"
   },
   "grandma": {
    "shirt": "#9b59b6",
    "hair": "bun",
-   "hair_color": "#c9c9c9"
+   "hair_color": "#c9c9c9",
+   "name": "GRANDMA",
+   "role": "the sniper",
+   "skin": "#ffd8b0",
+   "pants": "#6b5a7a",
+   "glasses": "round",
+   "belt": "#f5c518"
   },
   "kid1": {
    "shirt": "#e74c3c",
    "hair": "bowl",
-   "hair_color": "#3a2a1a"
+   "hair_color": "#3a2a1a",
+   "name": "TOMMY",
+   "role": "age 9",
+   "skin": "#b97a4a",
+   "build": "kid",
+   "pants": "#2d3e5c"
   },
   "kid2": {
    "shirt": "#3498db",
-   "hair": "none"
+   "hair": "long",
+   "name": "LILY",
+   "role": "age 7",
+   "skin": "#f1c27d",
+   "build": "kid",
+   "hair_color": "#e0a030",
+   "pants": "#7a3e8a"
   }
  },
  "parts": [
@@ -701,20 +727,24 @@
      "fx": [
       {
        "type": "bigtext",
-       "text": "PART 2 →",
+       "text": "PART 2 \u2192",
        "color": "#ffd400",
        "start": 0.0,
        "size": 120
       }
      ]
     }
-   ]
+   ],
+   "card": {
+    "title": "MY NEIGHBOR\nDECLARED WAR",
+    "sub": "...with a $2 water pistol"
+   }
   },
   {
    "part": 2,
    "recap": "Last time, Gary hacked my sprinklers.",
    "outline": "Me buys 48 batteries at 6am. Plans revenge: sneaks into Gary's garage at night, finds his prized vintage car with the sunroof open. Fills the car with water balloons. Next morning Gary opens the door... but Grandma is sitting in the driver's seat.",
-   "cliffhanger": "Grandma switched sides — she offers me a deal."
+   "cliffhanger": "Grandma switched sides \u2014 she offers me a deal."
   },
   {
    "part": 3,
