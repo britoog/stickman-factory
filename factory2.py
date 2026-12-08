@@ -77,11 +77,6 @@ def mix(a, b, t):
 
 
 # ---------------------------------------------------------------- narration
-def narrate(series, part, workdir):
-    from factory import narrate as _n
-    return _n(series, part, workdir)
-
-
 def mouth_envelope(wav, fps, n):
     audio, sr = sf.read(str(wav))
     if audio.ndim > 1:
@@ -920,7 +915,100 @@ def vignette():
     return _vig
 
 
+# ---------------------------------------------------------------- timing helpers
+def _norm(w):
+    return "".join(ch for ch in w.lower() if ch.isalnum() or ch in "$'")
+
+
+def resolve_at(e, seg, default=0.0):
+    """Seconds from scene start for an event: {"word": "batteries"} (synced to narration) or {"at"/"start": fraction}."""
+    sd = seg["end"] - seg["start"]
+    if isinstance(e, (int, float)):
+        return e * sd
+    if e.get("word"):
+        target = _norm(e["word"])
+        n = e.get("nth", 1)
+        for w, ws, we in seg["words"]:
+            if _norm(w) == target:
+                n -= 1
+                if n == 0:
+                    return ws - seg["start"] + e.get("offset", 0.0)
+    return e.get("at", e.get("start", default)) * sd
+
+
+def apply_keys(c, seg, st):
+    """Merge keyframed overrides (expression/pose/item/anim...) that already happened. Returns (char, secs since last key)."""
+    keys = c.get("keys")
+    if not keys:
+        return c, None
+    out, since = dict(c), None
+    for k in sorted(keys, key=lambda k: resolve_at(k, seg)):
+        kt = resolve_at(k, seg)
+        if st >= kt:
+            out.update({a: b for a, b in k.items() if a not in ("at", "word", "nth", "offset")})
+            since = st - kt
+    return out, since
+
+
+# ---------------------------------------------------------------- extra effects
+def fx_impact(d, x, y, et, z, color=(255, 255, 255)):
+    if et > 0.45:
+        return
+    k = et / 0.45
+    a = int(255 * (1 - k))
+    r0, r1 = (30 + 160 * k) * z, (90 + 260 * k) * z
+    for i in range(12):
+        ang = i * math.pi / 6 + 0.2
+        d.line([(x + math.cos(ang) * r0, y + math.sin(ang) * r0), (x + math.cos(ang) * r1, y + math.sin(ang) * r1)],
+               fill=color + (a,), width=max(2, int(12 * z * (1 - k))))
+    pts = []
+    for i in range(16):
+        ang = i * math.pi / 8
+        r = (60 if i % 2 else 25) * z * (0.6 + k)
+        pts.append((x + math.cos(ang) * r, y + math.sin(ang) * r))
+    d.polygon(pts, fill=(255, 235, 120, a))
+
+
+def fx_speedlines(d, t, cx=W / 2, cy=H * 0.45):
+    rnd = random.Random(int(t * 15))
+    for _ in range(70):
+        ang = rnd.uniform(0, 2 * math.pi)
+        r0 = rnd.uniform(520, 700)
+        r1 = r0 + rnd.uniform(400, 900)
+        w = rnd.uniform(3, 11)
+        d.line([(cx + math.cos(ang) * r0, cy + math.sin(ang) * r0), (cx + math.cos(ang) * r1, cy + math.sin(ang) * r1)],
+               fill=(255, 255, 255, 150), width=int(w))
+
+
+def fx_birds(d, t, to_screen, z, seed):
+    rnd = random.Random(seed)
+    for i in range(3):
+        y = rnd.uniform(250, 600)
+        speed = rnd.uniform(40, 70)
+        x = (rnd.uniform(0, W) + t * speed) % (W + 300) - 150
+        flap = math.sin(t * 9 + i * 2) * 14
+        sx, sy = to_screen(x, y + math.sin(t * 1.3 + i) * 12)
+        s = rnd.uniform(0.8, 1.2) * z
+        d.line([(sx - 22 * s, sy - flap * s), (sx, sy), (sx + 22 * s, sy - flap * s)], fill=(50, 55, 70, 220), width=max(2, int(5 * s)), joint="curve")
+
+
+def fx_hearts_or_stars(d, x, y, et, z, kind="stars"):
+    for i in range(5):
+        ang = et * 3 + i * 2 * math.pi / 5
+        px, py = x + math.cos(ang) * 110 * z, y - 40 * z + math.sin(ang) * 36 * z
+        r = 16 * z
+        pts = []
+        for j in range(10):
+            a = j * math.pi / 5 - math.pi / 2
+            rr = r if j % 2 == 0 else r * 0.45
+            pts.append((px + math.cos(a) * rr, py + math.sin(a) * rr))
+        d.polygon(pts, fill=(255, 220, 60, 255), outline=(200, 150, 20, 255))
+
+
 # ---------------------------------------------------------------- scene frame
+OUTDOOR = {"fence", "yard", "street", "sprinklers"}
+
+
 def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
     seg = timeline[seg_i]
     sc = seg["scene"]
@@ -933,8 +1021,27 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
     z = lerp(*cam.get("z", [1, 1]), ce)
     cx = lerp(*cam.get("x", [0.5, 0.5]), ce) * W
     cy = lerp(*cam.get("y", [0.5, 0.5]), ce) * H
-    if sc.get("shake_cam") and st < 0.6:
-        cx += math.sin(t * 60) * 10 * (1 - st / 0.6)
+    # punch-in zooms (snap and hold) and camera shakes, synced to words
+    for p in sc.get("punch", []):
+        pt = resolve_at(p, seg)
+        if st >= pt:
+            amt = p.get("z", 0.12) if isinstance(p, dict) else 0.12
+            z *= 1 + amt * ease((st - pt) / 0.12)
+            if isinstance(p, dict) and "x" in p:
+                cx = lerp(cx, p["x"] * W, ease((st - pt) / 0.12))
+                cy = lerp(cy, p.get("y", 0.5) * H, ease((st - pt) / 0.12))
+    shakes = list(sc.get("shake", []))
+    if sc.get("shake_cam"):
+        shakes.append(0.0)
+    for e in sc.get("fx", []):
+        if e["type"] in ("dud", "impact") or (e["type"] == "spray" and e.get("hit", True)):
+            shakes.append(dict(e, offset=e.get("offset", 0) + (0.35 if e["type"] == "spray" else 0)))
+    for sh_ in shakes:
+        dt = st - resolve_at(sh_, seg)
+        if 0 <= dt < 0.4:
+            amp = (1 - dt / 0.4) * 16
+            cx += math.sin(t * 70) * amp
+            cy += math.cos(t * 53) * amp * 0.6
     cw, chh = W / z, H / z
     x0 = min(max(cx - cw / 2, 0), W - cw)
     y0 = min(max(cy - chh / 2, 0), H - chh)
@@ -947,29 +1054,62 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
     dd = ImageDraw.Draw(dyn)
     if bg.sun and mood != "night":
         sun_rays(dd, *to_screen(*bg.sun), t, z)
+    if sc["bg"] in OUTDOOR and mood != "night":
+        fx_birds(dd, t, to_screen, z, seg_i)
+    if any(e["type"] == "speedlines" and st >= resolve_at(e, seg) for e in sc.get("fx", [])):
+        fx_speedlines(dd, t)
     frame.alpha_composite(dyn)
 
     prev_ids = {c["id"] for c in timeline[seg_i - 1]["scene"].get("chars", [])} if seg_i > 0 else set()
     speaker = sc.get("speaker", "me" if any(c["id"] == "me" for c in sc.get("chars", [])) else None)
     fi = min(len(env) - 1, int(t * fps))
     tips, heads, tags, faces = {}, {}, [], []
-    for c in sorted(sc.get("chars", []), key=lambda c: (c.get("y", 0.86), c.get("s", 1))):
+    for c0 in sorted(sc.get("chars", []), key=lambda c: (c.get("y", 0.86), c.get("s", 1))):
+        c, since = apply_keys(c0, seg, st)
         spec = series["characters"][c["id"]]
-        pop = 1.0 if c["id"] in prev_ids else (0.55 + 0.45 * back_out(st / 0.28))
+        entering = c.get("enter")
+        pop = 1.0 if (c["id"] in prev_ids or entering) else (0.55 + 0.45 * back_out(st / 0.28))
         mo = float(env[fi]) if c["id"] == speaker else 0.0
         layer, anc, tip, htop, chin = render_char(spec, c, t, st, mo, z, pop)
         x = c["x"]
         if c.get("anim") == "walk":
-            x = lerp(c["x"], c.get("to", c["x"]), ease(u))
+            x = lerp(c0["x"], c.get("to", c0["x"]), ease(u))
+        if entering:
+            k = ease(st / 0.45)
+            x = lerp(-0.35 if entering == "left" else 1.35, c0["x"], k)
         gx, gy = to_screen(x * W, c["y"] * H)
         if c.get("anim") == "shake":
             gx += math.sin(t * 50) * 6
+        # squash & stretch on key changes, lean while talking/walking
+        sq = 0.0
+        if since is not None and since < 0.4:
+            sq = math.sin(since * 26) * math.exp(-since * 9) * 0.14
+        ang = 0.0
+        if mo > 0:
+            ang += math.sin(t * 2.3 + 1) * 2.2
+        if c.get("anim") == "walk" or (entering and st < 0.45):
+            ang += -4 if (c.get("to", 0) > c0["x"] or entering == "left") else 4
+        if c.get("anim") == "shake":
+            ang += math.sin(t * 38) * 3
+        if c.get("lean"):
+            ang += c["lean"]
+        if sq or ang:
+            if sq:
+                nw, nh = int(layer.width * (1 - sq * 0.6)), int(layer.height * (1 + sq))
+                anc = (anc[0] * nw / layer.width, anc[1] * nh / layer.height)
+                htop = (htop[0] * nw / layer.width, htop[1] * nh / layer.height)
+                chin = chin * nh / layer.height
+                tip = (tip[0] * nw / layer.width, tip[1] * nh / layer.height) if tip else None
+                layer = layer.resize((nw, nh), Image.BILINEAR)
+            if ang:
+                layer = layer.rotate(ang, resample=Image.BICUBIC, center=anc)
         s = c.get("s", 1) * z * UNIT * pop
         sh = Image.new("RGBA", (int(260 * s) + 2, int(44 * s) + 2), (0, 0, 0, 0))
         ImageDraw.Draw(sh).ellipse([0, 0, sh.width - 1, sh.height - 1], fill=(0, 0, 0, 60))
         frame.alpha_composite(sh, (int(gx - sh.width / 2), int(gy - sh.height / 2)))
         ox, oy = int(gx - anc[0]), int(gy - anc[1])
-        frame.alpha_composite(layer, (max(0, ox), max(0, oy)), (max(0, -ox), max(0, -oy)))
+        if ox < W and oy < H and ox + layer.width > 0:
+            frame.alpha_composite(layer, (max(0, ox), max(0, oy)), (max(0, -ox), max(0, -oy)))
         if tip:
             tips[c["id"]] = (ox + tip[0], oy + tip[1])
         heads[c["id"]] = (ox + htop[0], oy + htop[1] + 180 * s)
@@ -982,12 +1122,14 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
     random.seed(int(t * 1000))
     labels = []
     for e in sc.get("fx", []):
-        if u < e.get("start", 0):
+        e_at = resolve_at(e, seg)
+        if st < e_at:
             continue
-        et = st - e.get("start", 0) * sd
+        et = st - e_at
         typ = e["type"]
         if typ == "spray":
-            fx_spray(fd, tips.get(e["from"]), heads.get(e["to"]), et, z)
+            if et < e.get("dur", 99):
+                fx_spray(fd, tips.get(e["from"]), heads.get(e["to"]), et, z)
         elif typ == "dud":
             fx_dud(fd, tips.get(e["from"]), et, z)
         elif typ == "sprinklers":
@@ -996,13 +1138,54 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
             fx_box(fd, e, to_screen, z)
         elif typ == "rain":
             fx_rain(fd, t)
+        elif typ == "impact":
+            px, py = heads.get(e.get("on"), to_screen(e.get("x", 0.5) * W, e.get("y", 0.5) * H))
+            fx_impact(fd, px, py, et, z)
+        elif typ == "stars":
+            px, py = heads.get(e.get("on"), (W / 2, H / 2))
+            fx_hearts_or_stars(fd, px, py, et, z)
         elif typ in ("bigtext", "label"):
             labels.append((e, et))
     frame.alpha_composite(fxl)
     return frame, labels, tags, faces
 
 
-# ---------------------------------------------------------------- worker
+# ---------------------------------------------------------------- transitions
+def motion_blur_x(img, amount):
+    if amount < 2:
+        return img
+    small = img.resize((max(1, int(W / amount)), H), Image.BILINEAR)
+    return small.resize((W, H), Image.BILINEAR)
+
+
+def transition(kind, prev, cur, p):
+    """p in [0,1]: progress of the transition."""
+    if kind == "cut":
+        return cur
+    if kind == "whip":
+        e = ease(p)
+        out = Image.new("RGBA", (W, H))
+        off = int(e * W)
+        out.paste(prev, (-off, 0))
+        out.paste(cur, (W - off, 0))
+        return motion_blur_x(out, 1 + 14 * math.sin(p * math.pi))
+    if kind == "zoom":
+        e = ease(p)
+        zz = 1 + e * 0.6
+        cw, ch = W / zz, H / zz
+        pz = prev.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+        return Image.blend(pz, cur, e)
+    if kind == "flash":
+        if p < 0.5:
+            return Image.blend(prev, Image.new("RGBA", (W, H), (255, 255, 255, 255)), p * 2)
+        return Image.blend(Image.new("RGBA", (W, H), (255, 255, 255, 255)), cur, (p - 0.5) * 2)
+    return Image.blend(prev, cur, ease(p))
+
+
+TRANS_DUR = {"fade": 0.16, "whip": 0.24, "zoom": 0.22, "flash": 0.2, "cut": 0}
+
+
+# ---------------------------------------------------------------- composer
 def make_composer(series_dir, part_no, fps, timeline, env):
     series = json.loads((pathlib.Path(series_dir) / "series.json").read_text())
     part = next(p for p in series["parts"] if p["part"] == part_no)
@@ -1012,7 +1195,6 @@ def make_composer(series_dir, part_no, fps, timeline, env):
         for c in seg["scene"].get("chars", []):
             first_seen.setdefault(c["id"], i)
     groups = [caption_groups(seg["words"]) for seg in timeline]
-    XF = 0.16  # crossfade seconds
 
     def compose(t):
         seg_i = 0
@@ -1021,15 +1203,19 @@ def make_composer(series_dir, part_no, fps, timeline, env):
         seg = timeline[seg_i]
         st = t - seg["start"]
         frame, labels, tags, faces = scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen)
-        if seg_i > 0 and st < XF:
+        kind = seg["scene"].get("trans", "fade")
+        td = TRANS_DUR.get(kind, 0.16)
+        if seg_i > 0 and st < td:
             pseg = timeline[seg_i - 1]
-            pf, _, _, _ = scene_frame(series, timeline, seg_i - 1, pseg["end"] - pseg["start"], t, env, fps, {})
-            frame = Image.blend(pf, frame, ease(st / XF))
+            pf, _, _, _ = scene_frame(series, timeline, seg_i - 1, pseg["end"] - pseg["start"] + st, t, env, fps, {})
+            frame = transition(kind, pf, frame, st / td)
         frame.alpha_composite(vignette())
-        if seg_i == 0 and part.get("card"):
-            draw_title_card(frame, part["card"]["title"], part["card"].get("sub", ""), st)
+        card = seg["scene"].get("card") or (part.get("card") if seg_i == 0 else None)
+        if card:
+            draw_title_card(frame, card["title"], card.get("sub", ""), st)
         for e, et in labels:
-            draw_label(frame, e["text"], e.get("color", "#ffffff"), int(e.get("size", 120) * 0.8), et, e.get("y", 560))
+            if et < e.get("dur", 99):
+                draw_label(frame, e["text"], e.get("color", "#ffffff"), int(e.get("size", 120) * 0.8), et, e.get("y", 560))
         for name, role, x, y in tags:
             draw_name_tag(frame, name, role, x, y - 10, st - 0.2)
         draw_badge(frame, part_no, total)
@@ -1045,6 +1231,189 @@ def make_composer(series_dir, part_no, fps, timeline, env):
     return compose
 
 
+# ---------------------------------------------------------------- narration (per-scene voices)
+def narrate(series, part, workdir):
+    """Kokoro TTS per scene. A scene can set "voice" (e.g. a character quote), else the speaker's
+    character voice, else the series narrator voice."""
+    from kokoro_onnx import Kokoro
+    k = Kokoro(str(ROOT / "models/kokoro-v1.0.onnx"), str(ROOT / "models/voices-v1.0.bin"))
+    sr = 24000
+    chunks, timeline, t = [], [], 0.0
+    lead = np.zeros(int(0.12 * sr), dtype=np.float32)
+    chunks.append(lead)
+    t += len(lead) / sr
+    for sc in part["scenes"]:
+        spk = sc.get("speaker")
+        voice = sc.get("voice") or (series["characters"].get(spk, {}).get("voice") if spk else None) or series["voice"]
+        speed = sc.get("speed", series.get("speed", 1.0))
+        audio, sr = k.create(sc["text"], voice=voice, speed=speed, lang="en-us")
+        audio = audio.astype(np.float32)
+        audio = audio / max(1e-6, np.abs(audio).max()) * 0.9
+        env = np.abs(audio) > 0.02
+        idx = np.nonzero(env)[0]
+        s0, s1 = (idx[0], idx[-1]) if len(idx) else (0, len(audio))
+        audio = audio[max(0, s0 - int(0.03 * sr)):s1 + int(0.08 * sr)]
+        start = t
+        sp0, sp1 = start + 0.03, start + len(audio) / sr - 0.08
+        words = sc["text"].split()
+        weights = [len(w.strip(".,!?\"")) + 2 + (3 if w[-1] in ".,!?" else 0) for w in words]
+        tot = sum(weights)
+        acc, wt = 0.0, []
+        for w, wgt in zip(words, weights):
+            ws = sp0 + (sp1 - sp0) * acc / tot
+            acc += wgt
+            wt.append((w, ws, sp0 + (sp1 - sp0) * acc / tot))
+        gap = np.zeros(int(sc.get("pause", 0.32) * sr), dtype=np.float32)
+        chunks += [audio, gap]
+        t += (len(audio) + len(gap)) / sr
+        timeline.append({"scene": sc, "start": start, "end": t, "words": wt})
+    voice = np.concatenate(chunks)
+    wav = workdir / f"part{part['part']}_voice.wav"
+    sf.write(wav, voice, sr)
+    return timeline, wav, t
+
+
+# ---------------------------------------------------------------- sound effects (synthesized, free)
+SR = 24000
+
+
+def _env(n, attack=0.005, decay=0.2):
+    tt = np.arange(n) / SR
+    return np.minimum(1, tt / max(attack, 1e-4)) * np.exp(-tt / decay)
+
+
+def sfx(kind, rng):
+    if kind == "whoosh":
+        n = int(0.32 * SR)
+        noise = rng.standard_normal(n)
+        tt = np.linspace(0, 1, n)
+        out = np.zeros(n)
+        cut = 0.02 + 0.25 * np.sin(tt * np.pi)  # sweeping low-pass
+        acc = 0.0
+        for i in range(n):
+            acc += cut[i] * (noise[i] - acc)
+            out[i] = acc
+        return out * np.sin(tt * np.pi) ** 2 * 2.2
+    if kind == "pop":
+        n = int(0.12 * SR)
+        tt = np.arange(n) / SR
+        f = 900 - 5000 * tt
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(n, 0.002, 0.04) * 0.8
+    if kind == "click":
+        n = int(0.09 * SR)
+        tt = np.arange(n) / SR
+        return (np.sin(2 * np.pi * 2400 * tt) + 0.5 * rng.standard_normal(n)) * _env(n, 0.0005, 0.012) * 0.9
+    if kind == "splash":
+        n = int(0.7 * SR)
+        noise = rng.standard_normal(n)
+        out = np.zeros(n)
+        acc = 0.0
+        for i in range(n):
+            acc += 0.35 * (noise[i] - acc)
+            out[i] = noise[i] - acc  # high-passed noise
+        bub = np.zeros(n)
+        for _ in range(10):
+            st = rng.integers(0, n - 2000)
+            m = 1500
+            tt = np.arange(m) / SR
+            f = rng.uniform(500, 1400) * (1 + 4 * tt)
+            bub[st:st + m] += np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(m, 0.001, 0.02) * 0.4
+        return (out * _env(n, 0.01, 0.25) * 0.5 + bub)
+    if kind == "spray":
+        n = int(1.2 * SR)
+        noise = rng.standard_normal(n)
+        out = np.zeros(n)
+        acc = 0.0
+        for i in range(n):
+            acc += 0.5 * (noise[i] - acc)
+            out[i] = noise[i] - acc
+        tt = np.linspace(0, 1, n)
+        return out * np.minimum(1, tt * 20) * np.minimum(1, (1 - tt) * 6) * 0.22
+    if kind == "boom":
+        n = int(0.6 * SR)
+        tt = np.arange(n) / SR
+        f = 120 * np.exp(-tt * 6) + 40
+        return (np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.2 * rng.standard_normal(n)) * _env(n, 0.002, 0.18)
+    if kind == "ding":
+        n = int(0.8 * SR)
+        tt = np.arange(n) / SR
+        return (np.sin(2 * np.pi * 1320 * tt) + 0.4 * np.sin(2 * np.pi * 2640 * tt)) * _env(n, 0.002, 0.25) * 0.4
+    return np.zeros(1)
+
+
+def build_sfx_track(timeline, n_samples, series):
+    rng = np.random.default_rng(1)
+    track = np.zeros(n_samples + SR)
+    vol = series.get("sfx_volume", 0.32)
+
+    def add(kind, at, gain=1.0):
+        s = sfx(kind, rng) * gain * vol
+        i = int(at * SR)
+        if 0 <= i < len(track):
+            m = min(len(s), len(track) - i)
+            track[i:i + m] += s[:m]
+
+    seen = set()
+    for i, seg in enumerate(timeline):
+        sc = seg["scene"]
+        st0 = seg["start"]
+        kind = sc.get("trans", "fade")
+        if i > 0 and kind in ("whip", "zoom"):
+            add("whoosh", st0 - 0.08)
+        if kind == "flash":
+            add("boom", st0, 0.8)
+        for c in sc.get("chars", []):
+            if c["id"] not in seen and series["characters"][c["id"]].get("name"):
+                add("pop", st0 + 0.2, 0.6)
+            seen.add(c["id"])
+            for k in c.get("keys", []):
+                add("pop", st0 + resolve_at(k, seg), 0.35)
+        for p in sc.get("punch", []):
+            add("whoosh", st0 + resolve_at(p, seg) - 0.05, 0.5)
+        for e in sc.get("fx", []):
+            at = st0 + resolve_at(e, seg)
+            typ = e["type"]
+            if typ == "spray":
+                add("spray", at)
+                if e.get("hit", True):
+                    add("splash", at + 0.35)
+            elif typ == "dud":
+                add("click", at)
+                add("click", at + 0.25)
+            elif typ == "sprinklers":
+                add("spray", at, 1.2)
+                add("spray", at + 1.0, 1.2)
+            elif typ == "impact":
+                add("boom", at)
+            elif typ in ("bigtext", "label"):
+                add(e.get("sfx", "pop"), at, 0.8)
+            elif typ == "box":
+                add("boom", at, 0.6)
+            elif typ == "stars":
+                add("ding", at)
+    return track[:n_samples]
+
+
+def mix_audio(voice_wav, timeline, series, out_wav):
+    voice, sr = sf.read(str(voice_wav))
+    track = build_sfx_track(timeline, len(voice), series)
+    mix_ = voice + track
+    music = series.get("music")
+    if music and (ROOT / music).exists():
+        m, msr = sf.read(str(ROOT / music))
+        if m.ndim > 1:
+            m = m.mean(1)
+        if msr != sr:
+            idx = np.arange(0, len(m), msr / sr)
+            m = np.interp(idx, np.arange(len(m)), m)
+        m = np.resize(m, len(voice)) * series.get("music_volume", 0.12)
+        mix_ = mix_ + m
+    mix_ = mix_ / max(1.0, np.abs(mix_).max() / 0.95)
+    sf.write(str(out_wav), mix_.astype(np.float32), sr)
+    return out_wav
+
+
+# ---------------------------------------------------------------- worker / main
 def render_range(args):
     series_dir, part_no, fps, f0, f1, timeline, env_path, out = args
     compose = make_composer(series_dir, part_no, fps, timeline, np.load(env_path))
@@ -1071,6 +1440,7 @@ def render(series_dir, part_no, fps, preview, workers):
     env = mouth_envelope(wav, fps, nframes + 2)
     env_path = workdir / f"part{part_no}_mouth.npy"
     np.save(env_path, env)
+    audio = mix_audio(wav, timeline, series, workdir / f"part{part_no}_mix.wav")
     if preview:
         nframes = min(nframes, int(preview * fps))
     chunk = math.ceil(nframes / workers)
@@ -1084,8 +1454,8 @@ def render(series_dir, part_no, fps, preview, workers):
     lst = workdir / "segs.txt"
     lst.write_text("".join(f"file '{pathlib.Path(s).name}'\n" for s in segs))
     out = workdir / f"part{part_no}_v2{'_preview' if preview else ''}.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav),
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio),
+                    "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
     for s in segs:
         os.remove(s)
     lst.unlink()

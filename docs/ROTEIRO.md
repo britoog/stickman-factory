@@ -1,0 +1,48 @@
+# Fórmula de roteiro (retenção)
+
+Todo roteiro de série segue esta estrutura. Cada parte tem de 60 a 75 s, entre 170 e 200 palavras, com velocidade 1.05.
+
+## 1. Gancho (0–3 s): a cena mais absurda primeiro
+- Abra com um **flash-forward**: mostre o pior ou mais estranho momento da história ("This is me, losing a water war to a 70-year-old grandma").
+- A primeira frase precisa gerar uma **pergunta** na cabeça de quem assiste: como isso aconteceu? por quê?
+- Use o card amarelo de título com a promessa ("I LOST A WATER WAR / ...to a grandma").
+- Não comece com contexto, nome ou "hoje vou contar". O conflito vem na primeira frase.
+
+## 2. Volta no tempo (3–6 s)
+- Uma frase liga o gancho à origem ("And it all started with a two dollar water pistol.") e depois vem o "3 DAYS EARLIER".
+
+## 3. Escalada com re-ganchos (a cada 5–8 s)
+- Cada cena **sobe a aposta**: $2 → $400 → a família inteira → o plano.
+- Números concretos e detalhes visuais (3 gallons, 40 ft range, forty balloons) seguram mais do que adjetivos.
+- Frases curtas. Uma ideia por cena. Uma cena dura de 2 a 4 s.
+- Gire o ritmo: frase longa, depois frase curtíssima ("Nothing.").
+- Dê a fala pros personagens (`speaker` + `voice`), sem narrar tudo.
+
+## 4. Virada (≈ 70% do vídeo)
+- Algo dá errado para o protagonista, a reviravolta cômica ("It needed batteries.").
+- Logo depois vem um segundo golpe ("Then I heard a click behind me.").
+
+## 5. Retorno ao gancho (callback)
+- Volte à cena do início, para o público sentir que a pergunta foi respondida…
+
+## 6. Cliffhanger com mistério novo (últimos 5 s)
+- …e abra uma **pergunta nova e maior** que só a próxima parte responde ("Gary can't even use his phone. So who did it?").
+- Fim: "Part two drops tomorrow. Follow, or you'll never find out."
+- As partes 2 e 3 abrem com um recap de uma frase e um novo gancho em até 3 s.
+
+## Direção visual por cena (series.json)
+- `keys`: troca de expressão/pose sincronizada com a palavra (`{"word": "shot", "expr": "shock"}`), o que gera squash & stretch e um som de "pop".
+- `punch`: zoom de impacto na palavra-chave (`{"word": "Nothing"}`).
+- `trans`: `whip` (mudança de lugar), `zoom` (tensão), `flash` (choque), `cut` (piada seca), `fade` (padrão).
+- `fx`: `spray`, `dud`, `sprinklers`, `impact`, `speedlines`, `stars`, `label`/`bigtext` (com `word` para sincronizar).
+- `enter`: personagem entra deslizando (`left`/`right`).
+- Toda cena precisa de **movimento**: câmera andando, troca de expressão ou efeito. Cena parada é cena pulada.
+
+## Checklist antes de renderizar
+- [ ] A primeira frase gera uma pergunta?
+- [ ] Algo novo acontece a cada 5–8 s?
+- [ ] Tem pelo menos um número concreto e absurdo?
+- [ ] A virada acontece perto de 70%?
+- [ ] O final abre uma pergunta que só a próxima parte responde?
+- [ ] O vídeo passa de 60 s (mínimo do TikTok Creator Rewards)?
+- [ ] A história é original (nada de copiar roteiro de outro canal)?

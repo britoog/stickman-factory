@@ -1,7 +1,7 @@
 {
  "title": "The Water Gun War",
  "voice": "am_michael",
- "speed": 1.0,
+ "speed": 1.05,
  "characters": {
   "me": {
    "shirt": "#f5c518",
@@ -21,7 +21,8 @@
    "role": "the neighbor",
    "skin": "#d9a066",
    "pants": "#5a4a3a",
-   "stripe": "#2e8a3a"
+   "stripe": "#2e8a3a",
+   "voice": "am_puck"
   },
   "grandma": {
    "shirt": "#9b59b6",
@@ -32,7 +33,8 @@
    "skin": "#ffd8b0",
    "pants": "#6b5a7a",
    "glasses": "round",
-   "belt": "#f5c518"
+   "belt": "#f5c518",
+   "voice": "bf_isabella"
   },
   "kid1": {
    "shirt": "#e74c3c",
@@ -58,12 +60,149 @@
  "parts": [
   {
    "part": 1,
-   "hook": "My neighbor declared war with a $2 water pistol",
-   "cliffhanger": "Gary hacked my sprinklers",
+   "hook": "This is me, losing a water war to a seventy year old grandma.",
+   "cliffhanger": "Gary can't even use his phone. So who hacked the sprinklers?",
    "scenes": [
     {
-     "text": "My neighbor Gary declared war on me with a two dollar water pistol.",
+     "text": "This is me, losing a water war to a seventy year old grandma.",
+     "bg": "sprinklers",
+     "card": {
+      "title": "I LOST A WATER WAR",
+      "sub": "...to a 70-year-old grandma"
+     },
+     "cam": {
+      "z": [
+       1.0,
+       1.12
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.62,
+       0.64
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.88,
+       "s": 0.9,
+       "face": "right",
+       "expr": "wide",
+       "pose": "up",
+       "wet": true,
+       "anim": "shake"
+      },
+      {
+       "id": "grandma",
+       "x": 0.74,
+       "y": 0.86,
+       "s": 0.85,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "hose",
+       "keys": [
+        {
+         "word": "grandma",
+         "pose": "up",
+         "item": null
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "sprinklers",
+       "start": 0.0
+      }
+     ],
+     "punch": [
+      {
+       "word": "grandma",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "And it all started with a two dollar water pistol.",
      "bg": "fence",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.3
+      ],
+      "x": [
+       0.62,
+       0.66
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "gary",
+       "x": 0.62,
+       "y": 0.88,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "pistol"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "$2",
+       "color": "#3ddc5a",
+       "word": "two",
+       "size": 150,
+       "y": 400
+      }
+     ]
+    },
+    {
+     "text": "Three days earlier.",
+     "bg": "yard",
+     "trans": "zoom",
+     "pause": 0.25,
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 DAYS EARLIER",
+       "color": "#ffffff",
+       "start": 0.0,
+       "size": 110,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "text": "My neighbor Gary shot me over the fence. While I was holding my coffee.",
+     "bg": "fence",
+     "trans": "whip",
      "cam": {
       "z": [
        1.0,
@@ -82,19 +221,31 @@
       {
        "id": "me",
        "x": 0.28,
-       "y": 0.86,
-       "s": 0.85,
+       "y": 0.87,
+       "s": 0.88,
        "face": "right",
-       "expr": "wide",
-       "pose": "down",
-       "wet": true,
-       "anim": "shake"
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone",
+       "keys": [
+        {
+         "word": "shot",
+         "expr": "shock",
+         "anim": "shake",
+         "wet": true
+        },
+        {
+         "word": "coffee",
+         "expr": "angry",
+         "anim": "idle"
+        }
+       ]
       },
       {
        "id": "gary",
-       "x": 0.74,
-       "y": 0.86,
-       "s": 0.85,
+       "x": 0.75,
+       "y": 0.87,
+       "s": 0.88,
        "face": "left",
        "expr": "smug",
        "pose": "hold",
@@ -106,17 +257,59 @@
        "type": "spray",
        "from": "gary",
        "to": "me",
-       "start": 0.35
+       "word": "shot",
+       "dur": 1.6
+      }
+     ],
+     "punch": [
+      {
+       "word": "coffee",
+       "z": 0.12,
+       "x": 0.3,
+       "y": 0.55
+      }
+     ]
+    },
+    {
+     "text": "Welcome to summer, neighbor!",
+     "bg": "fence",
+     "speaker": "gary",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "gary",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "open",
+       "lean": -3
       }
      ]
     },
     {
      "text": "So I did what any reasonable adult would do.",
      "bg": "window",
+     "trans": "whip",
      "cam": {
       "z": [
        1.0,
-       1.18
+       1.15
       ],
       "x": [
        0.5,
@@ -130,23 +323,30 @@
      "chars": [
       {
        "id": "me",
-       "x": 0.5,
+       "x": 0.45,
        "y": 0.9,
-       "s": 1.35,
+       "s": 1.3,
        "face": "right",
        "expr": "angry",
-       "pose": "down",
+       "pose": "hips",
        "wet": true
+      }
+     ],
+     "punch": [
+      {
+       "word": "reasonable",
+       "z": 0.1
       }
      ]
     },
     {
      "text": "I spent four hundred dollars on the biggest water cannon on the internet.",
      "bg": "window",
+     "trans": "cut",
      "cam": {
       "z": [
-       1.05,
-       1.0
+       1.1,
+       1.2
       ],
       "x": [
        0.5,
@@ -160,224 +360,37 @@
      "chars": [
       {
        "id": "me",
-       "x": 0.5,
+       "x": 0.45,
        "y": 0.9,
-       "s": 1.35,
+       "s": 1.3,
        "face": "right",
        "expr": "happy",
-       "pose": "up"
+       "pose": "hold",
+       "item": "phone",
+       "keys": [
+        {
+         "word": "biggest",
+         "pose": "up",
+         "item": null
+        }
+       ]
       }
      ],
      "fx": [
       {
-       "type": "bigtext",
+       "type": "label",
        "text": "$400",
        "color": "#3ddc5a",
-       "start": 0.25
+       "word": "four",
+       "size": 160,
+       "sfx": "ding"
       }
      ]
     },
     {
-     "text": "I refreshed the tracking page every eleven minutes for two days straight.",
+     "text": "Three gallon tank. Forty foot range. Fully automatic.",
      "bg": "window",
-     "cam": {
-      "z": [
-       1.0,
-       1.12
-      ],
-      "x": [
-       0.5,
-       0.5
-      ],
-      "y": [
-       0.55,
-       0.52
-      ]
-     },
-     "chars": [
-      {
-       "id": "me",
-       "x": 0.5,
-       "y": 0.9,
-       "s": 1.35,
-       "face": "right",
-       "expr": "wide",
-       "pose": "hold",
-       "item": "pistol",
-       "anim": "shake"
-      }
-     ],
-     "fx": [
-      {
-       "type": "bigtext",
-       "text": "OUT FOR DELIVERY",
-       "color": "#ffd400",
-       "start": 0.45,
-       "size": 90
-      }
-     ]
-    },
-    {
-     "text": "When the box arrived, Gary stared at my porch and went completely silent.",
-     "bg": "porch",
-     "cam": {
-      "z": [
-       1.0,
-       1.12
-      ],
-      "x": [
-       0.5,
-       0.6
-      ],
-      "y": [
-       0.6,
-       0.6
-      ]
-     },
-     "chars": [
-      {
-       "id": "gary",
-       "x": 0.8,
-       "y": 0.88,
-       "s": 0.8,
-       "face": "left",
-       "expr": "shock",
-       "pose": "down",
-       "anim": "shake"
-      }
-     ],
-     "fx": [
-      {
-       "type": "box",
-       "x": 0.38,
-       "y": 0.9,
-       "s": 1.0
-      }
-     ]
-    },
-    {
-     "text": "The next morning, his entire family was waiting in the yard. Armed.",
-     "bg": "fence",
-     "cam": {
-      "z": [
-       1.15,
-       1.0
-      ],
-      "x": [
-       0.6,
-       0.5
-      ],
-      "y": [
-       0.62,
-       0.6
-      ]
-     },
-     "chars": [
-      {
-       "id": "grandma",
-       "x": 0.2,
-       "y": 0.86,
-       "s": 0.8,
-       "face": "right",
-       "expr": "angry",
-       "pose": "hold",
-       "item": "hose"
-      },
-      {
-       "id": "kid1",
-       "x": 0.43,
-       "y": 0.87,
-       "s": 0.55,
-       "face": "right",
-       "expr": "angry",
-       "pose": "hold",
-       "item": "balloon"
-      },
-      {
-       "id": "kid2",
-       "x": 0.6,
-       "y": 0.87,
-       "s": 0.55,
-       "face": "right",
-       "expr": "angry",
-       "pose": "hold",
-       "item": "balloon"
-      },
-      {
-       "id": "gary",
-       "x": 0.82,
-       "y": 0.86,
-       "s": 0.85,
-       "face": "right",
-       "expr": "angry",
-       "pose": "hold",
-       "item": "bucket"
-      }
-     ]
-    },
-    {
-     "text": "Grandma had the garden hose. The kids had balloons. Gary had a bucket.",
-     "bg": "yard",
-     "cam": {
-      "z": [
-       1.35,
-       1.35
-      ],
-      "x": [
-       0.3,
-       0.7
-      ],
-      "y": [
-       0.62,
-       0.62
-      ]
-     },
-     "chars": [
-      {
-       "id": "grandma",
-       "x": 0.2,
-       "y": 0.86,
-       "s": 0.8,
-       "face": "right",
-       "expr": "angry",
-       "pose": "hold",
-       "item": "hose"
-      },
-      {
-       "id": "kid1",
-       "x": 0.43,
-       "y": 0.87,
-       "s": 0.55,
-       "face": "right",
-       "expr": "smug",
-       "pose": "hold",
-       "item": "balloon"
-      },
-      {
-       "id": "kid2",
-       "x": 0.6,
-       "y": 0.87,
-       "s": 0.55,
-       "face": "right",
-       "expr": "angry",
-       "pose": "hold",
-       "item": "balloon"
-      },
-      {
-       "id": "gary",
-       "x": 0.82,
-       "y": 0.86,
-       "s": 0.85,
-       "face": "right",
-       "expr": "smug",
-       "pose": "hold",
-       "item": "bucket"
-      }
-     ]
-    },
-    {
-     "text": "Saturday. Noon. The war began.",
-     "bg": "street",
+     "trans": "zoom",
      "cam": {
       "z": [
        1.0,
@@ -395,7 +408,273 @@
      "chars": [
       {
        "id": "me",
-       "x": 0.15,
+       "x": 0.5,
+       "y": 0.92,
+       "s": 1.2,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "cannon",
+       "lean": 2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 GALLONS",
+       "color": "#7fd3ff",
+       "word": "Three",
+       "dur": 1.0,
+       "size": 120
+      },
+      {
+       "type": "label",
+       "text": "40 FT RANGE",
+       "color": "#ffd23f",
+       "word": "Forty",
+       "dur": 1.0,
+       "size": 120
+      },
+      {
+       "type": "label",
+       "text": "FULL AUTO",
+       "color": "#ff5a5a",
+       "word": "Fully",
+       "size": 120
+      },
+      {
+       "type": "speedlines",
+       "word": "Fully"
+      }
+     ]
+    },
+    {
+     "text": "When the box landed on my porch, Gary stopped smiling.",
+     "bg": "porch",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.6
+      ],
+      "y": [
+       0.62,
+       0.64
+      ]
+     },
+     "chars": [
+      {
+       "id": "gary",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "smug",
+       "pose": "down",
+       "enter": "right",
+       "keys": [
+        {
+         "word": "stopped",
+         "expr": "shock",
+         "pose": "up",
+         "anim": "shake"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "box",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "word": "box"
+      },
+      {
+       "type": "impact",
+       "x": 0.36,
+       "y": 0.82,
+       "word": "box"
+      }
+     ],
+     "punch": [
+      {
+       "word": "stopped",
+       "z": 0.15,
+       "x": 0.75,
+       "y": 0.55
+      }
+     ]
+    },
+    {
+     "text": "But the next morning, his whole family was waiting for me.",
+     "bg": "fence",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.62
+      ]
+     },
+     "chars": [
+      {
+       "id": "grandma",
+       "x": 0.16,
+       "y": 0.87,
+       "s": 0.85,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "hose",
+       "enter": "right"
+      },
+      {
+       "id": "kid1",
+       "x": 0.4,
+       "y": 0.89,
+       "s": 0.85,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "balloon",
+       "enter": "right"
+      },
+      {
+       "id": "kid2",
+       "x": 0.6,
+       "y": 0.89,
+       "s": 0.85,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "balloon",
+       "enter": "right"
+      },
+      {
+       "id": "gary",
+       "x": 0.84,
+       "y": 0.87,
+       "s": 0.85,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "bucket",
+       "enter": "right"
+      }
+     ]
+    },
+    {
+     "text": "Grandma had the hose. The kids had forty balloons. And Gary had a plan.",
+     "bg": "yard",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.45
+      ],
+      "x": [
+       0.18,
+       0.85
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "grandma",
+       "x": 0.14,
+       "y": 0.88,
+       "s": 0.95,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "hose"
+      },
+      {
+       "id": "kid1",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "balloon"
+      },
+      {
+       "id": "kid2",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "balloon"
+      },
+      {
+       "id": "gary",
+       "x": 0.86,
+       "y": 0.88,
+       "s": 0.95,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point",
+       "keys": [
+        {
+         "word": "plan",
+         "expr": "smug",
+         "pose": "hips"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "x40",
+       "color": "#ff4fa3",
+       "word": "forty",
+       "dur": 1.2,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Saturday. Noon. I stepped onto the lawn, aimed at Gary, and pulled the trigger.",
+     "bg": "street",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.15
+      ],
+      "x": [
+       0.35,
+       0.55
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.2,
+       "to": 0.55,
        "y": 0.88,
        "s": 0.95,
        "face": "right",
@@ -403,82 +682,65 @@
        "pose": "hold",
        "item": "cannon",
        "anim": "walk",
-       "to": 0.55
+       "keys": [
+        {
+         "word": "aimed",
+         "anim": "pump"
+        },
+        {
+         "word": "pulled",
+         "anim": "idle",
+         "expr": "happy"
+        }
+       ]
       }
      ],
      "fx": [
       {
-       "type": "bigtext",
+       "type": "label",
        "text": "12:00",
        "color": "#ffffff",
-       "start": 0.1
-      }
-     ]
-    },
-    {
-     "text": "I pumped the cannon twenty times, stepped onto the lawn, and pulled the trigger.",
-     "bg": "fence",
-     "cam": {
-      "z": [
-       1.0,
-       1.08
-      ],
-      "x": [
-       0.45,
-       0.45
-      ],
-      "y": [
-       0.6,
-       0.6
-      ]
-     },
-     "chars": [
-      {
-       "id": "me",
-       "x": 0.25,
-       "y": 0.86,
-       "s": 0.95,
-       "face": "right",
-       "expr": "angry",
-       "pose": "hold",
-       "item": "cannon",
-       "anim": "pump"
+       "word": "Noon",
+       "dur": 1.6,
+       "size": 130
       },
       {
-       "id": "gary",
-       "x": 0.8,
-       "y": 0.86,
-       "s": 0.8,
-       "face": "left",
-       "expr": "smug",
-       "pose": "hold",
-       "item": "bucket"
+       "type": "speedlines",
+       "word": "aimed"
+      }
+     ],
+     "punch": [
+      {
+       "word": "trigger",
+       "z": 0.15
       }
      ]
     },
     {
-     "text": "Nothing happened.",
+     "text": "Nothing.",
      "bg": "fence",
+     "trans": "cut",
+     "pause": 0.55,
      "cam": {
       "z": [
-       1.1,
-       1.35
+       1.5,
+       1.6
       ],
       "x": [
-       0.3,
-       0.28
+       0.42,
+       0.42
       ],
       "y": [
-       0.62,
-       0.62
+       0.55,
+       0.55
       ]
      },
      "chars": [
       {
        "id": "me",
-       "x": 0.25,
-       "y": 0.86,
-       "s": 0.95,
+       "x": 0.33,
+       "y": 0.9,
+       "s": 1.05,
        "face": "right",
        "expr": "shock",
        "pose": "hold",
@@ -489,83 +751,198 @@
       {
        "type": "dud",
        "from": "me",
-       "start": 0.1
+       "start": 0.0
       }
      ]
     },
     {
-     "text": "Gary just smiled. Because Gary had read the reviews.",
+     "text": "Not a single drop.",
      "bg": "fence",
+     "trans": "cut",
      "cam": {
       "z": [
-       1.0,
-       1.12
+       1.2,
+       1.3
       ],
       "x": [
-       0.5,
-       0.5
+       0.42,
+       0.42
       ],
       "y": [
-       0.5,
-       0.48
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.33,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "cannon"
+      }
+     ],
+     "fx": [
+      {
+       "type": "dud",
+       "from": "me",
+       "start": 0.0
+      }
+     ]
+    },
+    {
+     "text": "Gary smiled. Because Gary had read the reviews.",
+     "bg": "fence",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.25,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
       ]
      },
      "chars": [
       {
        "id": "gary",
-       "x": 0.5,
-       "y": 0.92,
-       "s": 1.4,
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.1,
        "face": "left",
        "expr": "smug",
-       "pose": "hold",
-       "item": "bucket"
+       "pose": "hips",
+       "lean": -2,
+       "keys": [
+        {
+         "word": "reviews",
+         "pose": "point"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "gary",
+       "word": "reviews"
       }
      ]
     },
     {
      "text": "It needed batteries.",
      "bg": "fence",
+     "trans": "cut",
+     "pause": 0.45,
      "cam": {
       "z": [
-       1.0,
-       1.15
+       1.3,
+       1.4
       ],
       "x": [
-       0.5,
-       0.5
+       0.45,
+       0.45
       ],
       "y": [
-       0.5,
-       0.45
+       0.58,
+       0.56
       ]
      },
      "chars": [
       {
        "id": "me",
-       "x": 0.5,
-       "y": 0.92,
-       "s": 1.4,
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.1,
        "face": "right",
        "expr": "sad",
        "pose": "hold",
        "item": "cannon",
-       "sweat": true
+       "keys": [
+        {
+         "word": "batteries",
+         "pose": "face",
+         "item": null,
+         "expr": "sad"
+        }
+       ]
       }
      ],
      "fx": [
       {
-       "type": "bigtext",
+       "type": "label",
        "text": "BATTERIES NOT INCLUDED",
        "color": "#ff4d4d",
-       "start": 0.15,
-       "size": 70
+       "word": "batteries",
+       "size": 80,
+       "sfx": "boom"
+      }
+     ],
+     "punch": [
+      {
+       "word": "batteries",
+       "z": 0.1
       }
      ]
     },
     {
-     "text": "And that's when I heard the sprinklers turn on behind me.",
+     "text": "Then I heard a click behind me.",
      "bg": "sprinklers",
+     "trans": "zoom",
+     "pause": 0.5,
+     "cam": {
+      "z": [
+       1.2,
+       1.45
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true,
+       "keys": [
+        {
+         "word": "click",
+         "face": "right",
+         "expr": "shock"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "impact",
+       "on": "me",
+       "word": "click"
+      }
+     ]
+    },
+    {
+     "text": "My own sprinklers turned on.",
+     "bg": "sprinklers",
+     "trans": "flash",
      "cam": {
       "z": [
        1.0,
@@ -583,61 +960,14 @@
      "chars": [
       {
        "id": "me",
-       "x": 0.5,
-       "y": 0.86,
-       "s": 0.95,
-       "face": "left",
-       "expr": "shock",
-       "pose": "hold",
-       "item": "cannon",
-       "sweat": true,
-       "anim": "shake"
-      }
-     ],
-     "fx": [
-      {
-       "type": "sprinklers",
-       "start": 0.55
-      }
-     ]
-    },
-    {
-     "text": "Gary had hacked my sprinklers.",
-     "bg": "sprinklers",
-     "cam": {
-      "z": [
-       1.1,
-       1.0
-      ],
-      "x": [
-       0.5,
-       0.5
-      ],
-      "y": [
-       0.62,
-       0.62
-      ]
-     },
-     "chars": [
-      {
-       "id": "me",
-       "x": 0.4,
-       "y": 0.86,
+       "x": 0.45,
+       "y": 0.88,
        "s": 0.95,
        "face": "right",
        "expr": "wide",
        "pose": "up",
-       "wet": true,
-       "anim": "shake"
-      },
-      {
-       "id": "gary",
-       "x": 0.85,
-       "y": 0.8,
-       "s": 0.55,
-       "face": "left",
-       "expr": "smug",
-       "pose": "point"
+       "anim": "shake",
+       "wet": true
       }
      ],
      "fx": [
@@ -648,15 +978,16 @@
      ]
     },
     {
-     "text": "Grandma laughed so hard she dropped the hose. Even the kids felt bad for me.",
-     "bg": "yard",
+     "text": "Grandma laughed so hard she dropped the hose.",
+     "bg": "sprinklers",
+     "trans": "whip",
      "cam": {
       "z": [
-       1.0,
-       1.1
+       1.05,
+       1.15
       ],
       "x": [
-       0.5,
+       0.45,
        0.5
       ],
       "y": [
@@ -668,40 +999,55 @@
       {
        "id": "grandma",
        "x": 0.3,
-       "y": 0.86,
-       "s": 0.85,
+       "y": 0.87,
+       "s": 0.95,
        "face": "right",
        "expr": "happy",
-       "pose": "up",
-       "anim": "shake"
+       "pose": "hold",
+       "item": "hose",
+       "keys": [
+        {
+         "word": "dropped",
+         "pose": "up",
+         "item": null,
+         "anim": "jump"
+        }
+       ]
       },
       {
        "id": "kid1",
-       "x": 0.6,
-       "y": 0.87,
-       "s": 0.55,
+       "x": 0.62,
+       "y": 0.89,
+       "s": 0.85,
        "face": "left",
-       "expr": "sad",
-       "pose": "down"
+       "expr": "happy",
+       "pose": "up"
       },
       {
        "id": "kid2",
-       "x": 0.78,
-       "y": 0.87,
-       "s": 0.55,
+       "x": 0.82,
+       "y": 0.89,
+       "s": 0.85,
        "face": "left",
-       "expr": "sad",
-       "pose": "down"
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sprinklers",
+       "start": 0.0
       }
      ]
     },
     {
-     "text": "Part two drops tomorrow. Follow so you don't miss what happens next.",
-     "bg": "yard",
+     "text": "Everyone thought Gary hacked my sprinklers.",
+     "bg": "fence",
+     "trans": "whip",
      "cam": {
       "z": [
        1.0,
-       1.08
+       1.1
       ],
       "x": [
        0.5,
@@ -715,42 +1061,185 @@
      "chars": [
       {
        "id": "me",
+       "x": 0.28,
+       "y": 0.87,
+       "s": 0.88,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point",
+       "wet": true
+      },
+      {
+       "id": "gary",
+       "x": 0.74,
+       "y": 0.87,
+       "s": 0.88,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "But Gary can't even turn on his phone.",
+     "bg": "fence",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "gary",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "keys": [
+        {
+         "word": "phone",
+         "expr": "sad",
+         "anim": "shake"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "So who did it?",
+     "bg": "sprinklers",
+     "mood": "sunset",
+     "trans": "zoom",
+     "pause": 0.45,
+     "cam": {
+      "z": [
+       1.2,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
        "x": 0.5,
-       "y": 0.88,
+       "y": 0.9,
        "s": 1.1,
        "face": "right",
-       "expr": "sad",
-       "pose": "down",
-       "wet": true
+       "expr": "angry",
+       "pose": "hips",
+       "look": 0
       }
      ],
      "fx": [
       {
-       "type": "bigtext",
+       "type": "label",
+       "text": "WHO?!",
+       "color": "#ffd23f",
+       "word": "who",
+       "size": 170
+      },
+      {
+       "type": "speedlines",
+       "start": 0.0
+      }
+     ],
+     "punch": [
+      {
+       "word": "who",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "Part two drops tomorrow. Follow, or you'll never find out.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.62,
+       0.62
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.88,
+       "s": 0.9,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      },
+      {
+       "id": "grandma",
+       "x": 0.75,
+       "y": 0.87,
+       "s": 0.88,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips",
+       "keys": [
+        {
+         "word": "never",
+         "expr": "happy"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
        "text": "PART 2 \u2192",
-       "color": "#ffd400",
+       "color": "#ffd23f",
        "start": 0.0,
-       "size": 120
+       "size": 140
       }
      ]
     }
-   ],
-   "card": {
-    "title": "MY NEIGHBOR\nDECLARED WAR",
-    "sub": "...with a $2 water pistol"
-   }
+   ]
   },
   {
    "part": 2,
    "recap": "Last time, Gary hacked my sprinklers.",
-   "outline": "Me buys 48 batteries at 6am. Plans revenge: sneaks into Gary's garage at night, finds his prized vintage car with the sunroof open. Fills the car with water balloons. Next morning Gary opens the door... but Grandma is sitting in the driver's seat.",
-   "cliffhanger": "Grandma switched sides \u2014 she offers me a deal."
+   "outline": "Recap: 'Gary's family soaked me and someone hacked my sprinklers.' Batteries arrive at 6 a.m.; I raid Gary's yard; Gary is soaked, but sprinklers fire again at the exact moment. I check the sprinkler app log: last login user 'NANA_1954'. I realize grandma isn't on Gary's side \u2014 she's on nobody's side.",
+   "cliffhanger": "Then I saw who was standing in my kitchen.",
+   "hook": "I finally got batteries. Time for revenge."
   },
   {
    "part": 3,
    "recap": "Last time, Grandma offered me a deal.",
-   "outline": "Grandma reveals she hacked the sprinklers, not Gary, because both of us forgot her birthday. Final battle: everyone vs Grandma. She wins with the pool. Ending twist: Gary orders the same $400 cannon. It also needs batteries. Final shot: both of us soaked, laughing.",
-   "cliffhanger": null
+   "outline": "Reveal: grandma hacked the sprinklers because last summer I mowed over her prize roses. Gary and I team up against her; epic final battle; she beats us both with a leaf blower full of water balloons. Ending twist: next day grandma buys the same Mega Soaker 9000 \u2014 with batteries.",
+   "cliffhanger": "Next week: grandma vs. the whole street. Follow for the new series.",
+   "hook": "Grandma was in my kitchen. Holding my phone."
   }
  ]
 }
