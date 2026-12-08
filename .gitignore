@@ -1,4 +1,4 @@
-models/
+models
 __pycache__/
 test/
 kaggle_out/
