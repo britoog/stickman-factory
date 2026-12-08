@@ -3,31 +3,35 @@
 | | YouTube | TikTok | Instagram |
 |---|---|---|---|
 | Idioma | Inglês | Português | Português |
-| Nome | **Neighborhood Chaos** | **Caos na Vizinhança** | **Caos na Vizinhança** |
-| @ (verificar se está livre) | @NeighborhoodChaos → @NeighborhoodChaosTV | @caosnavizinhanca → @caosnavizinhanca.tv | @caosnavizinhanca → @caosnavizinhanca.tv |
+| Nome | **Worst Idea Ever** | **Pior Ideia da Minha Vida** | **Pior Ideia da Minha Vida** |
+| @ (verificar se está livre) | @WorstIdeaEver → @WorstIdeaEverTV → @TheWorstIdeaEver | @piorideiadaminhavida → @piorideia.tv | @piorideiadaminhavida → @piorideia.tv |
 | Avatar | `avatar_en.png` | `avatar_pt.png` | `avatar_pt.png` |
 | Banner | `banner_youtube_en.png` (2560x1440) | n/a | n/a |
 | País da conta | Brasil | Brasil | Brasil |
 
+Conceito: cada história é uma "ideia que parecia boa e deu muito errado", contada em primeira pessoa,
+em até 3 partes. **Cada série tem elenco e cenários novos.** O que se repete é o formato, o mascote
+(a lâmpada rachada) e a identidade visual (amarelo e preto, legenda karaokê).
+
 ## Bios
 **YouTube (EN):**
-> Animated stories from the craziest street in America. 🏡💦
+> Animated stories of ideas that went horribly wrong. 💡💥
 > New episode every day. Every story has 3 parts, so don't miss the ending.
 
 **TikTok (PT):**
-> As histórias mais absurdas da vizinhança 🏡💦
+> Ideias que pareciam boas… e deram MUITO errado 💡💥
 > Parte nova todo dia. Me segue pra ver o final!
 
 **Instagram (PT):**
-> Histórias animadas da rua mais doida do Brasil 🏡
+> Histórias animadas de ideias que deram muito errado 💡💥
 > Episódio novo todo dia
 > 👇 Achadinhos das histórias
 > (link na bio: página de afiliados, fase 2)
 
 ## Passo a passo (feito por você, com seu e-mail e celular)
-1. **E-mail dedicado:** crie um Gmail novo para a operação (ex.: caosnavizinhanca@gmail.com) e use em tudo.
+1. **E-mail dedicado:** crie um Gmail novo para a operação (ex.: worstideaever.tv@gmail.com) e use em tudo.
 2. **YouTube:**
-   - entre com o Gmail → youtube.com → Criar canal → nome "Neighborhood Chaos";
+   - entre com o Gmail → youtube.com → Criar canal → nome "Worst Idea Ever";
    - Personalizar canal: avatar, banner, descrição em inglês, idioma do canal **inglês**;
    - Configurações → Canal → País: **Brasil**;
    - verifique o telefone (libera vídeos acima de 15 min e miniaturas personalizadas).
