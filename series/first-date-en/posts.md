@@ -20,7 +20,7 @@ Settings for every part: Language **English** · Altered/synthetic content: **Ye
 **Title:** 15 Minutes And A Lemon Saved My First Date 🍋 (Part 3, Finale)
 **Description:**
 > The ending nobody saw coming. My future mother-in-law lied for me.
-> Follow for the next worst idea of my life!
+> Follow, the next one was supposed to be easy too!
 > #animation #storytime #firstdate #lemonpasta #funny #shorts
 
 ## Tips

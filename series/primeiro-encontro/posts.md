@@ -8,7 +8,7 @@ Palavra-chave do direct: **RECEITA** → Jantar Pra Impressionar (link do Kiwify
 >
 > 👉 Comenta **RECEITA** que eu te mando no direct as 25 receitas fáceis que eu queria ter tido naquela noite.
 >
-> #historiasanimadas #primeiroencontro #cozinhar #receitasfaceis #humor #animação #piorideia
+> #historiasanimadas #primeiroencontro #cozinhar #receitasfaceis #humor #animação #eraprasersimples
 
 **TikTok:**
 > Tentei cozinhar pra impressionar no primeiro encontro 🔥 parte 1/3 #historiasanimadas #primeiroencontro #humor #receitasfaceis #fy
@@ -20,7 +20,7 @@ Palavra-chave do direct: **RECEITA** → Jantar Pra Impressionar (link do Kiwify
 >
 > 👉 Comenta **RECEITA** que eu te mando no direct.
 >
-> #historiasanimadas #primeiroencontro #sogra #cozinhar #humor #animação #piorideia
+> #historiasanimadas #primeiroencontro #sogra #cozinhar #humor #animação #eraprasersimples
 
 **TikTok:**
 > Pedi pizza escondido... e o entregador gritou meu nome na frente da sogra 🍕💀 parte 2/3 #historiasanimadas #humor #sogra #fy
@@ -31,7 +31,7 @@ Palavra-chave do direct: **RECEITA** → Jantar Pra Impressionar (link do Kiwify
 >
 > 👉 Comenta **RECEITA** que eu te mando no direct as 25 receitas, inclusive o macarrão de limão.
 >
-> #historiasanimadas #receitasfaceis #macarraodelimao #primeiroencontro #humor #animação #piorideia
+> #historiasanimadas #receitasfaceis #macarraodelimao #primeiroencontro #humor #animação #eraprasersimples
 
 **TikTok:**
 > O final que ninguém esperava 🍋 parte 3/3 #historiasanimadas #receitasfaceis #humor #fy

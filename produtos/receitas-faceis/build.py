@@ -9,7 +9,7 @@ from receitas import DESTAQUE, SECOES
 AQUI = os.path.dirname(os.path.abspath(__file__))
 TITULO = "Jantar Pra Impressionar"
 SUBTITULO = "25 receitas fáceis pra quem não sabe cozinhar"
-CANAL = "Pior Ideia da Minha Vida"
+CANAL = "Era Pra Ser Simples"
 
 EMOJI_RE = re.compile(
     "([\U0001F300-\U0001FAFF☀-➿⭐⬆↔-↪⏰-⏺]️?)"
@@ -110,7 +110,7 @@ add(em("""
 <p>Esse episódio me ensinou uma coisa: <b>impressionar alguém com comida não tem nada a ver com receita difícil</b>. Tem a ver com fazer o simples direito, servir bonito e não colocar fogo em nada.</p>
 <p>Por isso juntei aqui as 25 receitas que eu gostaria de ter tido naquela noite. Todas com ingrediente de supermercado comum, passo a passo sem termo de chef e duas dicas em cada uma: o erro que você não pode cometer e o truque pra deixar o prato com cara de restaurante.</p>
 <p>Se eu consegui, você consegue. E provavelmente sem chamar os bombeiros.</p>
-<p class="assinatura">Leo 🍝<br><span style="font-weight:500;font-size:10pt;color:#5B5866">do canal """ + CANAL + """ (que, como o nome diz, é especialista em ideias ruins; essa aqui é uma das boas)</span></p>
+<p class="assinatura">Leo 🍝<br><span style="font-weight:500;font-size:10pt;color:#5B5866">do canal """ + CANAL + """ (onde tudo era pra ser simples e nunca é; essas receitas são a exceção)</span></p>
 </div>
 """), sumario="Eu também não sabia fritar um ovo…")
 

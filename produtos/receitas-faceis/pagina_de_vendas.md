@@ -141,5 +141,5 @@ Você tem 7 dias de garantia. É só pedir o reembolso pela plataforma e o valor
 
 ## Rodapé
 
-© [ano] Pior Ideia da Minha Vida · [Nome/CNPJ ou CPF do responsável] · [e-mail de suporte]
+© [ano] Era Pra Ser Simples · [Nome/CNPJ ou CPF do responsável] · [e-mail de suporte]
 Este produto não garante resultados específicos. As receitas são orientações caseiras; verifique alergias e restrições alimentares de quem vai comer.

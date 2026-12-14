@@ -1,6 +1,6 @@
 # Jantar Pra Impressionar: 25 receitas fáceis pra quem não sabe cozinhar
 
-Infoproduto (e-book em PDF) ligado à série animada **"Tentei cozinhar pra impressionar no primeiro encontro"** do canal *Pior Ideia da Minha Vida*. O CTA dos vídeos ("Comente RECEITA que eu te mando no direct") entrega o link de checkout deste produto.
+Infoproduto (e-book em PDF) ligado à série animada **"Tentei cozinhar pra impressionar no primeiro encontro"** do canal *Era Pra Ser Simples*. O CTA dos vídeos ("Comente RECEITA que eu te mando no direct") entrega o link de checkout deste produto.
 
 - **Preço sugerido:** R$ 27,00 (use preço "de/por" só se ele tiver existido de verdade)
 - **Formato:** PDF A4, 43 páginas

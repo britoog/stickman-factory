@@ -27,7 +27,8 @@ Siga `docs/ROTEIRO.md` à risca: gancho, volta no tempo, escalada, virada em ~70
 
 - **História nova de verdade:** personagens novos (nomes, roupas, cabelos, cores diferentes) e
   ambientes novos. Veja as séries que já existem em `series/` para não repetir tema, cenário ou piada.
-  Tema geral do canal: "a pior ideia da minha vida": decisões ruins do dia a dia que escalam.
+  Tema geral do canal ("Era Pra Ser Simples" / "It Was Supposed To Be Easy"): uma coisa do dia a dia que era pra ser
+  simples e sai do controle. Pode ser qualquer área (cozinha, trabalho, viagem, família, dinheiro, namoro, mudança…).
 - **3 partes**, cada uma com **mais de 60 s** (≈ 180–200 palavras com `speed` 1.05–1.08).
 - Crie as pastas `series/<slug-pt>/` e `series/<slug-en>/`, cada uma com `series.json` e `posts.json`
   (copie o formato de `series/primeiro-encontro/` e `series/first-date-en/`).

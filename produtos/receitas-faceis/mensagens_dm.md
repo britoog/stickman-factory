@@ -13,7 +13,7 @@ No Instagram, a mensagem automática para quem comentou é uma resposta única. 
 
 **Versão principal**
 ```
-Oi, {{NOME}}! 🍋 Aqui é o Leo, do "Pior Ideia da Minha Vida".
+Oi, {{NOME}}! 🍋 Aqui é o Leo, do "Era Pra Ser Simples".
 
 Prometido é devido: o macarrão cremoso de limão que salvou meu encontro está no meu e-book "Jantar Pra Impressionar", com mais 24 receitas fáceis pra quem não sabe cozinhar:
 👉 {{LINK}}
