@@ -21,12 +21,14 @@ em até 3 partes. **Cada série tem elenco e cenários novos.** O que se repete 
 **TikTok (PT):**
 > Ideias que pareciam boas… e deram MUITO errado 💡💥
 > Parte nova todo dia. Me segue pra ver o final!
+> 👇 As receitas da história estão aqui
+> (link na bio: o link do produto no Kiwify)
 
 **Instagram (PT):**
 > Histórias animadas de ideias que deram muito errado 💡💥
 > Episódio novo todo dia
-> 👇 Achadinhos das histórias
-> (link na bio: página de afiliados, fase 2)
+> 💬 Comenta a palavra do vídeo que eu te mando o link no direct
+> (link na bio: o link do produto no Kiwify)
 
 ## Passo a passo (feito por você, com seu e-mail e celular)
 1. **E-mail dedicado:** crie um Gmail novo para a operação (ex.: worstideaever.tv@gmail.com) e use em tudo.
@@ -43,4 +45,5 @@ em até 3 partes. **Cada série tem elenco e cenários novos.** O que se repete 
    - Configurações → Tipo de conta → **Conta profissional (Criador de conteúdo)**;
    - crie uma **Página do Facebook** e vincule a ela (necessário para postar via API depois).
 5. **Aquecimento:** nos primeiros 3–5 dias, use cada conta como usuário normal: siga perfis do nicho, assista e curta. Só depois comece a postar.
-6. Me avise quando estiver pronto. Aí eu configuro a postagem automática (YouTube Data API, Graph API do Instagram e TikTok).
+6. **Postagem automática:** crie uma conta grátis no Buffer, conecte os 3 canais e gere a chave da API
+   (passo a passo em `automacao/postagem/README.md`). A chave vai pelo formulário seguro, nunca no chat.
