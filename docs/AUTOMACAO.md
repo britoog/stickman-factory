@@ -1,0 +1,73 @@
+# Rotina diária automática
+
+Uma tarefa agendada do Claude abre uma sessão nova na nuvem uma vez por dia e segue este arquivo
+do começo ao fim. Para mudar o comportamento, edite este arquivo (não precisa mexer na tarefa).
+
+Visão geral: **escrever séries novas → renderizar → conferir → publicar no branch `midia` →
+agendar no Buffer → commitar → resumir.**
+
+## 0. Preparação
+- Trabalhe no branch `main` do repositório e comece com `git pull`.
+- Confira se `models/kokoro-v1.0.onnx` existe (o script de preparação do ambiente baixa).
+  Se não existir, baixe de `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/`.
+- Leia `automacao/postagem/config.json` e rode `python3 automacao/postagem/agendar.py` para ver a fila.
+
+## 1. Decidir quanto produzir
+- **Estoque** = séries em `ordem_series` que ainda têm alguma parte fora de `automacao/postagem/fila.json`.
+- Conte o estoque de PT (lang `pt-br`) e de EN (lang `en-us`) separadamente.
+- Se o estoque de um idioma tiver **menos de 3 séries**, crie **1 história nova** (versão PT + versão EN).
+  Se tiver menos de 2, crie até 2.
+- Se o Buffer ainda não estiver configurado (`channel_id` vazio em `config.json`), não passe de 4 séries
+  em estoque: não adianta acumular.
+
+## 2. Escrever a série
+Siga `docs/ROTEIRO.md` à risca: gancho, volta no tempo, escalada, virada em ~70%, callback, cliffhanger.
+
+- **História nova de verdade:** personagens novos (nomes, roupas, cabelos, cores diferentes) e
+  ambientes novos. Veja as séries que já existem em `series/` para não repetir tema, cenário ou piada.
+  Tema geral do canal: "a pior ideia da minha vida": decisões ruins do dia a dia que escalam.
+- **3 partes**, cada uma com **mais de 60 s** (≈ 180–200 palavras com `speed` 1.05–1.08).
+- Crie as pastas `series/<slug-pt>/` e `series/<slug-en>/`, cada uma com `series.json` e `posts.json`
+  (copie o formato de `series/primeiro-encontro/` e `series/first-date-en/`).
+  - PT: `"lang": "pt-br"`, vozes `pm_alex`/`pf_dora`/`pm_santa`, `targets: ["instagram", "tiktok"]`.
+  - EN: `"lang": "en-us"`, vozes `am_michael`/`af_heart`/`bf_emma`/`am_puck`/`am_santa`, `targets: ["youtube"]`,
+    legenda com `title` (até 100 caracteres) e `text`; termina pedindo pra seguir/inscrever, sem CTA de produto.
+  - Toda âncora `{"word": ...}` precisa existir no texto da cena (confira com um script antes de renderizar).
+- **Produto (só PT):** se o tema combinar com um produto que já existe em `produtos/` (hoje:
+  `receitas-faceis`, palavra **RECEITA**), use o produto: `product` no `series.json`, cena final com fx `cta`
+  e "Comenta PALAVRA que eu te mando no direct" na legenda do Instagram (no TikTok: "link na bio").
+  Se não combinar, **não force**: termine com "segue pra ver a parte X" e, no resumo final,
+  sugira um produto novo que combinaria (criar produto, Kiwify e ManyChat é com o dono do canal).
+- Cenários: use os que o `factory2.py` já tem ou **acrescente um novo** na classe `BG` quando a história pedir
+  (é o jeito de manter a variedade). Mesma coisa para itens e efeitos.
+
+## 3. Renderizar e conferir
+```bash
+python3 factory2.py series/<slug> 1      # repita para as partes 2 e 3, PT e EN
+SERIES=series/<slug> PART=1 python3 tools/sheet.py
+```
+- Abra a folha de contato (`series/<slug>/out/sheet_partN.png`) e confira: rostos visíveis, legenda sem cobrir
+  rosto, personagem certo em cada cena, nada cortado, cenário coerente. Corrija e renderize de novo se precisar.
+- Confira a duração com `ffprobe` (todas as partes > 60 s). Se faltar, acrescente uma cena que faça sentido.
+
+## 4. Publicar e agendar
+- Acrescente os slugs novos ao final de `ordem_series` em `automacao/postagem/config.json`
+  (alterne: história nova PT e EN entram juntas).
+- Rode `python3 automacao/postagem/agendar.py --enviar`. Ele:
+  1. publica no branch `midia` todo vídeo ainda não postado (e tira os antigos);
+  2. agenda no Buffer o que couber (limite de 10 por canal, 2 horários por dia, partes em dias seguidos);
+  3. grava o que foi agendado em `automacao/postagem/fila.json`.
+- Se a chamada ao Buffer falhar com erro de campo/tipo, rode `python3 automacao/postagem/buffer.py schema`
+  (e `schema <NomeDoTipo>`) e ajuste `montar_input` em `buffer.py` ao formato real. Se o erro for de
+  autenticação (401/403), não tente contornar: anote no resumo que a chave do Buffer precisa ser refeita.
+
+## 5. Commitar e resumir
+- Não commite vídeos nem arquivos de `out/` (o `.gitignore` já cuida). Commite as séries novas,
+  `config.json`, `fila.json` e qualquer melhoria no motor, e dê `git push origin main`.
+- Termine com um resumo curto em português: séries criadas (título PT/EN e o gancho), posts agendados
+  (plataforma, dia e hora), problemas encontrados e o que precisa do dono do canal.
+
+## Regras
+- Nunca interaja com contas (curtir, comentar, seguir): só publicar o que foi produzido.
+- Nada de conteúdo que imite outro canal, marca ou pessoa real. Histórias originais.
+- Nada de promessa falsa sobre os produtos.

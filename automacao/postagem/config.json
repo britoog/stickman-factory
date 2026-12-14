@@ -1,0 +1,40 @@
+{
+  "repo": "britoog/stickman-factory",
+  "buffer_endpoint": "https://api.buffer.com",
+  "limite_fila_por_canal": 10,
+  "intervalo_min_entre_partes_horas": 20,
+  "antecedencia_min_horas": 1,
+  "canais": {
+    "instagram": {
+      "channel_id": "",
+      "fuso": "America/Sao_Paulo",
+      "horarios": [
+        "12:00",
+        "19:00"
+      ]
+    },
+    "tiktok": {
+      "channel_id": "",
+      "fuso": "America/Sao_Paulo",
+      "horarios": [
+        "12:30",
+        "19:30"
+      ]
+    },
+    "youtube": {
+      "channel_id": "",
+      "fuso": "America/New_York",
+      "horarios": [
+        "12:00",
+        "19:00"
+      ],
+      "categoria_id": "23",
+      "privacidade": "public"
+    }
+  },
+  "ordem_series": [],
+  "series_postadas_manualmente": [
+    "primeiro-encontro",
+    "first-date-en"
+  ]
+}

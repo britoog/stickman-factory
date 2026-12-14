@@ -1,0 +1,165 @@
+"""Agenda no Buffer as partes já renderizadas, sem passar do limite da fila.
+
+  python3 agendar.py            # simula (não chama o Buffer) e mostra o plano
+  python3 agendar.py --enviar   # sobe os vídeos e agenda de verdade
+  python3 agendar.py --status   # mostra a fila salva
+
+Regras:
+- cada série em `ordem_series` (config.json) tem `series/<serie>/posts.json`
+  com as legendas e as plataformas (`targets`);
+- partes da mesma série saem em ordem, com no mínimo
+  `intervalo_min_entre_partes_horas` entre uma e outra (o vídeo diz "parte 2 amanhã");
+- cada canal usa os horários fixos dele e nunca passa de `limite_fila_por_canal`
+  posts agendados no futuro (o plano grátis do Buffer aceita 10);
+- o que foi agendado fica em `fila.json` (commitado), então a próxima execução continua de onde parou.
+"""
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+AQUI = Path(__file__).parent
+ROOT = AQUI.parents[1]
+CFG = json.loads((AQUI / "config.json").read_text())
+FILA = AQUI / "fila.json"
+UTC = dt.timezone.utc
+
+
+def carregar_fila():
+    return json.loads(FILA.read_text()) if FILA.exists() else {"posts": []}
+
+
+def salvar_fila(f):
+    f["posts"].sort(key=lambda p: p["due_at"])
+    FILA.write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n")
+
+
+def pendentes():
+    """Todos os (série, parte, plataforma) que ainda precisam ser postados, em ordem."""
+    feitos = {(p["serie"], p["parte"], p["plataforma"]) for p in carregar_fila()["posts"]}
+    out = []
+    for serie in CFG["ordem_series"]:
+        pj = ROOT / "series" / serie / "posts.json"
+        if not pj.exists():
+            print(f"! {serie}: sem posts.json, pulando")
+            continue
+        posts = json.loads(pj.read_text())
+        for parte in sorted(posts["parts"], key=int):
+            for plat in posts["targets"]:
+                if (serie, int(parte), plat) not in feitos:
+                    out.append((serie, int(parte), plat, posts["parts"][parte][plat]))
+    return out
+
+
+def proximos_horarios(plat, depois_de):
+    c = CFG["canais"][plat]
+    tz = ZoneInfo(c["fuso"])
+    dia = depois_de.astimezone(tz).date()
+    while True:
+        for h in c["horarios"]:
+            hh, mm = map(int, h.split(":"))
+            t = dt.datetime(dia.year, dia.month, dia.day, hh, mm, tzinfo=tz)
+            if t > depois_de:
+                yield t.astimezone(UTC)
+        dia += dt.timedelta(days=1)
+
+
+def planejar(agora=None):
+    agora = agora or dt.datetime.now(UTC)
+    fila = carregar_fila()
+    usados = {(p["plataforma"], p["due_at"]) for p in fila["posts"]}
+    ultimo = {}  # (serie, plataforma) -> due_at da última parte
+    for p in fila["posts"]:
+        k = (p["serie"], p["plataforma"])
+        ultimo[k] = max(ultimo.get(k, ""), p["due_at"])
+    no_futuro = {}
+    for p in fila["posts"]:
+        if dt.datetime.fromisoformat(p["due_at"]) > agora:
+            no_futuro[p["plataforma"]] = no_futuro.get(p["plataforma"], 0) + 1
+
+    gap = dt.timedelta(hours=CFG["intervalo_min_entre_partes_horas"])
+    minimo = agora + dt.timedelta(hours=CFG["antecedencia_min_horas"])
+    plano, bloqueadas = [], set()
+    for serie, parte, plat, legenda in pendentes():
+        if (serie, plat) in bloqueadas:
+            continue  # uma parte anterior não coube: não pula na frente dela
+        if no_futuro.get(plat, 0) >= CFG["limite_fila_por_canal"]:
+            bloqueadas.add((serie, plat))
+            continue
+        desde = minimo
+        if (serie, plat) in ultimo:
+            desde = max(desde, dt.datetime.fromisoformat(ultimo[(serie, plat)]) + gap)
+        for t in proximos_horarios(plat, desde):
+            iso = t.isoformat().replace("+00:00", "Z")
+            if (plat, iso) not in usados:
+                break
+        usados.add((plat, iso))
+        ultimo[(serie, plat)] = iso
+        no_futuro[plat] = no_futuro.get(plat, 0) + 1
+        plano.append({"serie": serie, "parte": parte, "plataforma": plat,
+                      "due_at": iso, "legenda": legenda})
+    return plano
+
+
+def video_local(serie, parte):
+    f = ROOT / "series" / serie / "out" / f"part{parte}_v2.mp4"
+    return f if f.exists() else None
+
+
+def hospedar(plano, agora=None):
+    """Mantém no branch de mídia os vídeos ainda não postados e os postados há menos de 3 dias."""
+    import hospedagem
+    agora = agora or dt.datetime.now(UTC)
+    precisa = {(s, p) for s, p, _, _ in pendentes()}
+    precisa |= {(p["serie"], p["parte"]) for p in carregar_fila()["posts"]
+                if dt.datetime.fromisoformat(p["due_at"]) > agora - dt.timedelta(days=3)}
+    disp = hospedagem.sincronizar({k: video_local(*k) for k in sorted(precisa)})
+    falta = sorted({(i["serie"], i["parte"]) for i in plano} - disp)
+    for s, p in falta:
+        print(f"! {s} parte {p}: vídeo não renderizado nesta máquina nem publicado antes")
+    return disp
+
+
+def enviar(plano):
+    import buffer
+    import hospedagem
+    disp = hospedar(plano)
+    fila = carregar_fila()
+    for item in plano:
+        plat, c = item["plataforma"], CFG["canais"][item["plataforma"]]
+        if not c["channel_id"]:
+            print(f"! {plat}: channel_id vazio em config.json (rode `python3 buffer.py canais`)")
+            continue
+        if (item["serie"], item["parte"]) not in disp:
+            continue
+        url = hospedagem.url(item["serie"], item["parte"])
+        leg = item["legenda"]
+        texto, titulo = (leg["text"], leg["title"]) if isinstance(leg, dict) else (leg, None)
+        inp = buffer.montar_input(plat, c, texto, url, item["due_at"], titulo)
+        post = buffer.criar_post(inp)
+        fila["posts"].append({k: item[k] for k in ("serie", "parte", "plataforma", "due_at")}
+                             | {"buffer_id": post["id"], "video": url})
+        salvar_fila(fila)  # salva a cada post: se cair no meio, não duplica
+        print(f"✓ {plat:<9} {item['due_at']}  {item['serie']} parte {item['parte']}")
+
+
+def mostrar(plano, titulo):
+    print(titulo)
+    for p in plano:
+        tz = ZoneInfo(CFG["canais"][p["plataforma"]]["fuso"])
+        local = dt.datetime.fromisoformat(p["due_at"]).astimezone(tz).strftime("%a %d/%m %H:%M")
+        print(f"  {p['plataforma']:<9} {local} ({tz.key.split('/')[-1]})  {p['serie']} parte {p['parte']}")
+    if not plano:
+        print("  (nada)")
+
+
+if __name__ == "__main__":
+    if "--hospedar" in sys.argv:  # só sobe os vídeos (teste)
+        print(sorted(hospedar(planejar())))
+    elif "--status" in sys.argv:
+        mostrar(carregar_fila()["posts"], "Fila salva:")
+    elif "--enviar" in sys.argv:
+        enviar(planejar())
+    else:
+        mostrar(planejar(), "Simulação (nada foi enviado):")

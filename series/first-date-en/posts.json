@@ -1,0 +1,27 @@
+{
+ "series": "first-date-en",
+ "lang": "en-us",
+ "targets": [
+  "youtube"
+ ],
+ "parts": {
+  "1": {
+   "youtube": {
+    "title": "I Tried Cooking To Impress My Date… And Almost Burned The Building Down 🔥 (Part 1)",
+    "text": "I can't fry an egg. So obviously I tried making shrimp risotto for a first date. What could go wrong?\nPart 2 drops tomorrow. Subscribe so you don't miss it!\n#animation #storytime #firstdate #cooking #funny #shorts"
+   }
+  },
+  "2": {
+   "youtube": {
+    "title": "Her Mom Is A Professional Chef… And I Ordered Pizza 💀 (Part 2)",
+    "text": "I told a professional chef that my burnt risotto was \"a French technique\". Then the pizza guy showed up.\nPart 3 tomorrow. Subscribe!\n#animation #storytime #firstdate #cooking #funny #shorts"
+   }
+  },
+  "3": {
+   "youtube": {
+    "title": "15 Minutes And A Lemon Saved My First Date 🍋 (Part 3, Finale)",
+    "text": "The ending nobody saw coming. My future mother-in-law lied for me.\nFollow for the next worst idea of my life!\n#animation #storytime #firstdate #lemonpasta #funny #shorts"
+   }
+  }
+ }
+}
