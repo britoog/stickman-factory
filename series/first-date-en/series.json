@@ -1,0 +1,2738 @@
+{
+ "title": "I tried cooking to impress on a first date",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "characters": {
+  "me": {
+   "name": "LEO",
+   "role": "me",
+   "shirt": "#3a7bd5",
+   "hair": "short",
+   "hair_color": "#2b1d14",
+   "skin": "#e0ac69",
+   "pants": "#2d2d3a"
+  },
+  "julia": {
+   "name": "JULIA",
+   "role": "the crush",
+   "shirt": "#e84a5f",
+   "hair": "long",
+   "hair_color": "#5a3825",
+   "skin": "#f1c27d",
+   "pants": "#3b3b58",
+   "voice": "af_heart"
+  },
+  "celia": {
+   "name": "MRS. CELIA",
+   "role": "her mom (a chef)",
+   "shirt": "#f7f7f7",
+   "belt": "#e74c3c",
+   "hair": "bun",
+   "hair_color": "#8a8a8a",
+   "glasses": "round",
+   "skin": "#c68642",
+   "pants": "#444455",
+   "voice": "bf_emma"
+  },
+  "caixa": {
+   "name": "JORGE",
+   "role": "the cashier",
+   "shirt": "#2ecc71",
+   "hair": "cap",
+   "cap": "#e74c3c",
+   "skin": "#8d5524",
+   "pants": "#2d3e5c",
+   "beard": "#2b1d14"
+  },
+  "rafa": {
+   "name": "RAFA",
+   "role": "my friend",
+   "shirt": "#f39c12",
+   "hair": "spiky",
+   "hair_color": "#c0392b",
+   "skin": "#ffdbac",
+   "pants": "#34495e",
+   "glasses": "sun",
+   "voice": "am_puck"
+  },
+  "entregador": {
+   "name": "DELIVERY GUY",
+   "role": "the traitor",
+   "shirt": "#e74c3c",
+   "hair": "cap",
+   "cap": "#f1c40f",
+   "skin": "#c68642",
+   "pants": "#2d3e5c",
+   "voice": "am_santa"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "This is me, putting out a kitchen fire, five minutes before my first date.",
+     "bg": "kitchen",
+     "mood": "night",
+     "card": {
+      "title": "I TRIED COOKING\nTO IMPRESS HER",
+      "sub": "...and almost burned the building down"
+     },
+     "cam": {
+      "z": [
+       1.0,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.55
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "extinguisher",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "fire",
+       "start": 0.0
+      },
+      {
+       "type": "smoke",
+       "start": 0.0
+      },
+      {
+       "type": "alarm",
+       "start": 0.0,
+       "beeps": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "date",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "And it all started with one sentence.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.92,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "julia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.92,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "I love a man who can cook.",
+     "bg": "dining",
+     "mood": "night",
+     "speaker": "julia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "julia",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "julia",
+       "start": 0.3
+      }
+     ]
+    },
+    {
+     "text": "And I said: I'm an amazing cook.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.35,
+       0.35
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips",
+       "lean": 2
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Fun fact: I can't even fry an egg.",
+     "bg": "kitchen",
+     "trans": "zoom",
+     "pause": 0.4,
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "pan",
+       "keys": [
+        {
+         "word": "egg",
+         "expr": "sad",
+         "anim": "shake"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "x": 540,
+       "y": 1450,
+       "word": "egg"
+      },
+      {
+       "type": "label",
+       "text": "SKILL LEVEL: ZERO",
+       "color": "#ff5a5a",
+       "word": "egg",
+       "size": 120
+      }
+     ],
+     "punch": [
+      {
+       "word": "egg",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "So I did what any responsible adult would do.",
+     "bg": "kitchen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.48,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "responsible",
+       "z": 0.1
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "I watched one three minute video about shrimp risotto, and suddenly I was a chef.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.25
+      ],
+      "x": [
+       0.48,
+       0.48
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.46,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "keys": [
+        {
+         "word": "chef",
+         "expr": "happy",
+         "pose": "up",
+         "item": null
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 MIN",
+       "color": "#7fd3ff",
+       "word": "three",
+       "dur": 1.2,
+       "size": 120
+      },
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "chef"
+      }
+     ]
+    },
+    {
+     "text": "At the store, I spent three hundred and eighty dollars on ingredients I couldn't even pronounce.",
+     "bg": "market",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "bag"
+      },
+      {
+       "id": "caixa",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "normal",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "dollars",
+         "expr": "shock",
+         "pose": "up"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "$380",
+       "color": "#3ddc5a",
+       "word": "three",
+       "size": 160,
+       "sfx": "ding"
+      }
+     ],
+     "punch": [
+      {
+       "word": "dollars",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Saffron. Real parmesan. Giant shrimp.",
+     "bg": "market",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.35
+      ],
+      "x": [
+       0.35,
+       0.35
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "bag"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SAFFRON",
+       "color": "#ffd23f",
+       "word": "Saffron",
+       "dur": 1.0,
+       "size": 120
+      },
+      {
+       "type": "label",
+       "text": "PARMESAN",
+       "color": "#fff2b0",
+       "word": "parmesan",
+       "dur": 1.3,
+       "size": 120
+      },
+      {
+       "type": "label",
+       "text": "GIANT SHRIMP",
+       "color": "#ff8a65",
+       "word": "Giant",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "Saturday, seven PM. The date was at eight. Plenty of time.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "pan"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "7:00 PM",
+       "color": "#ffffff",
+       "word": "seven",
+       "dur": 2.2,
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "At seven ten, the rice turned into glue.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.57
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "pan",
+       "keys": [
+        {
+         "word": "glue",
+         "expr": "shock"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "7:10 PM",
+       "color": "#ffffff",
+       "start": 0.0,
+       "dur": 1.2,
+       "size": 110,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "GLUE",
+       "color": "#ff5a5a",
+       "word": "glue",
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "At seven twenty, the shrimp turned into rubber.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.57
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "pan",
+       "keys": [
+        {
+         "word": "rubber",
+         "anim": "shake"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "7:20 PM",
+       "color": "#ffffff",
+       "start": 0.0,
+       "dur": 1.2,
+       "size": 110,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "RUBBER",
+       "color": "#ff5a5a",
+       "word": "rubber",
+       "size": 140
+      },
+      {
+       "type": "smoke",
+       "start": 0.2
+      }
+     ]
+    },
+    {
+     "text": "And at seven thirty, the fire alarm went off.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.0,
+       1.15
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "start": 0.0
+      },
+      {
+       "type": "fire",
+       "word": "alarm"
+      },
+      {
+       "type": "alarm",
+       "word": "alarm",
+       "beeps": 8
+      }
+     ],
+     "punch": [
+      {
+       "word": "fire",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "I opened the window, waved a towel, and when the smoke finally cleared...",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.0
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "towel",
+       "anim": "shake",
+       "keys": [
+        {
+         "word": "finally",
+         "anim": "idle",
+         "expr": "happy",
+         "item": null,
+         "pose": "down"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "start": 0.0,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "text": "The doorbell rang.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.5,
+     "cam": {
+      "z": [
+       1.4,
+       1.55
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "look": -0.6,
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "impact",
+       "on": "me",
+       "word": "doorbell"
+      },
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "color": "#ffd23f",
+       "word": "doorbell",
+       "size": 120,
+       "sfx": "ding"
+      }
+     ]
+    },
+    {
+     "text": "She was forty minutes early.",
+     "bg": "porch",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "julia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "flowers"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "40 MIN EARLY",
+       "color": "#ff8a65",
+       "word": "forty",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "And she wasn't alone.",
+     "bg": "porch",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.45,
+     "cam": {
+      "z": [
+       1.0,
+       1.15
+      ],
+      "x": [
+       0.6,
+       0.75
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "julia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "flowers"
+      },
+      {
+       "id": "celia",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "punch": [
+      {
+       "word": "alone",
+       "z": 0.12,
+       "x": 0.82,
+       "y": 0.55
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "She brought her mom. Who is a professional chef.",
+     "bg": "porch",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.35,
+       1.5
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips",
+       "lean": -2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PROFESSIONAL CHEF",
+       "color": "#ffd23f",
+       "word": "chef",
+       "size": 100
+      },
+      {
+       "type": "speedlines",
+       "word": "chef"
+      }
+     ]
+    },
+    {
+     "text": "Part two drops tomorrow.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 2 →",
+       "color": "#ffd23f",
+       "start": 0.0,
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "Subscribe so you don't miss what happens next.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SUBSCRIBE",
+       "color": "#ff5a5a",
+       "start": 0.1,
+       "size": 130
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "My crush showed up forty minutes early, with her mom. Who is a chef.",
+     "bg": "porch",
+     "mood": "night",
+     "card": {
+      "title": "PART 2",
+      "sub": "her mom is a chef. and I lied."
+     },
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.22,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "julia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "flowers"
+      },
+      {
+       "id": "celia",
+       "x": 0.83,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "chef",
+       "z": 0.1,
+       "x": 0.8,
+       "y": 0.55
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "And my kitchen was still full of smoke.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [],
+     "fx": [
+      {
+       "type": "smoke",
+       "start": 0.0
+      },
+      {
+       "type": "smoke",
+       "start": 0.0,
+       "x": 300,
+       "y": 1300
+      }
+     ]
+    },
+    {
+     "text": "What is that smell?",
+     "bg": "kitchen",
+     "mood": "night",
+     "speaker": "celia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "start": 0.0
+      }
+     ]
+    },
+    {
+     "text": "And I said: it's smoked. A French technique.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "right",
+       "expr": "smug",
+       "pose": "open",
+       "sweat": true,
+       "keys": [
+        {
+         "word": "French",
+         "expr": "happy"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FRENCH TECHNIQUE™",
+       "color": "#7fd3ff",
+       "word": "French",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "She looked at the pan. She looked at me. And she raised one eyebrow.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.65
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.53,
+       0.52
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips",
+       "keys": [
+        {
+         "word": "me",
+         "look": -0.6
+        },
+        {
+         "word": "eyebrow",
+         "expr": "smug"
+        }
+       ]
+      }
+     ],
+     "punch": [
+      {
+       "word": "eyebrow",
+       "z": 0.1
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "I had two options: confess, or make it worse.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.48,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1. CONFESS",
+       "color": "#3ddc5a",
+       "word": "confess",
+       "dur": 1.0,
+       "size": 110
+      },
+      {
+       "type": "label",
+       "text": "2. MAKE IT WORSE",
+       "color": "#ff5a5a",
+       "word": "worse",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "I picked option two.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.45,
+     "cam": {
+      "z": [
+       1.4,
+       1.55
+      ],
+      "x": [
+       0.48,
+       0.48
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.48,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "two",
+       "z": 0.12
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "I said the risotto was just the appetizer, and the main course was a surprise.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      },
+      {
+       "id": "julia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "celia",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Problem: there was no main course.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MAIN COURSE: ???",
+       "color": "#ffd23f",
+       "word": "no",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "I locked myself in the kitchen and called my friend Rafa.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.2
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Order a pizza and put it on a fancy plate. Nobody will know.",
+     "bg": "street",
+     "mood": "night",
+     "speaker": "rafa",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.3,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "rafa",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Genius. I ordered the pizza.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PIZZA: 25 MIN",
+       "color": "#ff8a65",
+       "word": "pizza",
+       "size": 110
+      },
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "Genius"
+      }
+     ]
+    },
+    {
+     "text": "Twenty five minutes. What could go wrong?",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.45
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips",
+       "lean": 3,
+       "keys": [
+        {
+         "word": "wrong",
+         "expr": "happy"
+        }
+       ]
+      }
+     ],
+     "punch": [
+      {
+       "word": "wrong",
+       "z": 0.1
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Except Mrs. Celia decided to come into the kitchen to help me.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "come",
+         "expr": "shock",
+         "sweat": true
+        }
+       ]
+      },
+      {
+       "id": "celia",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "And ten minutes later, the doorbell rang again.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.4,
+     "cam": {
+      "z": [
+       1.0,
+       1.15
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "celia",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "color": "#ffd23f",
+       "word": "doorbell",
+       "size": 120,
+       "sfx": "ding"
+      },
+      {
+       "type": "impact",
+       "on": "me",
+       "word": "doorbell"
+      }
+     ]
+    },
+    {
+     "text": "Pizza for Leo!",
+     "bg": "porch",
+     "mood": "night",
+     "speaker": "entregador",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "entregador",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DELIVERY",
+       "color": "#ff8a65",
+       "start": 0.1,
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "The delivery guy yelled. Right in front of Mrs. Celia.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.5
+      ],
+      "x": [
+       0.7,
+       0.7
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "Celia",
+       "z": 0.12
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "She took off her apron, looked me dead in the eyes, and said something I will never forget.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.3,
+       1.6
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.56,
+       0.52
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips",
+       "look": -0.2,
+       "keys": [
+        {
+         "word": "eyes",
+         "expr": "smug"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "speedlines",
+       "word": "something"
+      }
+     ]
+    },
+    {
+     "text": "Part three drops tomorrow.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 3 →",
+       "color": "#ffd23f",
+       "start": 0.0,
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "Subscribe so you don't miss what she said.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SUBSCRIBE",
+       "color": "#ff5a5a",
+       "start": 0.1,
+       "size": 130
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "My crush's mom, a professional chef, caught me hiding a pizza in the kitchen.",
+     "bg": "kitchen",
+     "mood": "night",
+     "card": {
+      "title": "PART 3",
+      "sub": "the ending nobody saw coming"
+     },
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "plate",
+       "sweat": true
+      },
+      {
+       "id": "celia",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "pizza",
+       "z": 0.1
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "She took off her apron and said:",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.45
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Give me fifteen minutes and a lemon.",
+     "bg": "kitchen",
+     "mood": "night",
+     "speaker": "celia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.6
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.54,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "15 MIN + 1 LEMON",
+       "color": "#c6f26b",
+       "word": "lemon",
+       "size": 110
+      }
+     ],
+     "punch": [
+      {
+       "word": "lemon",
+       "z": 0.08
+      }
+     ]
+    },
+    {
+     "text": "She grabbed some old pasta from my pantry. Butter. Lemon. Parmesan. Pepper.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.2
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "pan",
+       "lean": -2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "BUTTER",
+       "color": "#fff2b0",
+       "word": "Butter",
+       "dur": 0.9,
+       "size": 110
+      },
+      {
+       "type": "label",
+       "text": "LEMON",
+       "color": "#c6f26b",
+       "word": "Lemon",
+       "dur": 0.9,
+       "size": 110
+      },
+      {
+       "type": "label",
+       "text": "PARMESAN",
+       "color": "#ffd23f",
+       "word": "Parmesan",
+       "dur": 0.9,
+       "size": 110
+      },
+      {
+       "type": "label",
+       "text": "PEPPER",
+       "color": "#ff8a65",
+       "word": "Pepper",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "And I stood next to her, taking notes like an intern.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "look": 0.8
+      },
+      {
+       "id": "celia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "pan"
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Fifteen minutes later, there was a creamy lemon pasta on the table that looked like it came from a restaurant.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.25
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.6,
+       0.62
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "plate"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "15 MIN",
+       "color": "#c6f26b",
+       "word": "Fifteen",
+       "dur": 1.3,
+       "size": 130
+      },
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "restaurant"
+      }
+     ]
+    },
+    {
+     "text": "Wow, did you make this?",
+     "bg": "dining",
+     "mood": "night",
+     "speaker": "julia",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "julia",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "wide",
+       "pose": "open",
+       "keys": [
+        {
+         "word": "this",
+         "expr": "happy"
+        }
+       ]
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Mrs. Celia looked at me.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.45,
+     "cam": {
+      "z": [
+       1.5,
+       1.65
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.54,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips",
+       "look": -0.8
+      }
+     ],
+     "punch": [
+      {
+       "word": "me",
+       "z": 0.1
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "He did. I just helped.",
+     "bg": "dining",
+     "mood": "night",
+     "speaker": "celia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.55
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.54,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point",
+       "keys": [
+        {
+         "word": "helped",
+         "expr": "happy"
+        }
+       ]
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "She lied for me.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "zoom",
+     "pause": 0.4,
+     "cam": {
+      "z": [
+       1.3,
+       1.45
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up",
+       "anim": "jump"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "start": 0.1
+      }
+     ]
+    },
+    {
+     "text": "I almost cried. In front of my future mother in law.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face",
+       "keys": [
+        {
+         "word": "law",
+         "expr": "happy",
+         "pose": "down"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FUTURE MOTHER-IN-LAW?!",
+       "color": "#ff8a65",
+       "word": "future",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "At the end of the night, she pulled me aside and said:",
+     "bg": "porch",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "normal",
+       "pose": "down"
+      },
+      {
+       "id": "celia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "Learn a few easy recipes, kid. Nobody needs risotto on a first date.",
+     "bg": "porch",
+     "mood": "night",
+     "speaker": "celia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point",
+       "keys": [
+        {
+         "word": "risotto",
+         "expr": "smug"
+        }
+       ]
+      }
+     ],
+     "fx": []
+    },
+    {
+     "text": "So I learned twenty five.",
+     "bg": "kitchen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "pan"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "25 RECIPES",
+       "color": "#ffd23f",
+       "word": "twenty",
+       "size": 140,
+       "sfx": "ding"
+      }
+     ],
+     "punch": [
+      {
+       "word": "five",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "In one week. Without setting anything on fire.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "plate",
+       "keys": [
+        {
+         "word": "fire",
+         "pose": "up",
+         "item": null
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "anything"
+      }
+     ]
+    },
+    {
+     "text": "Julia and I have been together for six months. And I have never made risotto again.",
+     "bg": "dining",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "julia",
+       "x": 0.68,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "risotto",
+         "expr": "smug"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "julia",
+       "word": "months"
+      }
+     ]
+    },
+    {
+     "text": "Moral of the story: fifteen minutes and a lemon beat a four hundred dollar risotto.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "plate"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "$400 < 1 LEMON",
+       "color": "#c6f26b",
+       "start": 0.2,
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "Follow for the next worst idea of my life.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FOLLOW!",
+       "color": "#ffd23f",
+       "start": 0.0,
+       "size": 120
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
