@@ -21,6 +21,8 @@ agendar no Buffer → commitar → resumir.**
   em estoque: não adianta acumular.
 
 ## 2. Escrever a série
+O estilo visual padrão é **papel** (recorte de papel, ver `styles.py`); não troque sem o dono do canal pedir.
+
 Siga `docs/ROTEIRO.md` à risca: gancho, volta no tempo, escalada, virada em ~70%, callback, cliffhanger.
 
 - **História nova de verdade:** personagens novos (nomes, roupas, cabelos, cores diferentes) e

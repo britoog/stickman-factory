@@ -1,9 +1,9 @@
 """Estilos visuais do motor v2. Escolha com `"style"` no series.json (ou SF_STYLE=...).
 
-- flat     : padrão (vetor chapado, como estava)
+- flat     : vetor chapado (o visual antigo)
 - caderno  : rabisco de caneta em folha pautada, traço que "ferve" e cores de marca-texto
 - cartoon  : contorno preto grosso, cores saturadas, cara de desenho animado de TV
-- papel    : recorte de papel com textura, borda branca, sombra e movimento de stop-motion
+- papel    : PADRÃO. Recorte de papel com textura, borda branca, sombra e movimento de stop-motion
 
 Os ganchos são chamados pelo factory2: bg_variants (uma vez por cenário), char (cada boneco,
 cada frame), frame (cena pronta, antes de legenda e textos) e qtime (tempo da cena).
@@ -23,7 +23,7 @@ INK = (34, 38, 66)
 
 
 def current():
-    return os.environ.get("SF_STYLE", "flat")
+    return os.environ.get("SF_STYLE", "papel")
 
 
 # ---------------------------------------------------------------- utilidades
