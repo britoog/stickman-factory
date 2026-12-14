@@ -17,6 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1920
 ROOT = pathlib.Path(__file__).parent
+import styles  # noqa: E402
 FONTS = ROOT / "fonts"
 
 
@@ -483,6 +484,7 @@ class BG:
         self.sun = None
         getattr(self, "bg_" + name, self.bg_yard)()
         self.img = self.img.convert("RGBA")
+        self.variants = styles.bg_variants(self)
 
     # coordinate helpers (world px -> cache px)
     def B(self, x0, y0, x1, y1):
@@ -1248,7 +1250,8 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
     cw, chh = W / z, H / z
     x0 = min(max(cx - cw / 2, 0), W - cw)
     y0 = min(max(cy - chh / 2, 0), H - chh)
-    frame = bg.img.resize((W, H), Image.BILINEAR, box=(x0 * K, y0 * K, (x0 + cw) * K, (y0 + chh) * K))
+    src = bg.variants[styles.boil_index(t) % len(bg.variants)] if bg.variants else bg.img
+    frame = src.resize((W, H), Image.BILINEAR, box=(x0 * K, y0 * K, (x0 + cw) * K, (y0 + chh) * K))
 
     def to_screen(x, y):
         return ((x - x0) * z, (y - y0) * z)
@@ -1306,6 +1309,7 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
                 layer = layer.resize((nw, nh), Image.BILINEAR)
             if ang:
                 layer = layer.rotate(ang, resample=Image.BICUBIC, center=anc)
+        layer = styles.char(layer, c["id"], t)
         s = c.get("s", 1) * z * UNIT * pop
         sh = Image.new("RGBA", (int(260 * s) + 2, int(44 * s) + 2), (0, 0, 0, 0))
         ImageDraw.Draw(sh).ellipse([0, 0, sh.width - 1, sh.height - 1], fill=(0, 0, 0, 60))
@@ -1410,7 +1414,8 @@ def make_composer(series_dir, part_no, fps, timeline, env):
             first_seen.setdefault(c["id"], i)
     groups = [caption_groups(seg["words"]) for seg in timeline]
 
-    def compose(t):
+    def compose(t_real):
+        t = styles.qtime(t_real)          # tempo do desenho (stop-motion no estilo papel)
         seg_i = 0
         while seg_i < len(timeline) - 1 and t >= timeline[seg_i]["end"]:
             seg_i += 1
@@ -1423,6 +1428,8 @@ def make_composer(series_dir, part_no, fps, timeline, env):
             pseg = timeline[seg_i - 1]
             pf, _, _, _ = scene_frame(series, timeline, seg_i - 1, pseg["end"] - pseg["start"] + st, t, env, fps, {})
             frame = transition(kind, pf, frame, st / td)
+        frame = styles.frame(frame, t)
+        t, st = t_real, t_real - seg["start"]
         frame.alpha_composite(vignette())
         card = seg["scene"].get("card") or (part.get("card") if seg_i == 0 else None)
         if card:
@@ -1654,6 +1661,8 @@ def render_range(args):
 def render(series_dir, part_no, fps, preview, workers):
     series = json.loads((series_dir / "series.json").read_text())
     part = next(p for p in series["parts"] if p["part"] == part_no)
+    if series.get("style") and "SF_STYLE" not in os.environ:
+        os.environ["SF_STYLE"] = series["style"]
     workdir = series_dir / "out"
     workdir.mkdir(exist_ok=True)
     print("narrating...", flush=True)
