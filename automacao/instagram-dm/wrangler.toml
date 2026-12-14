@@ -1,0 +1,9 @@
+name = "ig-comment-dm"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# KV opcional para não responder duas vezes o mesmo comentário:
+# npx wrangler kv namespace create SENT  → copie o id abaixo
+# [[kv_namespaces]]
+# binding = "SENT"
+# id = "COLE_O_ID_AQUI"

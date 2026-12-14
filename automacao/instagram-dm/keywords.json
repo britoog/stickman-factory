@@ -1,0 +1,8 @@
+[
+  {
+    "keyword": "RECEITA",
+    "link": "https://pay.kiwify.com.br/SEU-LINK-AQUI",
+    "dm": "Oi {{NOME}}! 👨‍🍳 Aqui estão as 25 receitas fáceis (inclusive o macarrão de limão que salvou meu encontro): {{LINK}}\n\nMe conta: qual vai ser a primeira que você vai testar?",
+    "public_replies": ["Te mandei no direct! 📩", "Já tá no teu direct 👀🍝", "Corre no direct! 📩", "Mandei lá! Depois me conta 😄", "Chegou no teu direct 🍋"]
+  }
+]

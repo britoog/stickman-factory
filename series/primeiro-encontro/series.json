@@ -1,0 +1,2718 @@
+{
+ "title": "Tentei cozinhar pra impressionar no primeiro encontro",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.08,
+ "product": {
+  "name": "Jantar Pra Impressionar: 25 receitas fáceis pra quem não sabe cozinhar",
+  "keyword": "RECEITA",
+  "dir": "produtos/receitas-faceis"
+ },
+ "characters": {
+  "me": {
+   "name": "LEO",
+   "role": "eu",
+   "shirt": "#3a7bd5",
+   "hair": "short",
+   "hair_color": "#2b1d14",
+   "skin": "#e0ac69",
+   "pants": "#2d2d3a"
+  },
+  "julia": {
+   "name": "JÚLIA",
+   "role": "o crush",
+   "shirt": "#e84a5f",
+   "hair": "long",
+   "hair_color": "#5a3825",
+   "skin": "#f1c27d",
+   "pants": "#3b3b58",
+   "voice": "pf_dora"
+  },
+  "celia": {
+   "name": "DONA CÉLIA",
+   "role": "a mãe (chef)",
+   "shirt": "#f7f7f7",
+   "belt": "#e74c3c",
+   "hair": "bun",
+   "hair_color": "#8a8a8a",
+   "glasses": "round",
+   "skin": "#c68642",
+   "pants": "#444455",
+   "voice": "pf_dora"
+  },
+  "caixa": {
+   "name": "SEU JORGE",
+   "role": "o caixa",
+   "shirt": "#2ecc71",
+   "hair": "cap",
+   "cap": "#e74c3c",
+   "skin": "#8d5524",
+   "pants": "#2d3e5c",
+   "beard": "#2b1d14"
+  },
+  "rafa": {
+   "name": "RAFA",
+   "role": "o amigo",
+   "shirt": "#f39c12",
+   "hair": "spiky",
+   "hair_color": "#c0392b",
+   "skin": "#ffdbac",
+   "pants": "#34495e",
+   "glasses": "sun"
+  },
+  "entregador": {
+   "name": "ENTREGADOR",
+   "role": "o traidor",
+   "shirt": "#e74c3c",
+   "hair": "cap",
+   "cap": "#f1c40f",
+   "skin": "#c68642",
+   "pants": "#2d3e5c",
+   "voice": "pm_santa"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Esse sou eu, apagando um incêndio na cozinha, cinco minutos antes do meu primeiro encontro.",
+     "bg": "kitchen",
+     "mood": "night",
+     "card": {
+      "title": "TENTEI COZINHAR\nPRA IMPRESSIONAR",
+      "sub": "...e quase botei fogo no prédio"
+     },
+     "cam": {
+      "z": [
+       1.0,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.55
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "extinguisher",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "fire",
+       "start": 0.0
+      },
+      {
+       "type": "smoke",
+       "start": 0.0
+      },
+      {
+       "type": "alarm",
+       "start": 0.0,
+       "beeps": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "encontro",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "E tudo começou com uma frase.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.92,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "julia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.92,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ]
+    },
+    {
+     "text": "Eu amo homem que cozinha.",
+     "bg": "dining",
+     "mood": "night",
+     "speaker": "julia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "julia",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "julia",
+       "start": 0.3
+      }
+     ]
+    },
+    {
+     "text": "E eu respondi: eu cozinho muito bem.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.35,
+       0.35
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips",
+       "lean": 2
+      }
+     ]
+    },
+    {
+     "text": "Detalhe: eu não sei nem fritar um ovo.",
+     "bg": "kitchen",
+     "trans": "zoom",
+     "pause": 0.4,
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "pan",
+       "keys": [
+        {
+         "word": "ovo",
+         "expr": "sad",
+         "anim": "shake"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "x": 540,
+       "y": 1450,
+       "word": "ovo"
+      },
+      {
+       "type": "label",
+       "text": "NÍVEL: ZERO",
+       "color": "#ff5a5a",
+       "word": "ovo",
+       "size": 120
+      }
+     ],
+     "punch": [
+      {
+       "word": "ovo",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "Então eu fiz o que qualquer adulto responsável faria.",
+     "bg": "kitchen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.48,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "responsável",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Assisti um vídeo de três minutos de risoto de camarão, e me senti um chef.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.25
+      ],
+      "x": [
+       0.48,
+       0.48
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.46,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "keys": [
+        {
+         "word": "chef",
+         "expr": "happy",
+         "pose": "up",
+         "item": null
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 MIN",
+       "color": "#7fd3ff",
+       "word": "três",
+       "dur": 1.2,
+       "size": 120
+      },
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "chef"
+      }
+     ]
+    },
+    {
+     "text": "No mercado, gastei trezentos e oitenta reais em ingredientes que eu nem sabia pronunciar.",
+     "bg": "market",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "bag"
+      },
+      {
+       "id": "caixa",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "normal",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "reais",
+         "expr": "shock",
+         "pose": "up"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 380",
+       "color": "#3ddc5a",
+       "word": "trezentos",
+       "size": 160,
+       "sfx": "ding"
+      }
+     ],
+     "punch": [
+      {
+       "word": "reais",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Açafrão. Parmesão de verdade. Camarão gigante.",
+     "bg": "market",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.35
+      ],
+      "x": [
+       0.35,
+       0.35
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "bag"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "AÇAFRÃO",
+       "color": "#ffd23f",
+       "word": "Açafrão",
+       "dur": 1.0,
+       "size": 120
+      },
+      {
+       "type": "label",
+       "text": "PARMESÃO",
+       "color": "#fff2b0",
+       "word": "Parmesão",
+       "dur": 1.3,
+       "size": 120
+      },
+      {
+       "type": "label",
+       "text": "CAMARÃO GIGANTE",
+       "color": "#ff8a65",
+       "word": "Camarão",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "Sábado, sete da noite. O encontro era às oito. Tempo de sobra.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "pan"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "19:00",
+       "color": "#ffffff",
+       "word": "sete",
+       "dur": 2.2,
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "Às sete e dez, o arroz virou cola.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.57
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "pan",
+       "keys": [
+        {
+         "word": "cola",
+         "expr": "shock"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "19:10",
+       "color": "#ffffff",
+       "start": 0.0,
+       "dur": 1.2,
+       "size": 110,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "COLA",
+       "color": "#ff5a5a",
+       "word": "cola",
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "Às sete e vinte, o camarão virou borracha.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.57
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "pan",
+       "keys": [
+        {
+         "word": "borracha",
+         "anim": "shake"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "19:20",
+       "color": "#ffffff",
+       "start": 0.0,
+       "dur": 1.2,
+       "size": 110,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "BORRACHA",
+       "color": "#ff5a5a",
+       "word": "borracha",
+       "size": 140
+      },
+      {
+       "type": "smoke",
+       "start": 0.2
+      }
+     ]
+    },
+    {
+     "text": "E às sete e meia, o alarme de incêndio começou a tocar.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.0,
+       1.15
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "start": 0.0
+      },
+      {
+       "type": "fire",
+       "word": "alarme"
+      },
+      {
+       "type": "alarm",
+       "word": "alarme",
+       "beeps": 8
+      }
+     ],
+     "punch": [
+      {
+       "word": "incêndio",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Abri a janela, abanei com uma toalha, e quando a fumaça finalmente saiu...",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.0
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "towel",
+       "anim": "shake",
+       "keys": [
+        {
+         "word": "finalmente",
+         "anim": "idle",
+         "expr": "happy",
+         "item": null,
+         "pose": "down"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "start": 0.0,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "text": "A campainha tocou.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.5,
+     "cam": {
+      "z": [
+       1.4,
+       1.55
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "look": -0.6,
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "impact",
+       "on": "me",
+       "word": "campainha"
+      },
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "color": "#ffd23f",
+       "word": "campainha",
+       "size": 120,
+       "sfx": "ding"
+      }
+     ]
+    },
+    {
+     "text": "Ela tinha chegado quarenta minutos mais cedo.",
+     "bg": "porch",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "julia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "flowers"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "40 MIN ADIANTADA",
+       "color": "#ff8a65",
+       "word": "quarenta",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "E ela não estava sozinha.",
+     "bg": "porch",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.45,
+     "cam": {
+      "z": [
+       1.0,
+       1.15
+      ],
+      "x": [
+       0.6,
+       0.75
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "julia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "flowers"
+      },
+      {
+       "id": "celia",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "punch": [
+      {
+       "word": "sozinha",
+       "z": 0.12,
+       "x": 0.82,
+       "y": 0.55
+      }
+     ]
+    },
+    {
+     "text": "Ela trouxe a mãe. Que é chef de cozinha profissional.",
+     "bg": "porch",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.35,
+       1.5
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips",
+       "lean": -2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CHEF PROFISSIONAL",
+       "color": "#ffd23f",
+       "word": "chef",
+       "size": 100
+      },
+      {
+       "type": "speedlines",
+       "word": "chef"
+      }
+     ]
+    },
+    {
+     "text": "Parte dois amanhã.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 2 →",
+       "color": "#ffd23f",
+       "start": 0.0,
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "E se você também não sabe cozinhar, comenta receita, que eu te mando no direct o guia que eu queria ter tido naquela noite.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "RECEITA",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "A minha crush chegou quarenta minutos mais cedo, com a mãe dela. Que é chef.",
+     "bg": "porch",
+     "mood": "night",
+     "card": {
+      "title": "PARTE 2",
+      "sub": "a mãe dela é chef. e eu menti."
+     },
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.22,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "julia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "flowers"
+      },
+      {
+       "id": "celia",
+       "x": 0.83,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "chef",
+       "z": 0.1,
+       "x": 0.8,
+       "y": 0.55
+      }
+     ]
+    },
+    {
+     "text": "E a cozinha ainda estava cheia de fumaça.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [],
+     "fx": [
+      {
+       "type": "smoke",
+       "start": 0.0
+      },
+      {
+       "type": "smoke",
+       "start": 0.0,
+       "x": 300,
+       "y": 1300
+      }
+     ]
+    },
+    {
+     "text": "Que cheiro é esse?",
+     "bg": "kitchen",
+     "mood": "night",
+     "speaker": "celia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "start": 0.0
+      }
+     ]
+    },
+    {
+     "text": "E eu disse: é defumado. Técnica francesa.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "right",
+       "expr": "smug",
+       "pose": "open",
+       "sweat": true,
+       "keys": [
+        {
+         "word": "francesa",
+         "expr": "happy"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TÉCNICA FRANCESA™",
+       "color": "#7fd3ff",
+       "word": "francesa",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "Ela olhou pra panela. Olhou pra mim. E levantou uma sobrancelha.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.65
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.53,
+       0.52
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips",
+       "keys": [
+        {
+         "word": "mim",
+         "look": -0.6
+        },
+        {
+         "word": "sobrancelha",
+         "expr": "smug"
+        }
+       ]
+      }
+     ],
+     "punch": [
+      {
+       "word": "sobrancelha",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Eu tinha duas opções: confessar, ou piorar tudo.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.48,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1. CONFESSAR",
+       "color": "#3ddc5a",
+       "word": "confessar",
+       "dur": 1.0,
+       "size": 110
+      },
+      {
+       "type": "label",
+       "text": "2. PIORAR TUDO",
+       "color": "#ff5a5a",
+       "word": "piorar",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "Eu escolhi a segunda.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.45,
+     "cam": {
+      "z": [
+       1.4,
+       1.55
+      ],
+      "x": [
+       0.48,
+       0.48
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.48,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "segunda",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "Falei que o risoto era só a entrada, e que o prato principal era surpresa.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      },
+      {
+       "id": "julia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "celia",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Problema: não existia prato principal.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PRATO PRINCIPAL: ???",
+       "color": "#ffd23f",
+       "word": "existia",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "Me tranquei na cozinha e liguei pro meu amigo Rafa.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.2
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ]
+    },
+    {
+     "text": "Pede uma pizza e coloca num prato bonito. Ninguém vai saber.",
+     "bg": "street",
+     "mood": "night",
+     "speaker": "rafa",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.3,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "rafa",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Genial. Pedi a pizza.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PIZZA: 25 MIN",
+       "color": "#ff8a65",
+       "word": "pizza",
+       "size": 110
+      },
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "Genial"
+      }
+     ]
+    },
+    {
+     "text": "Vinte e cinco minutos. O que podia dar errado?",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.45
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips",
+       "lean": 3,
+       "keys": [
+        {
+         "word": "errado",
+         "expr": "happy"
+        }
+       ]
+      }
+     ],
+     "punch": [
+      {
+       "word": "errado",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Só que a Dona Célia resolveu entrar na cozinha pra me ajudar.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "entrar",
+         "expr": "shock",
+         "sweat": true
+        }
+       ]
+      },
+      {
+       "id": "celia",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ]
+    },
+    {
+     "text": "E dez minutos depois, a campainha tocou de novo.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.4,
+     "cam": {
+      "z": [
+       1.0,
+       1.15
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "celia",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "color": "#ffd23f",
+       "word": "campainha",
+       "size": 120,
+       "sfx": "ding"
+      },
+      {
+       "type": "impact",
+       "on": "me",
+       "word": "campainha"
+      }
+     ]
+    },
+    {
+     "text": "Pizza pro Leo!",
+     "bg": "porch",
+     "mood": "night",
+     "speaker": "entregador",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "entregador",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "ENTREGA",
+       "color": "#ff8a65",
+       "start": 0.1,
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "Gritou o entregador. Na frente da Dona Célia.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.5
+      ],
+      "x": [
+       0.7,
+       0.7
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "Célia",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "Ela tirou o avental, olhou bem nos meus olhos, e disse uma frase que eu nunca vou esquecer.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.3,
+       1.6
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.56,
+       0.52
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips",
+       "look": -0.2,
+       "keys": [
+        {
+         "word": "olhos",
+         "expr": "smug"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "speedlines",
+       "word": "frase"
+      }
+     ]
+    },
+    {
+     "text": "Parte três amanhã.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 3 →",
+       "color": "#ffd23f",
+       "start": 0.0,
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "E se você quer impressionar sem saber cozinhar, comenta receita, que eu te mando no direct.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "RECEITA",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "A mãe da minha crush, que é chef, me pegou escondendo uma pizza na cozinha.",
+     "bg": "kitchen",
+     "mood": "night",
+     "card": {
+      "title": "PARTE 3",
+      "sub": "o final que ninguém esperava"
+     },
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "plate",
+       "sweat": true
+      },
+      {
+       "id": "celia",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "pizza",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Ela tirou o avental e disse:",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.45
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Me dá quinze minutos e um limão.",
+     "bg": "kitchen",
+     "mood": "night",
+     "speaker": "celia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.6
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.54,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "15 MIN + 1 LIMÃO",
+       "color": "#c6f26b",
+       "word": "limão",
+       "size": 110
+      }
+     ],
+     "punch": [
+      {
+       "word": "limão",
+       "z": 0.08
+      }
+     ]
+    },
+    {
+     "text": "Ela pegou um macarrão esquecido no armário. Manteiga. Limão. Parmesão. Pimenta.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.2
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "pan",
+       "lean": -2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MANTEIGA",
+       "color": "#fff2b0",
+       "word": "Manteiga",
+       "dur": 0.9,
+       "size": 110
+      },
+      {
+       "type": "label",
+       "text": "LIMÃO",
+       "color": "#c6f26b",
+       "word": "Limão",
+       "dur": 0.9,
+       "size": 110
+      },
+      {
+       "type": "label",
+       "text": "PARMESÃO",
+       "color": "#ffd23f",
+       "word": "Parmesão",
+       "dur": 0.9,
+       "size": 110
+      },
+      {
+       "type": "label",
+       "text": "PIMENTA",
+       "color": "#ff8a65",
+       "word": "Pimenta",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "E eu do lado, anotando tudo, tipo estagiário.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "look": 0.8
+      },
+      {
+       "id": "celia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "pan"
+      }
+     ]
+    },
+    {
+     "text": "Quinze minutos depois, tinha um macarrão cremoso de limão na mesa que parecia de restaurante.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.25
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.6,
+       0.62
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "plate"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "15 MIN",
+       "color": "#c6f26b",
+       "word": "Quinze",
+       "dur": 1.3,
+       "size": 130
+      },
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "restaurante"
+      }
+     ]
+    },
+    {
+     "text": "Nossa, foi você que fez?",
+     "bg": "dining",
+     "mood": "night",
+     "speaker": "julia",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "julia",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "wide",
+       "pose": "open",
+       "keys": [
+        {
+         "word": "fez",
+         "expr": "happy"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "A Dona Célia olhou pra mim.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "cut",
+     "pause": 0.45,
+     "cam": {
+      "z": [
+       1.5,
+       1.65
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.54,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips",
+       "look": -0.8
+      }
+     ],
+     "punch": [
+      {
+       "word": "mim",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Foi ele. Eu só ajudei.",
+     "bg": "dining",
+     "mood": "night",
+     "speaker": "celia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.55
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.54,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point",
+       "keys": [
+        {
+         "word": "ajudei",
+         "expr": "happy"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Ela mentiu por mim.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "zoom",
+     "pause": 0.4,
+     "cam": {
+      "z": [
+       1.3,
+       1.45
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up",
+       "anim": "jump"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "start": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Eu quase chorei. Na frente da minha futura sogra.",
+     "bg": "dining",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.56,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face",
+       "keys": [
+        {
+         "word": "sogra",
+         "expr": "happy",
+         "pose": "down"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FUTURA SOGRA?!",
+       "color": "#ff8a65",
+       "word": "futura",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "No fim da noite, ela me puxou de lado e falou:",
+     "bg": "porch",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "normal",
+       "pose": "down"
+      },
+      {
+       "id": "celia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Aprende umas receitas fáceis, menino. Ninguém precisa de risoto no primeiro encontro.",
+     "bg": "porch",
+     "mood": "night",
+     "speaker": "celia",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.45
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "celia",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.1,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point",
+       "keys": [
+        {
+         "word": "risoto",
+         "expr": "smug"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Eu aprendi vinte e cinco.",
+     "bg": "kitchen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "pan"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "25 RECEITAS",
+       "color": "#ffd23f",
+       "word": "vinte",
+       "size": 140,
+       "sfx": "ding"
+      }
+     ],
+     "punch": [
+      {
+       "word": "cinco",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Em uma semana. Sem botar fogo em nada.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.3
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.05,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "plate",
+       "keys": [
+        {
+         "word": "fogo",
+         "pose": "up",
+         "item": null
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "nada"
+      }
+     ]
+    },
+    {
+     "text": "A Júlia e eu estamos juntos há seis meses. E eu nunca mais fiz risoto.",
+     "bg": "dining",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "julia",
+       "x": 0.68,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "risoto",
+         "expr": "smug"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "julia",
+       "word": "meses"
+      }
+     ]
+    },
+    {
+     "text": "Se você também quer impressionar sem saber cozinhar, comenta receita, que eu te mando no direct as vinte e cinco receitas. Inclusive o macarrão que salvou o meu encontro.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "plate"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "RECEITA",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "text": "E me segue pra próxima pior ideia da minha vida.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.05
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SEGUE AÍ!",
+       "color": "#ffd23f",
+       "start": 0.0,
+       "size": 120
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

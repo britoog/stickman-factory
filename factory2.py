@@ -138,6 +138,40 @@ def draw_item(d, item, hx, hy, u, t, anim):
                   fill=fill, outline=shade(fill, 0.6), width=int(4 * u))
         E(-22, -84, 82, -60, (80, 180, 255))
         return (hx + 30 * u, hy - 72 * u)
+    if item == "pan":
+        d.line([hx - 4 * u, hy, hx + 60 * u, hy - 6 * u], fill=(60, 50, 45), width=int(14 * u))
+        d.ellipse([hx + 50 * u, hy - 30 * u, hx + 170 * u, hy + 16 * u], fill=(70, 70, 80), outline=(40, 40, 48), width=int(5 * u))
+        d.ellipse([hx + 66 * u, hy - 22 * u, hx + 154 * u, hy + 6 * u], fill=(245, 235, 200))
+        return (hx + 110 * u, hy - 20 * u)
+    if item == "extinguisher":
+        R(-30, -10, 30, 120, 22, (220, 40, 40))
+        R(-14, -36, 14, -8, 6, (60, 60, 70))
+        d.line([hx + 10 * u, hy - 30 * u, hx + 70 * u, hy - 50 * u], fill=(40, 40, 48), width=int(10 * u))
+        R(-24, 40, 24, 70, 6, (255, 255, 255))
+        return (hx + 74 * u, hy - 52 * u)
+    if item == "bag":
+        fill = (215, 175, 120)
+        d.polygon([(hx - 50 * u, hy + 10 * u), (hx + 70 * u, hy + 10 * u), (hx + 60 * u, hy + 140 * u), (hx - 40 * u, hy + 140 * u)],
+                  fill=fill, outline=shade(fill, 0.6), width=int(4 * u))
+        E(-30, -30, 20, 20, (110, 190, 80))
+        E(10, -40, 60, 14, (240, 90, 70))
+        R(-10, -60, 8, 10, 4, (250, 220, 120))
+        return (hx + 10 * u, hy - 30 * u)
+    if item == "plate":
+        E(-20, -26, 170, 22, (250, 250, 250))
+        E(10, -40, 140, 6, (245, 200, 90))
+        d.ellipse([hx + 50 * u, hy - 44 * u, hx + 80 * u, hy - 30 * u], fill=(120, 190, 80))
+        return (hx + 75 * u, hy - 40 * u)
+    if item == "towel":
+        d.polygon([(hx, hy), (hx + 90 * u, hy - 40 * u), (hx + 110 * u, hy + 40 * u), (hx + 20 * u, hy + 70 * u)],
+                  fill=(250, 250, 250), outline=(200, 60, 60), width=int(5 * u))
+        return (hx + 60 * u, hy)
+    if item == "flowers":
+        d.line([hx, hy, hx + 30 * u, hy - 90 * u], fill=(60, 140, 60), width=int(8 * u))
+        d.line([hx, hy, hx - 10 * u, hy - 85 * u], fill=(60, 140, 60), width=int(8 * u))
+        for fx_, fy_, c_ in ((30, -100, (240, 80, 110)), (-12, -96, (255, 200, 60)), (10, -120, (240, 120, 160))):
+            E(fx_ - 20, fy_ - 20, fx_ + 20, fy_ + 20, c_)
+        return (hx, hy - 100 * u)
     if item == "phone":
         R(-8, -70, 40, 10, 8, (40, 40, 48))
         d.rectangle([hx - 2 * u, hy - 62 * u, hx + 34 * u, hy - 2 * u], fill=(110, 200, 255))
@@ -635,6 +669,114 @@ class BG:
         self.rr(900, 1100, 916, 1260, 4, (90, 90, 100))  # mailbox
         self.rr(860, 1060, 960, 1110, 20, (60, 110, 200), (40, 70, 140), 4)
 
+    def bg_kitchen(self):
+        wall = (250, 238, 214)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        # window
+        top, bot, sun = SKIES[self.mood]
+        wx0, wy0, wx1, wy1 = 360, 380, 720, 760
+        for y in range(wy0, wy1):
+            self.d.line([(wx0 * K, y * K), (wx1 * K, y * K)], fill=mix(top, bot, (y - wy0) / (wy1 - wy0)))
+        if self.mood == "night":
+            self.ell(600, 430, 660, 490, (250, 245, 220))
+        self.d.rectangle(self.B(wx0, wy0, wx1, wy1), outline=(255, 255, 255), width=int(18 * K))
+        self.d.line([(540 * K, wy0 * K), (540 * K, wy1 * K)], fill=(255, 255, 255), width=int(12 * K))
+        # upper cabinets
+        cab = (120, 170, 160)
+        for x0 in (0, 760):
+            self.rr(x0, 160, x0 + 320, 560, 10, cab, shade(cab, 0.7), 5)
+            self.rr(x0 + 20, 180, x0 + 150, 540, 8, shade(cab, 1.08))
+            self.rr(x0 + 170, 180, x0 + 300, 540, 8, shade(cab, 1.08))
+        # hanging pans
+        for i, x in enumerate((420, 520, 640)):
+            self.d.line([(x * K, 300 * K), (x * K, 330 * K)], fill=(90, 90, 100), width=int(4 * K))
+            r = 36 + i * 6
+            self.ell(x - r, 330, x + r, 330 + 2 * r, (200, 120, 70), (140, 80, 40), 4)
+        # backsplash tiles
+        for y in range(800, 1240, 60):
+            for x in range(0, W, 90):
+                self.rr(x + 3, y + 3, x + 87, y + 57, 4, (245, 248, 250))
+        # counter + lower cabinets
+        self.rr(-10, 1230, W + 10, 1270, 6, (210, 210, 215), (150, 150, 160), 4)
+        self.d.rectangle(self.B(0, 1270, W, 1560), fill=shade(cab, 0.9))
+        for x in range(10, W, 180):
+            self.rr(x, 1290, x + 160, 1540, 8, cab, shade(cab, 0.7), 4)
+            self.rr(x + 60, 1300, x + 100, 1312, 4, (220, 220, 230))
+        # stove + pot
+        self.rr(640, 1180, 940, 1236, 8, (60, 60, 70))
+        for x in (700, 860):
+            self.ell(x - 40, 1196, x + 40, 1222, (40, 40, 48))
+        self.rr(720, 1080, 880, 1190, 18, (180, 185, 200), (110, 115, 130), 5)
+        self.rr(700, 1070, 900, 1094, 10, (150, 155, 170))
+        # fridge
+        fr = (235, 240, 245)
+        self.rr(-20, 640, 230, 1560, 18, fr, (170, 175, 185), 6)
+        self.d.line([(0, 980 * K), (230 * K, 980 * K)], fill=(170, 175, 185), width=int(6 * K))
+        self.rr(190, 720, 206, 900, 6, (170, 175, 185))
+        self.rr(190, 1020, 206, 1200, 6, (170, 175, 185))
+        # floor
+        for y in range(1560, H, 90):
+            for x in range(0, W, 90):
+                c = (240, 236, 226) if ((x + y) // 90) % 2 else (200, 120, 90)
+                self.d.rectangle(self.B(x, y, x + 90, y + 90), fill=c)
+
+    def bg_market(self):
+        self.d.rectangle(self.B(0, 0, W, H), fill=(236, 240, 244))
+        for x in range(60, W, 300):  # ceiling lights
+            self.rr(x, 60, x + 200, 84, 10, (255, 255, 240))
+        self.rr(300, 140, 780, 240, 16, (230, 60, 60))
+        self.d.text((345 * K, 150 * K), "OFERTAS", font=font(FONT, int(70 * K)), fill=(255, 255, 255))
+        cols = [(230, 80, 70), (250, 190, 60), (80, 160, 220), (110, 190, 90), (240, 140, 60), (170, 100, 200), (255, 255, 255)]
+        for shelf_y in (380, 600, 820, 1040):
+            self.rr(-10, shelf_y + 170, W + 10, shelf_y + 196, 4, (150, 155, 165))
+            x = 0
+            while x < W:
+                w = self.rnd.choice([50, 60, 70, 80])
+                h = self.rnd.choice([90, 110, 130, 150])
+                c = self.rnd.choice(cols)
+                self.rr(x + 4, shelf_y + 170 - h, x + w - 4, shelf_y + 170, 6, c, shade(c, 0.7), 3)
+                self.rr(x + 10, shelf_y + 170 - h * 0.6, x + w - 10, shelf_y + 170 - h * 0.35, 3, (255, 255, 255))
+                x += w
+        self.d.rectangle(self.B(0, 1236, W, 1260), fill=(150, 155, 165))
+        floor = (215, 220, 228)
+        self.d.rectangle(self.B(0, 1260, W, H), fill=floor)
+        for y in (1330, 1440, 1590, 1780):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=shade(floor, 0.92), width=int(4 * K))
+        # checkout counter
+        self.rr(620, 1180, 1100, 1420, 14, (60, 70, 90), (30, 36, 50), 5)
+        self.rr(640, 1150, 1100, 1190, 10, (40, 40, 48))
+        self.rr(880, 1020, 1020, 1150, 10, (80, 80, 90))
+        self.rr(895, 1035, 1005, 1100, 6, (120, 220, 140))
+
+    def bg_dining(self):
+        wall = (120, 92, 130) if self.mood == "night" else (196, 170, 210)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        for x in range(0, W, 120):
+            self.d.rectangle(self.B(x, 0, x + 60, 1380), fill=shade(wall, 1.04))
+        top, bot, sun = SKIES[self.mood]
+        wx0, wy0, wx1, wy1 = 640, 300, 1000, 820
+        for y in range(wy0, wy1):
+            self.d.line([(wx0 * K, y * K), (wx1 * K, y * K)], fill=mix(top, bot, (y - wy0) / (wy1 - wy0)))
+        self.d.rectangle(self.B(wx0, wy0, wx1, wy1), outline=(250, 240, 230), width=int(18 * K))
+        self.rr(600, 270, 690, 880, 10, (200, 70, 80))
+        self.rr(950, 270, 1040, 880, 10, (200, 70, 80))
+        self.rr(120, 380, 420, 640, 8, (250, 245, 230), (150, 110, 70), 12)
+        self.ell(200, 440, 340, 580, (250, 180, 80))
+        self.ell(440, 120, 640, 200, (255, 240, 190))  # pendant lamp
+        self.d.line([(540 * K, 0), (540 * K, 120 * K)], fill=(60, 60, 60), width=int(4 * K))
+        floor = (150, 105, 75)
+        self.d.rectangle(self.B(0, 1380, W, H), fill=floor)
+        for y in (1460, 1570, 1720, 1890):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=shade(floor, 0.85), width=int(4 * K))
+        # table with cloth, candles and plates
+        self.rr(160, 1180, 920, 1230, 10, (250, 250, 250), (200, 200, 210), 4)
+        self.poly([(160, 1230), (920, 1230), (950, 1330), (130, 1330)], (245, 245, 250), (200, 200, 210), 3)
+        for x in (300, 780):
+            self.ell(x - 70, 1188, x + 70, 1222, (255, 255, 255), (190, 190, 200), 3)
+        for x in (500, 580):
+            self.rr(x - 10, 1100, x + 10, 1190, 4, (250, 240, 220))
+            self.ell(x - 10, 1076, x + 10, 1104, (255, 190, 60))
+
     def bg_window(self):
         wall = (246, 226, 196)
         self.d.rectangle(self.B(0, 0, W, H), fill=wall)
@@ -745,6 +887,67 @@ def fx_box(d, e, to_screen, z):
     d.text((bx - tw / 2, by - 158 * s), "MEGA SOAKER 9000", font=f, fill="white")
 
 
+def fx_smoke(d, t, to_screen, z, x=780, y=1080, n=14):
+    for i in range(n):
+        u_ = ((t * 0.35) + i / n) % 1.0
+        px = x + math.sin(i * 1.7 + t) * 60 * u_ + (i % 3 - 1) * 30
+        py = y - u_ * 900
+        r = (40 + 120 * u_)
+        sx, sy = to_screen(px, py)
+        g = int(120 + 60 * u_)
+        d.ellipse([sx - r * z, sy - r * z, sx + r * z, sy + r * z], fill=(g, g, g + 8, int(170 * (1 - u_))))
+
+
+def fx_fire(d, t, to_screen, z, x=800, y=1080):
+    for k_, (col, sc_) in enumerate((((255, 120, 30), 1.0), ((255, 200, 50), 0.65), ((255, 250, 200), 0.3))):
+        pts = []
+        for i in range(9):
+            a = math.pi + i * math.pi / 8
+            fl = 1 + 0.35 * math.sin(t * 18 + i * 1.3 + k_)
+            r = 120 * sc_ * (1.6 * fl if i % 2 else 0.8)
+            pts.append(to_screen(x + math.cos(a) * 110 * sc_, y + math.sin(a) * r))
+        pts.append(to_screen(x + 110 * sc_, y))
+        d.polygon(pts, fill=col + (235,))
+
+
+def fx_alarm(d, t):
+    on = (t * 3) % 1.0 < 0.5
+    d.rounded_rectangle([W / 2 - 70, 40, W / 2 + 70, 100], 20, fill=(250, 250, 250, 255), outline=(120, 120, 130, 255), width=4)
+    d.ellipse([W / 2 - 22, 52, W / 2 + 22, 96], fill=(255, 40, 40, 255) if on else (120, 20, 20, 255))
+
+
+def draw_cta(img, keyword, t, y=560):
+    """'COMENTE <KEYWORD>' call-to-action card with a pulsing keyword box."""
+    k = back_out(t / 0.3)
+    if k <= 0:
+        return
+    f1, f2, f3 = font(FONT, 66), font(FONT, 150), font(FONT, 46)
+    tmp = Image.new("RGBA", (W, 500), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tmp)
+    kw = keyword.upper()
+    kwlen = d.textlength(kw, font=f2)
+    bw = max(kwlen + 110, 780)
+    x0 = (W - bw) / 2
+    d.rounded_rectangle([x0 + 8, 18, x0 + bw + 8, 468], 34, fill=(0, 0, 0, 100))
+    d.rounded_rectangle([x0, 10, x0 + bw, 460], 34, fill=(255, 255, 255, 255))
+    # chat bubble icon
+    d.rounded_rectangle([x0 + 34, 36, x0 + 104, 92], 16, fill=(30, 28, 36, 255))
+    d.polygon([(x0 + 50, 90), (x0 + 50, 112), (x0 + 72, 90)], fill=(30, 28, 36, 255))
+    for i in range(3):
+        d.ellipse([x0 + 48 + i * 18, 58, x0 + 58 + i * 18, 68], fill=(255, 255, 255, 255))
+    d.text((x0 + 124, 34), "COMENTE", font=f1, fill=(30, 28, 36))
+    pulse = 1 + 0.04 * math.sin(t * 7)
+    kb = [W / 2 - (kwlen / 2 + 44) * pulse, 130, W / 2 + (kwlen / 2 + 44) * pulse, 130 + 190 * pulse]
+    d.rounded_rectangle(kb, 24, fill=YELLOW + (255,), outline=(30, 28, 36, 255), width=6)
+    d.text((W / 2 - kwlen / 2, 140 + 8 * pulse), kw, font=f2, fill=(30, 28, 36))
+    sub = "que eu te mando no direct 📩".replace(" 📩", "")
+    sw = d.textlength(sub, font=f3)
+    d.text(((W - sw) / 2, 368), sub, font=f3, fill=(90, 90, 100))
+    if k != 1:
+        tmp = tmp.resize((max(1, int(W * k)), max(1, int(500 * k))), Image.BILINEAR)
+    img.alpha_composite(tmp, (int((W - tmp.width) / 2), int(y - tmp.height / 2)))
+
+
 def fx_rain(d, t):
     rnd = random.Random(7)
     for _ in range(90):
@@ -812,10 +1015,10 @@ def caption_groups(words, max_words=4):
     return groups
 
 
-def draw_badge(img, part, total):
+def draw_badge(img, part, total, word="PART"):
     f = font(FONT, 42)
     d = ImageDraw.Draw(img)
-    text = f"PART {part}/{total}"
+    text = f"{word} {part}/{total}"
     tw = d.textlength(text, font=f)
     x, y = 56, 200
     d.rounded_rectangle([x + 5, y + 7, x + tw + 49, y + 79], 20, fill=(0, 0, 0, 90))
@@ -1138,6 +1341,14 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
             fx_box(fd, e, to_screen, z)
         elif typ == "rain":
             fx_rain(fd, t)
+        elif typ == "smoke":
+            fx_smoke(fd, t, to_screen, z, e.get("x", 780), e.get("y", 1080))
+        elif typ == "fire":
+            fx_fire(fd, t, to_screen, z, e.get("x", 800), e.get("y", 1080))
+        elif typ == "alarm":
+            fx_alarm(fd, et)
+        elif typ == "cta":
+            labels.append((e, et))
         elif typ == "impact":
             px, py = heads.get(e.get("on"), to_screen(e.get("x", 0.5) * W, e.get("y", 0.5) * H))
             fx_impact(fd, px, py, et, z)
@@ -1146,6 +1357,9 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
             fx_hearts_or_stars(fd, px, py, et, z)
         elif typ in ("bigtext", "label"):
             labels.append((e, et))
+    for e in sc.get("fx", []):
+        if e["type"] == "alarm" and st >= resolve_at(e, seg) and ((st - resolve_at(e, seg)) * 3) % 1.0 < 0.5:
+            frame.alpha_composite(Image.new("RGBA", (W, H), (255, 30, 30, 55)))
     frame.alpha_composite(fxl)
     return frame, labels, tags, faces
 
@@ -1214,11 +1428,13 @@ def make_composer(series_dir, part_no, fps, timeline, env):
         if card:
             draw_title_card(frame, card["title"], card.get("sub", ""), st)
         for e, et in labels:
-            if et < e.get("dur", 99):
+            if e["type"] == "cta":
+                draw_cta(frame, e["keyword"], et, e.get("y", 560))
+            elif et < e.get("dur", 99):
                 draw_label(frame, e["text"], e.get("color", "#ffffff"), int(e.get("size", 120) * 0.8), et, e.get("y", 560))
         for name, role, x, y in tags:
             draw_name_tag(frame, name, role, x, y - 10, st - 0.2)
-        draw_badge(frame, part_no, total)
+        draw_badge(frame, part_no, total, "PARTE" if series.get("lang", "en").startswith("pt") else "PART")
         for g in groups[seg_i]:
             if g[0][1] <= t < (g[-1][2] + 0.25):
                 cur, t_in = len(g) - 1, 0
@@ -1246,7 +1462,7 @@ def narrate(series, part, workdir):
         spk = sc.get("speaker")
         voice = sc.get("voice") or (series["characters"].get(spk, {}).get("voice") if spk else None) or series["voice"]
         speed = sc.get("speed", series.get("speed", 1.0))
-        audio, sr = k.create(sc["text"], voice=voice, speed=speed, lang="en-us")
+        audio, sr = k.create(sc["text"], voice=voice, speed=speed, lang=series.get("lang", "en-us"))
         audio = audio.astype(np.float32)
         audio = audio / max(1e-6, np.abs(audio).max()) * 0.9
         env = np.abs(audio) > 0.02
@@ -1391,6 +1607,13 @@ def build_sfx_track(timeline, n_samples, series):
                 add("boom", at, 0.6)
             elif typ == "stars":
                 add("ding", at)
+            elif typ == "alarm":
+                for j in range(int(e.get("beeps", 6))):
+                    add("pop", at + j * 0.33, 1.2)
+            elif typ == "cta":
+                add("ding", at, 0.9)
+            elif typ == "fire":
+                add("whoosh", at, 1.0)
     return track[:n_samples]
 
 

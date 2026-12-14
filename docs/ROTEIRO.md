@@ -46,3 +46,11 @@ Todo roteiro de série segue esta estrutura. Cada parte tem de 60 a 75 s, entre 
 - [ ] O final abre uma pergunta que só a próxima parte responde?
 - [ ] O vídeo passa de 60 s (mínimo do TikTok Creator Rewards)?
 - [ ] A história é original (nada de copiar roteiro de outro canal)?
+
+## Séries com produto (infoproduto + direct)
+- **Um produto por série.** O tema da história **é** o problema que o produto resolve: não sabe cozinhar → e-book de receitas fáceis.
+- O produto aparece **dentro da história**, como a "solução" do final (na parte 3, a receita que salva o dia é a nº 1 do e-book). Nunca é um comercial solto.
+- O CTA entra **depois do cliffhanger**, numa cena separada e curta (fx `cta`): *"Comenta RECEITA que eu te mando no direct…"*. O cliffhanger vem primeiro, para não matar a retenção.
+- Palavra-chave curta, fácil de digitar e ligada ao tema (RECEITA, PLANILHA, TREINO…). Sem acento, porque o worker ignora acentos de qualquer forma.
+- Nada de promessas que o produto não cumpre, depoimentos falsos ou escassez falsa.
+- Em `series.json`, preencha `"product": {"name", "keyword", "dir"}`. As legendas de post ficam em `posts.md`.
