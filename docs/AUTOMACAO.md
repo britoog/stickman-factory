@@ -70,9 +70,29 @@ SERIES=series/<slug> PART=1 python3 tools/sheet.py
   (e `schema <NomeDoTipo>`) e ajuste `montar_input` em `buffer.py` ao formato real. Se o erro for de
   autenticação (401/403), não tente contornar: anote no resumo que a chave do Buffer precisa ser refeita.
 
+## 4b. Produto da série (só séries em português)
+Cada série PT promove um infoproduto. Reaproveite um produto que combine com o tema; crie um novo só
+quando nenhum servir (no máximo 1 produto novo por dia).
+- Produto novo: pasta `produtos/<slug>/` com `produto.json` (mesmos campos de `produtos/receitas-faceis/`,
+  com `criado_em` = data de hoje), `pagina.md` (copy de vendas com `{{BOTAO:texto}}` e `{{PRECO}}`),
+  o PDF, a capa (`imagem`, PNG até 5 MB) e o mockup (`imagem_site`). Conteúdo real e útil, sem depoimento
+  inventado, sem preço "de/por" falso, sem promessa de resultado. Preço entre R$ 17 e R$ 47.
+- Publique o site (`python3 automacao/produtos/site.py`): a página do produto precisa estar no ar antes do
+  cadastro, porque a PerfectPay exige `url_sell` público.
+- Cadastre: `python3 automacao/produtos/perfectpay.py cadastrar <slug>` (cria produto, imagem, plano e
+  arquivo; é idempotente, pode repetir). Se der 401/403, não contorne: avise no resumo que a chave
+  PerfectPay precisa ser refeita.
+- Todo dia rode `python3 automacao/produtos/perfectpay.py status` e depois `site.py` de novo: quando um
+  produto é aprovado o link de checkout entra no botão da página automaticamente.
+- Produto em status "configuração" ou "rejeitado": avise no resumo que o dono do canal precisa abrir o
+  painel da PerfectPay e clicar em enviar para análise (ou corrigir o motivo da recusa). Isso não tem API.
+- O CTA do vídeo pede sempre **QUERO** (ver `docs/ROTEIRO.md`); o ManyChat responde com a central de
+  links `https://britoog.github.io/stickman-factory/`, que lista os produtos do mais novo ao mais antigo.
+  Nada no ManyChat precisa mudar por produto.
+
 ## 5. Commitar e resumir
 - Não commite vídeos nem arquivos de `out/` (o `.gitignore` já cuida). Commite as séries novas,
-  `config.json`, `fila.json` e qualquer melhoria no motor, e dê `git push origin main`.
+  `config.json`, `fila.json`, `produtos/<slug>/` (exceto o que o `.gitignore` exclui), `perfectpay.json` e qualquer melhoria no motor, e dê `git push origin main`.
 - Termine com um resumo curto em português: séries criadas (título PT/EN e o gancho), posts agendados
   (plataforma, dia e hora), problemas encontrados e o que precisa do dono do canal.
 

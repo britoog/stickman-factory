@@ -1,0 +1,34 @@
+{
+ "nome": "Jantar Pra Impressionar: 25 receitas fáceis pra quem não sabe cozinhar",
+ "nome_curto": "Jantar Pra Impressionar",
+ "descricao": "E-book em PDF (43 páginas) com 25 receitas fáceis e passo a passo pra quem nunca cozinhou e quer receber alguém sem passar vergonha: entradas, pratos principais e sobremesas com ingredientes de supermercado comum, mais 3 cardápios com cronograma, lista de compras, kit básico de cozinha e 10 dicas de segurança na cozinha.",
+ "chamada": "25 receitas fáceis pra cozinhar pra alguém sem passar vergonha (inclusive o macarrão de limão da série).",
+ "serie": "Tentei cozinhar pra impressionar no primeiro encontro",
+ "palavras": [
+  "RECEITA"
+ ],
+ "preco": 27.0,
+ "garantia_dias": 7,
+ "formato_busca": [
+  "e-book",
+  "ebook",
+  "livro digital",
+  "digital"
+ ],
+ "categoria_busca": [
+  "culin",
+  "gastron",
+  "aliment",
+  "receita",
+  "culinária"
+ ],
+ "imagem": "capa_produto.png",
+ "imagem_site": "mockup_3d.png",
+ "arquivo": "ebook.pdf",
+ "arquivo_titulo": "Jantar Pra Impressionar (PDF)",
+ "arquivo_descricao": "E-book completo: 25 receitas, cardápios, lista de compras e bônus.",
+ "mensagem_email": "Oi! Obrigado pela compra 🍋 O seu e-book Jantar Pra Impressionar está em anexo/no link de acesso deste e-mail. Comece pela receita 1, o macarrão cremoso de limão. Qualquer dúvida, é só responder este e-mail.",
+ "url_venda": "https://britoog.github.io/stickman-factory/produtos/receitas-faceis/",
+ "pagina": "pagina.md",
+ "criado_em": "2026-12-14"
+}
