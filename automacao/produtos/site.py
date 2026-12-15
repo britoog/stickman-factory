@@ -55,8 +55,9 @@ def page(title, body, desc=""):
 
 
 def suporte_email():
+    import os
     f = Path(__file__).parent / "suporte.json"
-    return json.loads(f.read_text()).get("email") if f.exists() else None
+    return (json.loads(f.read_text()).get("email") if f.exists() else None) or os.environ.get("PP_SUPPORT_EMAIL")
 
 
 def produtos():
