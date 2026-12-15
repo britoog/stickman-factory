@@ -352,15 +352,28 @@ def make_banner(o, path):
     for i, x in zip((3, 4, 5), [1830, 2070, 2310]):
         put_person(im, i, x, 1380, 0.55)
     # área segura (todas as telas): 1546 x 423 no centro
-    t = title_block(o["en"].split(), 118, o["pal"], max_w=1120)
-    m = o["mascot"](380)
+    # tudo que importa cabe em 1546 x 423 (com folga para a sombra e a borda do papel)
+    SAFE_W, SAFE_H = 1480, 370
+    m = o["mascot"](360)
     m = m.crop(m.getchannel("A").getbbox())
-    total = m.width + 50 + t.width
+    if m.height > SAFE_H:
+        m = m.resize((int(m.width * SAFE_H / m.height), SAFE_H), Image.LANCZOS)
+    gap = 40
+    avail = SAFE_W - m.width - gap
+    best = None
+    for mw in range(700, 2600, 50):      # escolhe a quebra de linha que deixa o título maior
+        t = title_block(o["en"].split(), 118, o["pal"], max_w=mw)
+        k = min(avail / t.width, SAFE_H / t.height, 1.25)
+        if best is None or k > best[0]:
+            best = (k, t)
+    k, t = best
+    t = t.resize((int(t.width * k), int(t.height * k)), Image.LANCZOS)
+    total = m.width + gap + t.width
     x0 = (Wb - total) / 2
-    place(im, m, x0 + m.width / 2, Hb / 2 - 20, border=8)
-    place(im, t, x0 + m.width + 50 + t.width / 2, Hb / 2 - 50, border=7)
-    sub = strip(o["tag_en"], 44, WHITE, INK, padx=0.5, pady=0.3)
-    place(im, sub, x0 + m.width + 50 + t.width / 2, Hb / 2 + t.height / 2 + 30, border=5)
+    place(im, m, x0 + m.width / 2, Hb / 2, border=8)
+    place(im, t, x0 + m.width + gap + t.width / 2, Hb / 2, border=7)
+    sub = strip(o["tag_en"], 44, WHITE, INK, padx=0.5, pady=0.3)   # só aparece no computador e na TV
+    place(im, sub, Wb / 2, Hb / 2 + SAFE_H / 2 + 75, border=5)
     im.convert("RGB").save(path)
 
 
