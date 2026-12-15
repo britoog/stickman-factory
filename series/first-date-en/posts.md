@@ -1,6 +1,6 @@
 # YouTube Shorts: "I tried cooking to impress on a first date" (EN)
 
-Settings for every part: Language **English** · Altered/synthetic content: **Yes** (AI voice and animation) · Made for kids: **No** · Schedule: **7–9 PM US Eastern** (21h–23h in Brasília).
+Settings for every part: Language **English** · Altered/synthetic content: **No** (animated cartoon; the rule covers realistic content) · Made for kids: **No** · Schedule: **7–9 PM US Eastern** (21h–23h in Brasília).
 
 ## Part 1/3
 **Title:** I Tried Cooking To Impress My Date… And Almost Burned The Building Down 🔥 (Part 1)

@@ -37,6 +37,5 @@ Palavra-chave do direct: **RECEITA** → Jantar Pra Impressionar (link do Kiwify
 > O final que ninguém esperava 🍋 parte 3/3 #historiasanimadas #receitasfaceis #humor #fy
 
 ## Lembretes
-- TikTok: marcar **"Conteúdo gerado por IA"** ao postar.
 - Postar as 3 partes em dias seguidos, no mesmo horário (ex.: 19h).
 - Fixar o comentário com a palavra-chave em cada post.

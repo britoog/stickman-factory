@@ -25,6 +25,12 @@ O estilo visual padrão é **papel** (recorte de papel, ver `styles.py`); não t
 
 Siga `docs/ROTEIRO.md` à risca: gancho, volta no tempo, escalada, virada em ~70%, callback, cliffhanger.
 
+- **Antes de escrever, leia `series/HISTORICO.json`** e siga a seção *Variedade* de `docs/ROTEIRO.md`:
+  tipo de gancho e tipo de virada que não apareceram nas últimas 3 séries, área da vida e cenário diferentes da
+  série anterior, nenhuma piada repetida, ritmo e narrador variados, fala final nova.
+  Depois de renderizar, **acrescente a série no fim do histórico** (gancho, virada, área, cenário, narrador,
+  piadas principais, elenco) e commite junto.
+
 - **História nova de verdade:** personagens novos (nomes, roupas, cabelos, cores diferentes) e
   ambientes novos. Veja as séries que já existem em `series/` para não repetir tema, cenário ou piada.
   Tema geral do canal ("Era Pra Ser Simples" / "It Was Supposed To Be Easy"): uma coisa do dia a dia que era pra ser

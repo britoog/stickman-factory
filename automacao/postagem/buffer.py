@@ -66,7 +66,11 @@ def tipo(nome):
 
 
 def montar_input(plataforma, canal_cfg, texto, video_url, due_at_iso, titulo=None, rascunho=False):
-    """Monta o CreatePostInput (formato conferido com a API real em dez/2026)."""
+    """Monta o CreatePostInput (formato conferido com a API real em dez/2026).
+
+    Selo de IA: `selo_ia` por canal em config.json (desligado por escolha do dono do canal).
+    As regras de TikTok e YouTube exigem o selo para conteúdo REALISTA; os vídeos são desenho animado.
+    Se um dia o canal usar pessoas ou cenas realistas geradas por IA, o selo tem que ser ligado."""
     inp = {
         "channelId": canal_cfg["channel_id"],
         "text": texto,
@@ -85,13 +89,14 @@ def montar_input(plataforma, canal_cfg, texto, video_url, due_at_iso, titulo=Non
             "privacy": canal_cfg.get("privacidade", "public"),
             "type": "short",
             "madeForKids": False,
-            "isAiGenerated": True,          # voz e animação geradas: o YouTube pede essa marcação
+            "isAiGenerated": canal_cfg.get("selo_ia", False),
             "notifySubscribers": True,
         }}
     elif plataforma == "instagram":
-        inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}
+        inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True,
+                                         "isAiGenerated": canal_cfg.get("selo_ia", False)}}
     elif plataforma == "tiktok":
-        inp["metadata"] = {"tiktok": {"isAiGenerated": True}}
+        inp["metadata"] = {"tiktok": {"isAiGenerated": canal_cfg.get("selo_ia", False)}}
         if titulo:
             inp["metadata"]["tiktok"]["title"] = titulo[:90]
     return inp

@@ -54,3 +54,42 @@ Todo roteiro de série segue esta estrutura. Cada parte tem de 60 a 75 s, entre 
 - Palavra-chave curta, fácil de digitar e ligada ao tema (RECEITA, PLANILHA, TREINO…). Sem acento, porque o worker ignora acentos de qualquer forma.
 - Nada de promessas que o produto não cumpre, depoimentos falsos ou escassez falsa.
 - Em `series.json`, preencha `"product": {"name", "keyword", "dir"}`. As legendas de post ficam em `posts.md`.
+
+## Variedade (regra do YouTube contra conteúdo repetitivo)
+O YouTube corta a monetização de canais **genéricos, repetitivos ou produzidos em massa** e avalia o canal inteiro,
+não vídeo a vídeo. Por isso, cada série nova precisa parecer feita à mão, e não saída de um molde.
+O registro do que já foi usado fica em `series/HISTORICO.json`.
+
+**Regras**
+1. **Gancho:** use um tipo que **não apareceu nas últimas 3 séries** (catálogo abaixo).
+2. **Virada:** use um tipo que não apareceu nas últimas 3 séries.
+3. **Tema e lugar:** área da vida e cenário principal diferentes da série anterior.
+4. **Piadas:** nunca reaproveite uma piada, fala de efeito ou situação listada em `piadas` no histórico
+   (nem traduzida, nem com outro nome).
+5. **Ritmo:** varie a forma da série: mais diálogo ou mais narração, cenas curtas ou cenas que respiram,
+   quantidade de personagens, quem narra (às vezes não é o "eu", mas um amigo, a mãe, o chefe…).
+6. **Fala final e CTA:** escreva com palavras diferentes a cada série; não repita a mesma frase de encerramento.
+7. **Elenco e visual:** nenhum personagem pode repetir combinação de cabelo, cor de roupa e acessório de séries anteriores.
+
+**Catálogo de ganchos** (gire entre eles)
+- `flash-forward`: começa no pior momento ("Esse sou eu, apagando um incêndio…").
+- `numero-absurdo`: um número que não faz sentido ("Gastei 900 reais pra economizar 40.").
+- `frase-de-alguem`: a fala de outra pessoa que dispara tudo ("'Você que vai organizar, né?' Essa foi a frase.").
+- `relogio`: prazo apertado ("Eu tinha 20 minutos pra montar um armário de 74 peças.").
+- `confissao`: segredo ("Eu nunca contei isso pra minha família.").
+- `regra-quebrada`: "Nunca faça X. Eu fiz."
+- `pergunta-direta`: provoca quem assiste ("Você deixaria seu cachorro com o vizinho que você nem conhece?").
+- `objeto-misterioso`: começa num objeto estranho e só explica depois ("Essa é a nota fiscal de um pato.").
+- `antes-e-depois`: dois quadros lado a lado, o plano e o resultado.
+
+**Catálogo de viradas**
+- `ironia`: o plano funciona perfeitamente… e é isso que estraga tudo.
+- `aliado-trai`: quem ajudava estava contra.
+- `inimigo-salva`: o antagonista é quem resolve.
+- `revelacao`: uma informação escondida muda tudo.
+- `escala-absurda`: o problema pequeno vira algo enorme (polícia, imprensa, cidade inteira).
+- `erro-de-identidade`: alguém foi confundido com outra pessoa.
+- `efeito-colateral`: dá certo, mas cria um problema novo e maior.
+
+**Áreas da vida** (para variar o tema): cozinha, trabalho, escola, família, vizinhos, viagem, mudança, dinheiro,
+namoro, festa, academia, bichos de estimação, tecnologia, carro, compras, casamento, reforma da casa, burocracia.

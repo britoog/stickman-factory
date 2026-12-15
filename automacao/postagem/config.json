@@ -11,7 +11,8 @@
       "horarios": [
         "12:00",
         "19:00"
-      ]
+      ],
+      "selo_ia": false
     },
     "tiktok": {
       "channel_id": "6b21c233b77058c040d9fd9a",
@@ -19,7 +20,8 @@
       "horarios": [
         "12:30",
         "19:30"
-      ]
+      ],
+      "selo_ia": false
     },
     "youtube": {
       "channel_id": "6b21c294b77058c040da00db",
@@ -29,7 +31,8 @@
         "19:00"
       ],
       "categoria_id": "23",
-      "privacidade": "public"
+      "privacidade": "public",
+      "selo_ia": false
     }
   },
   "ordem_series": [],

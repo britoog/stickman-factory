@@ -1,0 +1,15 @@
+{
+ "_leia": "Registro de cada série publicada, da mais antiga para a mais nova. A rotina diária lê antes de escrever e acrescenta a série nova no fim. Regras em docs/ROTEIRO.md (Variedade).",
+ "series": [
+  {"slug_pt": null, "slug_en": "water-war", "titulo": "The Water Gun War",
+   "area": "vizinhos", "cenario": "quintal e cerca", "gancho": "flash-forward", "virada": null,
+   "narrador": "eu", "piadas": ["perder guerra de água pra uma senhora de 70 anos", "arma de água precisava de pilha", "clique atrás de mim"],
+   "elenco": ["eu: camisa amarela, cabelo tigela", "vizinho Gary", "vovó"], "status": "só parte 1 (não publicada)"},
+  {"slug_pt": "primeiro-encontro", "slug_en": "first-date-en", "titulo": "Tentei cozinhar pra impressionar no primeiro encontro",
+   "area": "namoro/cozinha", "cenario": "cozinha e sala de jantar", "gancho": "flash-forward", "virada": "inimigo-salva",
+   "narrador": "eu", "piadas": ["mentir que sabe cozinhar", "risoto queimado chamado de 'técnica francesa'", "mãe da crush é chef",
+     "entregador de pizza grita o nome", "15 minutos e um limão vencem risoto de 400 reais"],
+   "elenco": ["Leo: camisa azul, cabelo tigela", "Júlia: camisa vermelha, cabelo longo", "Dona Célia: chef", "Seu Jorge: caixa", "Rafa", "entregador"],
+   "produto": "receitas-faceis (RECEITA)", "status": "publicada"}
+ ]
+}
