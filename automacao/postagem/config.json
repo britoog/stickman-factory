@@ -6,7 +6,7 @@
   "antecedencia_min_horas": 1,
   "canais": {
     "instagram": {
-      "channel_id": "",
+      "channel_id": "6b21c19eb77058c040d9f897",
       "fuso": "America/Sao_Paulo",
       "horarios": [
         "12:00",
@@ -14,7 +14,7 @@
       ]
     },
     "tiktok": {
-      "channel_id": "",
+      "channel_id": "6b21c233b77058c040d9fd9a",
       "fuso": "America/Sao_Paulo",
       "horarios": [
         "12:30",
@@ -22,7 +22,7 @@
       ]
     },
     "youtube": {
-      "channel_id": "",
+      "channel_id": "6b21c294b77058c040da00db",
       "fuso": "America/New_York",
       "horarios": [
         "12:00",

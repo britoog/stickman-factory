@@ -65,26 +65,35 @@ def tipo(nome):
     return gql(q, {"n": nome})["__type"]
 
 
-def montar_input(plataforma, canal_cfg, texto, video_url, due_at_iso, titulo=None):
-    """Monta o CreatePostInput. Campos por rede conferidos com `buffer.py schema`."""
+def montar_input(plataforma, canal_cfg, texto, video_url, due_at_iso, titulo=None, rascunho=False):
+    """Monta o CreatePostInput (formato conferido com a API real em dez/2026)."""
     inp = {
         "channelId": canal_cfg["channel_id"],
         "text": texto,
         "schedulingType": "automatic",
         "mode": "customScheduled",
         "dueAt": due_at_iso,
-        "assets": {"videos": [{"url": video_url}]},
+        "needsApproval": False,
+        "assets": [{"video": {"url": video_url}}],
     }
+    if rascunho:
+        inp["saveToDraft"] = True
     if plataforma == "youtube":
         inp["metadata"] = {"youtube": {
             "title": (titulo or texto)[:100],
             "categoryId": canal_cfg.get("categoria_id", "23"),
             "privacy": canal_cfg.get("privacidade", "public"),
+            "type": "short",
+            "madeForKids": False,
+            "isAiGenerated": True,          # voz e animação geradas: o YouTube pede essa marcação
+            "notifySubscribers": True,
         }}
     elif plataforma == "instagram":
-        inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
-    elif plataforma == "tiktok" and titulo:
-        inp["metadata"] = {"tiktok": {"title": titulo[:90]}}
+        inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}
+    elif plataforma == "tiktok":
+        inp["metadata"] = {"tiktok": {"isAiGenerated": True}}
+        if titulo:
+            inp["metadata"]["tiktok"]["title"] = titulo[:90]
     return inp
 
 
@@ -95,6 +104,8 @@ CREATE = """mutation($input: CreatePostInput!) {
     ... on MutationError { message }
   }
 }"""
+
+DELETE = """mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }"""
 
 
 def criar_post(inp):
