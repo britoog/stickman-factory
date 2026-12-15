@@ -35,9 +35,9 @@
       "selo_ia": false
     }
   },
-  "ordem_series": [],
-  "series_postadas_manualmente": [
+  "ordem_series": [
     "primeiro-encontro",
     "first-date-en"
-  ]
+  ],
+  "series_postadas_manualmente": []
 }

@@ -1,0 +1,76 @@
+{
+ "posts": [
+  {
+   "serie": "first-date-en",
+   "parte": 1,
+   "plataforma": "youtube",
+   "due_at": "2026-12-16T00:00:00Z",
+   "buffer_id": "6b21c554fd8f7c921cd44d1c",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/first-date-en-parte1.mp4"
+  },
+  {
+   "serie": "primeiro-encontro",
+   "parte": 1,
+   "plataforma": "instagram",
+   "due_at": "2026-12-16T15:00:00Z",
+   "buffer_id": "6b21c54ffd8f7c921cd44cfd",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/primeiro-encontro-parte1.mp4"
+  },
+  {
+   "serie": "primeiro-encontro",
+   "parte": 1,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-16T15:30:00Z",
+   "buffer_id": "6b21c5507c4af8f7e6ab3477",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/primeiro-encontro-parte1.mp4"
+  },
+  {
+   "serie": "first-date-en",
+   "parte": 2,
+   "plataforma": "youtube",
+   "due_at": "2026-12-17T00:00:00Z",
+   "buffer_id": "6b21c5557c4af8f7e6ab354c",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/first-date-en-parte2.mp4"
+  },
+  {
+   "serie": "primeiro-encontro",
+   "parte": 2,
+   "plataforma": "instagram",
+   "due_at": "2026-12-17T15:00:00Z",
+   "buffer_id": "6b21c55147f497f3275d4d0c",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/primeiro-encontro-parte2.mp4"
+  },
+  {
+   "serie": "primeiro-encontro",
+   "parte": 2,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-17T15:30:00Z",
+   "buffer_id": "6b21c55147f497f3275d4d0d",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/primeiro-encontro-parte2.mp4"
+  },
+  {
+   "serie": "first-date-en",
+   "parte": 3,
+   "plataforma": "youtube",
+   "due_at": "2026-12-18T00:00:00Z",
+   "buffer_id": "6b21c55647f497f3275d4d2c",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/first-date-en-parte3.mp4"
+  },
+  {
+   "serie": "primeiro-encontro",
+   "parte": 3,
+   "plataforma": "instagram",
+   "due_at": "2026-12-18T15:00:00Z",
+   "buffer_id": "6b21c552807eb274112d6793",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/primeiro-encontro-parte3.mp4"
+  },
+  {
+   "serie": "primeiro-encontro",
+   "parte": 3,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-18T15:30:00Z",
+   "buffer_id": "6b21c553cb7ccd93779c7f66",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/primeiro-encontro-parte3.mp4"
+  }
+ ]
+}
