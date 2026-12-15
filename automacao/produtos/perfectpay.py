@@ -171,7 +171,7 @@ def atualizar_status(slug):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "opcoes":
-        print(json.dumps(req("GET", "/products/options")["data"], ensure_ascii=False, indent=1)[:6000])
+        print(json.dumps(req("GET", "/products/options")["data"], ensure_ascii=False, indent=1))
     elif cmd == "cadastrar":
         print(json.dumps(cadastrar(sys.argv[2]), ensure_ascii=False, indent=1))
     elif cmd == "status":
