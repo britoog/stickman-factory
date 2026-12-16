@@ -1,0 +1,20 @@
+{
+ "produto": {
+  "code": "PPPBFT6G",
+  "formato": "Produto Digital (Ebook, Vídeo, Webinário, Curso online, Site Membros ...)",
+  "categoria": "Culinária, Gastronomia, Receitas"
+ },
+ "imagem": "capa_produto.png",
+ "plano": {
+  "code": "PPLQQR9FS",
+  "preco": 27.0
+ },
+ "arquivo": {
+  "code": "PPFBBP0E",
+  "nome": "ebook.pdf",
+  "bytes": 1434069
+ },
+ "status": "em configuração (falta enviar para análise no painel)",
+ "links_bloqueados": false,
+ "checkout": "https://go.perfectpay.com.br/PPU38CQIGHJ"
+}
