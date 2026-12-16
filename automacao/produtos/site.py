@@ -74,7 +74,7 @@ def produtos():
 
 def checkout(p):
     pp = p["pp"]
-    return pp.get("checkout") if pp.get("status") == "aprovado" and not pp.get("links_bloqueados") else None
+    return pp.get("checkout") if pp.get("status") in ("aprovado", "pré-análise") and not pp.get("links_bloqueados") else None
 
 
 def botao(p, texto):
