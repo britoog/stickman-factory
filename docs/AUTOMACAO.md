@@ -89,6 +89,10 @@ quando nenhum servir (no máximo 1 produto novo por dia).
 - O CTA do vídeo pede sempre **QUERO** (ver `docs/ROTEIRO.md`); o ManyChat responde com a central de
   links `https://britoog.github.io/stickman-factory/`, que lista os produtos do mais novo ao mais antigo.
   Nada no ManyChat precisa mudar por produto.
+- ManyChat no plano Free: cada gatilho cobre um único Reel (a opção "qualquer post" é do Pro), e
+  não há API para criar gatilho. No resumo diário, liste os Reels do Instagram publicados desde a
+  última execução e lembre o dono do canal de adicioná-los na automação "Link da central
+  (QUERO/RECEITA)" com "+ Novo Gatilho". Se o resumo mostrar mais de 20 pessoas por mês, sugira o Pro.
 
 ## 5. Commitar e resumir
 - Não commite vídeos nem arquivos de `out/` (o `.gitignore` já cuida). Commite as séries novas,
