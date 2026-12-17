@@ -1456,11 +1456,10 @@ def make_composer(series_dir, part_no, fps, timeline, env):
 
 # ---------------------------------------------------------------- narration (per-scene voices)
 def narrate(series, part, workdir):
-    """Kokoro TTS per scene. A scene can set "voice" (e.g. a character quote), else the speaker's
-    character voice, else the series narrator voice."""
-    from kokoro_onnx import Kokoro
-    k = Kokoro(str(ROOT / "models/kokoro-v1.0.onnx"), str(ROOT / "models/voices-v1.0.bin"))
-    sr = 24000
+    """TTS per scene (tts.py: Google Chirp 3 HD, Kokoro fallback). A scene can set "voice" (e.g. a
+    character quote), else the speaker's character voice, else the series narrator voice."""
+    import tts
+    sr = tts.SR
     chunks, timeline, t = [], [], 0.0
     lead = np.zeros(int(0.12 * sr), dtype=np.float32)
     chunks.append(lead)
@@ -1468,10 +1467,17 @@ def narrate(series, part, workdir):
     for sc in part["scenes"]:
         spk = sc.get("speaker")
         voice = sc.get("voice") or (series["characters"].get(spk, {}).get("voice") if spk else None) or series["voice"]
-        speed = sc.get("speed", series.get("speed", 1.0))
-        audio, sr = k.create(sc["text"], voice=voice, speed=speed, lang=series.get("lang", "en-us"))
-        audio = audio.astype(np.float32)
-        audio = audio / max(1e-6, np.abs(audio).max()) * 0.9
+        cfg = series["characters"].get(spk, {}) if spk else {}
+        gvoice = sc.get("gvoice") or cfg.get("gvoice") or (None if (sc.get("voice") or cfg.get("voice")) else series.get("gvoice"))
+        if tts.backend(series) == "google":
+            speed = sc.get("gspeed", series.get("gspeed", 1.05))
+        else:
+            speed = sc.get("speed", series.get("speed", 1.0))
+        audio, sr = tts.synth(sc["text"], voice, speed, series.get("lang", "en-us"), gvoice, series)
+        # same loudness for every line (peak-normalizing made some lines jump in volume)
+        voiced = audio[np.abs(audio) > 0.02]
+        rms = float(np.sqrt(np.mean(voiced ** 2))) if len(voiced) else 1.0
+        audio = np.clip(audio * (0.16 / max(rms, 1e-4)), -0.95, 0.95)
         env = np.abs(audio) > 0.02
         idx = np.nonzero(env)[0]
         s0, s1 = (idx[0], idx[-1]) if len(idx) else (0, len(audio))
