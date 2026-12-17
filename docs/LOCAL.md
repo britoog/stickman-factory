@@ -46,4 +46,3 @@ dobro. No PC, renderize e teste; quem agenda é a nuvem.
   "+ Novo Gatilho", escolher o Reel, palavras QUERO e RECEITA, salvar. Não iniciar teste nem assinatura.
 - **PerfectPay:** produto novo em "configuração" → abrir pela busca (código em
   `produtos/<slug>/perfectpay.json`) e clicar em enviar para análise.
-- **Google TTS:** chave com restrição só para a Cloud Text-to-Speech API; alerta de orçamento no Billing.
