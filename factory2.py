@@ -1469,11 +1469,15 @@ def narrate(series, part, workdir):
         voice = sc.get("voice") or (series["characters"].get(spk, {}).get("voice") if spk else None) or series["voice"]
         cfg = series["characters"].get(spk, {}) if spk else {}
         gvoice = sc.get("gvoice") or cfg.get("gvoice") or (None if (sc.get("voice") or cfg.get("voice")) else series.get("gvoice"))
-        if tts.backend(series) == "google":
+        pvoice = sc.get("pvoice") or cfg.get("pvoice") or (None if (sc.get("voice") or cfg.get("voice")) else series.get("pvoice"))
+        lang = series.get("lang", "en-us")
+        if tts.uses_piper(voice, lang, series, pvoice):
+            speed = sc.get("pspeed", series.get("pspeed", 1.0))
+        elif tts.backend(series) == "google":
             speed = sc.get("gspeed", series.get("gspeed", 1.05))
         else:
             speed = sc.get("speed", series.get("speed", 1.0))
-        audio, sr = tts.synth(sc["text"], voice, speed, series.get("lang", "en-us"), gvoice, series)
+        audio, sr = tts.synth(sc["text"], voice, speed, lang, gvoice, series, pvoice)
         # same loudness for every line (peak-normalizing made some lines jump in volume)
         voiced = audio[np.abs(audio) > 0.02]
         rms = float(np.sqrt(np.mean(voiced ** 2))) if len(voiced) else 1.0

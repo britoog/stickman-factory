@@ -1,10 +1,12 @@
 """Text-to-speech backends.
 
-  google  (default): Google Cloud Text-to-Speech, Chirp 3 HD voices. Natural prosody in pt-BR and
-          English. Key is injected by the network proxy (header X-Goog-Api-Key), never in the repo.
-  kokoro: local, offline fallback (used automatically if Google fails).
+  auto   (default): Portuguese male voices -> Piper (pt_BR jeff/cadu/faber, CC0, local, fast);
+          everything else (English, Portuguese female voices: Piper has none) -> Kokoro.
+  piper  : same as auto.
+  google : Google Cloud Text-to-Speech, Chirp 3 HD (needs a key with billing; X-Goog-Api-Key).
+  kokoro : Kokoro only (local). Every backend falls back to Kokoro if it fails.
 
-Choose with SF_TTS=google|kokoro or "tts" in series.json. Voices in series.json stay as Kokoro ids
+Choose with SF_TTS=auto|google|kokoro or "tts" in series.json. Voices in series.json stay as Kokoro ids
 (pm_alex, pf_dora, am_michael...); they are mapped to a Google voice here, or set "gvoice" on the
 series/character to pick one explicitly (e.g. "Charon").
 
@@ -39,10 +41,56 @@ FIXED = {"pm_alex": "Puck", "am_michael": "Puck", "pf_dora": "Leda", "af_heart":
 
 _kokoro = None
 _google_ok = True
+_piper = {}
+PIPER_DIR = ROOT / "models" / "piper"
+PIPER_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/{v}/medium/pt_BR-{v}-medium.{e}"
+# Kokoro Portuguese male ids -> Piper voice (narrator pm_alex = jeff, the one chosen by ear)
+PIPER_MAP = {"pm_alex": "jeff", "pm_santa": "faber"}
+PIPER_OTHER = ["cadu", "faber", "jeff"]
 
 
 def backend(series=None):
-    return (series or {}).get("tts") or os.environ.get("SF_TTS", "google")
+    return (series or {}).get("tts") or os.environ.get("SF_TTS", "auto")
+
+
+def piper_voice(voice, pvoice=None):
+    if pvoice:
+        return pvoice
+    return PIPER_MAP.get(voice) or PIPER_OTHER[int(hashlib.md5(voice.encode()).hexdigest(), 16) % 3]
+
+
+def _piper_model(name):
+    if name not in _piper:
+        import urllib.request as u
+        PIPER_DIR.mkdir(parents=True, exist_ok=True)
+        for e in ("onnx", "onnx.json"):
+            f = PIPER_DIR / f"pt_BR-{name}-medium.{e}"
+            if not f.exists() or f.stat().st_size == 0:
+                tmp = f.with_suffix(f.suffix + ".part")
+                u.urlretrieve(PIPER_URL.format(v=name, e=e), tmp)
+                tmp.rename(f)
+        try:
+            from piper_tts import PiperVoice
+        except ImportError:
+            from piper import PiperVoice
+        _piper[name] = PiperVoice.load(str(PIPER_DIR / f"pt_BR-{name}-medium.onnx"))
+    return _piper[name]
+
+
+def _piper_synth(text, voice, speed, pvoice=None):
+    try:
+        from piper_tts import SynthesisConfig
+    except ImportError:
+        from piper import SynthesisConfig
+    v = _piper_model(piper_voice(voice, pvoice))
+    cfg = SynthesisConfig(length_scale=1.0 / max(speed, 0.5), noise_scale=0.6, noise_w_scale=0.8,
+                          sentence_silence=0.18)
+    audio = np.concatenate([c.audio_float_array for c in v.synthesize(text, cfg)]).astype(np.float32)
+    sr = v.config.sample_rate
+    if sr != SR:  # 22050 -> 24000
+        n = int(round(len(audio) * SR / sr))
+        audio = np.interp(np.linspace(0, len(audio) - 1, n), np.arange(len(audio)), audio).astype(np.float32)
+    return audio
 
 
 def google_voice(voice, gvoice=None):
@@ -98,8 +146,18 @@ def _kokoro_synth(text, voice, speed, lang):
     return audio.astype(np.float32)
 
 
-def synth(text, voice, speed=1.0, lang="en-us", gvoice=None, series=None):
+def uses_piper(voice, lang, series=None, pvoice=None):
+    return (backend(series) in ("auto", "piper") and lang.lower().startswith("pt")
+            and (bool(pvoice) or voice.startswith("pm_")))
+
+
+def synth(text, voice, speed=1.0, lang="en-us", gvoice=None, series=None, pvoice=None):
     global _google_ok
+    if uses_piper(voice, lang, series, pvoice):
+        try:
+            return _piper_synth(text, voice, speed, pvoice), SR
+        except Exception as e:
+            print(f"[tts] Piper falhou ({e}); usando Kokoro", flush=True)
     if backend(series) == "google" and _google_ok:
         try:
             return _google(text, voice, speed, lang, gvoice), SR

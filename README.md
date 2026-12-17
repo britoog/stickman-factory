@@ -15,11 +15,12 @@ python3 factory.py series/water-war 1
 Saída: `series/<nome>/out/partN.mp4`
 
 ## Dependências
-- `pip install kokoro-onnx soundfile pillow numpy markdown`
+- `pip install kokoro-onnx soundfile pillow numpy markdown piper-tts`
 - ffmpeg
 - Modelos de voz em `models/` (release `model-files-v1.0` do repositório thewh1teagle/kokoro-onnx no GitHub)
-- Voz: `tts.py` usa o Google TTS (Chirp 3 HD) se houver chave (`GOOGLE_TTS_KEY`, ou o proxy da nuvem)
-  e cai no Kokoro sozinho se não houver. `SF_TTS=kokoro` força o Kokoro, sem o aviso.
+- Voz (`tts.py`): em português, as vozes masculinas usam o Piper (narrador = jeff; os modelos baixam
+  sozinhos do Hugging Face para `models/piper/`); vozes femininas e inglês usam o Kokoro.
+  `SF_TTS=kokoro` força só o Kokoro; `SF_TTS=google` usa o Google TTS (exige chave com faturamento).
 - Processos de render: o padrão já é limitado pela RAM (~3 GB por processo); `--workers N` ou
   `SF_WORKERS=N` para escolher.
 - No Windows, veja `docs/LOCAL.md` (caminhos longos, venv fora do projeto, chaves como variáveis de usuário).

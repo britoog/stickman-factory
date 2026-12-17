@@ -12,7 +12,7 @@ navegador (ManyChat, painel da PerfectPay, Google Cloud) e para renderizar mais 
    ```
    py -m venv "$env:USERPROFILE\.venvs\stickman-factory"
    & "$env:USERPROFILE\.venvs\stickman-factory\Scripts\Activate.ps1"
-   pip install kokoro-onnx soundfile pillow numpy markdown
+   pip install kokoro-onnx soundfile pillow numpy markdown piper-tts
    ```
 3. ffmpeg: `winget install Gyan.FFmpeg` e **abra um terminal novo** (o PATH só vale nos novos).
 4. Modelos: `kokoro-v1.0.onnx` e `voices-v1.0.bin` da release `model-files-v1.0` de
@@ -24,11 +24,10 @@ terminal novo:
 ```
 [Environment]::SetEnvironmentVariable("BUFFER_API_KEY", "<chave>", "User")
 [Environment]::SetEnvironmentVariable("PERFECTPAY_API_KEY", "<chave ppk_>", "User")
-[Environment]::SetEnvironmentVariable("GOOGLE_TTS_KEY", "<chave do Google>", "User")
 [Environment]::SetEnvironmentVariable("PP_SUPPORT_EMAIL", "<email de suporte>", "User")
 [Environment]::SetEnvironmentVariable("PP_SUPPORT_PHONE", "<telefone>", "User")
 ```
-Sem `GOOGLE_TTS_KEY` a voz cai no Kokoro (funciona, só soa mais robótica). `SF_TTS=kokoro` tira o aviso.
+A voz em português usa o Piper (narrador jeff), sem chave nenhuma.
 
 ## Uso
 Em cada terminal novo, na pasta do projeto:
