@@ -31,7 +31,11 @@ As imagens são geradas por `opcoes/make_opcoes.py` (opção C).
 > Parte nova todo dia
 > 💬 Comenta a palavra do vídeo que eu te mando o link no direct
 
-**Link na bio (TikTok e Instagram):** o link do produto no Kiwify. O TikTok só libera link na bio com 1.000 seguidores.
+**Link na bio (TikTok e Instagram):** a central de links `https://britoog.github.io/stickman-factory/`
+(lista todos os produtos, do mais novo ao mais antigo; nunca precisa trocar). O TikTok só libera link na
+bio com 1.000 seguidores. O YouTube (inglês) fica sem link: os produtos são em português.
+
+**Fixar no perfil:** a parte 1 da série mais recente (Instagram: até 3 posts fixados; TikTok: até 3 vídeos).
 
 ## Passo a passo (feito por você, com seu e-mail e celular)
 1. **E-mail dedicado:** crie um Gmail novo só para o canal (ex.: eraprasersimples.tv@gmail.com) e use em tudo, inclusive no Buffer.
