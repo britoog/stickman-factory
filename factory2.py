@@ -1664,6 +1664,33 @@ def render_range(args):
     return str(out)
 
 
+def total_ram_gb():
+    try:
+        if os.name == "nt":
+            import ctypes
+
+            class MS(ctypes.Structure):
+                _fields_ = [("dwLength", ctypes.c_ulong), ("dwMemoryLoad", ctypes.c_ulong),
+                            ("ullTotalPhys", ctypes.c_ulonglong), ("ullAvailPhys", ctypes.c_ulonglong),
+                            ("ullTotalPageFile", ctypes.c_ulonglong), ("ullAvailPageFile", ctypes.c_ulonglong),
+                            ("ullTotalVirtual", ctypes.c_ulonglong), ("ullAvailVirtual", ctypes.c_ulonglong),
+                            ("ullAvailExtendedVirtual", ctypes.c_ulonglong)]
+            m = MS()
+            m.dwLength = ctypes.sizeof(MS)
+            ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))
+            return m.ullTotalPhys / 2 ** 30
+        return os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES") / 2 ** 30
+    except Exception:
+        return 12.0
+
+
+def default_workers():
+    """One process per core used to exhaust RAM on 12-core PCs: cap at ~3 GB per worker."""
+    if os.environ.get("SF_WORKERS"):
+        return int(os.environ["SF_WORKERS"])
+    return max(1, min(os.cpu_count() or 4, int(total_ram_gb() // 3)))
+
+
 def render(series_dir, part_no, fps, preview, workers):
     series = json.loads((series_dir / "series.json").read_text())
     part = next(p for p in series["parts"] if p["part"] == part_no)
@@ -1707,6 +1734,7 @@ if __name__ == "__main__":
     ap.add_argument("part", type=int)
     ap.add_argument("--fps", type=int, default=30)
     ap.add_argument("--preview", type=float, default=0, help="render only the first N seconds")
-    ap.add_argument("--workers", type=int, default=os.cpu_count() or 4)
+    ap.add_argument("--workers", type=int, default=default_workers(),
+                    help="processos de render (padrão: limitado pela RAM, ~3 GB cada; ou SF_WORKERS)")
     a = ap.parse_args()
     render(ROOT / a.series_dir, a.part, a.fps, a.preview, a.workers)

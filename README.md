@@ -15,9 +15,14 @@ python3 factory.py series/water-war 1
 Saída: `series/<nome>/out/partN.mp4`
 
 ## Dependências
-- `pip install kokoro-onnx soundfile pillow numpy`
+- `pip install kokoro-onnx soundfile pillow numpy markdown`
 - ffmpeg
 - Modelos de voz em `models/` (release `model-files-v1.0` do repositório thewh1teagle/kokoro-onnx no GitHub)
+- Voz: `tts.py` usa o Google TTS (Chirp 3 HD) se houver chave (`GOOGLE_TTS_KEY`, ou o proxy da nuvem)
+  e cai no Kokoro sozinho se não houver. `SF_TTS=kokoro` força o Kokoro, sem o aviso.
+- Processos de render: o padrão já é limitado pela RAM (~3 GB por processo); `--workers N` ou
+  `SF_WORKERS=N` para escolher.
+- No Windows, veja `docs/LOCAL.md` (caminhos longos, venv fora do projeto, chaves no `.env`).
 
 ## Formato de série (engajamento)
 - Parte 1 termina em gancho + "PART 2 →" e selo "PART 1/3" fixo no canto.

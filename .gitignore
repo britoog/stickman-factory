@@ -6,3 +6,4 @@ series/*/out/
 series/*/bg_pollinations/
 _site/
 automacao/produtos/suporte.json
+.env
