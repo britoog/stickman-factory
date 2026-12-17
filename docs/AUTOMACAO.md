@@ -47,7 +47,10 @@ Siga `docs/ROTEIRO.md` à risca: gancho, volta no tempo, escalada, virada em ~70
   - Toda âncora `{"word": ...}` precisa existir no texto da cena (confira com um script antes de renderizar).
 - **Produto (só PT):** se o tema combinar com um produto que já existe em `produtos/` (hoje:
   `receitas-faceis`, palavra **RECEITA**), use o produto: `product` no `series.json`, cena final com fx `cta`
-  e "Comenta PALAVRA que eu te mando no direct" na legenda do Instagram (no TikTok: "link na bio").
+  e "Comenta PALAVRA que eu te mando no direct" na legenda do Instagram. O TikTok não tem o ManyChat, então
+  recebe uma versão própria do vídeo (`--platform tiktok`, abaixo) em que essa cena vira "me segue pra não
+  perder a parte X" (na última parte, "tem história nova todo dia"); para escrever outra fala, ponha
+  `"tiktok_text"` na cena do CTA (com a palavra "segue", que posiciona o cartão).
   Se não combinar, **não force**: termine com "segue pra ver a parte X" e, no resumo final,
   sugira um produto novo que combinaria (criar produto, Kiwify e ManyChat é com o dono do canal).
 - Cenários: use os que o `factory2.py` já tem ou **acrescente um novo** na classe `BG` quando a história pedir
@@ -56,6 +59,7 @@ Siga `docs/ROTEIRO.md` à risca: gancho, volta no tempo, escalada, virada em ~70
 ## 3. Renderizar e conferir
 ```bash
 python3 factory2.py series/<slug> 1      # repita para as partes 2 e 3, PT e EN
+python3 factory2.py series/<slug> 1 --platform tiktok   # só PT com fx cta: gera partN_v2_tiktok.mp4
 SERIES=series/<slug> PART=1 python3 tools/sheet.py
 ```
 - Abra a folha de contato (`series/<slug>/out/sheet_partN.png`) e confira: rostos visíveis, legenda sem cobrir

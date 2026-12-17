@@ -1,6 +1,6 @@
 """Stickman factory v2 - flat vector cartoon style.
 
-Usage: python3 factory2.py series/water-war 1 [--fps 30] [--preview] [--workers 4]
+Usage: python3 factory2.py series/water-war 1 [--fps 30] [--preview] [--workers 4] [--platform tiktok]
 
 Everything is drawn by code (no GPU needed):
   narration (Kokoro, CPU) -> lip-sync envelope from the voice track ->
@@ -918,8 +918,9 @@ def fx_alarm(d, t):
     d.ellipse([W / 2 - 22, 52, W / 2 + 22, 96], fill=(255, 40, 40, 255) if on else (120, 20, 20, 255))
 
 
-def draw_cta(img, keyword, t, y=560):
-    """'COMENTE <KEYWORD>' call-to-action card with a pulsing keyword box."""
+def draw_cta(img, keyword, t, y=560, head="COMENTE", sub="que eu te mando no direct", icon="chat"):
+    """'COMENTE <KEYWORD>' call-to-action card with a pulsing keyword box.
+    The follow variant (TikTok) passes head="ME SEGUE", keyword="PARTE 2", icon="plus"."""
     k = back_out(t / 0.3)
     if k <= 0:
         return
@@ -932,17 +933,20 @@ def draw_cta(img, keyword, t, y=560):
     x0 = (W - bw) / 2
     d.rounded_rectangle([x0 + 8, 18, x0 + bw + 8, 468], 34, fill=(0, 0, 0, 100))
     d.rounded_rectangle([x0, 10, x0 + bw, 460], 34, fill=(255, 255, 255, 255))
-    # chat bubble icon
-    d.rounded_rectangle([x0 + 34, 36, x0 + 104, 92], 16, fill=(30, 28, 36, 255))
-    d.polygon([(x0 + 50, 90), (x0 + 50, 112), (x0 + 72, 90)], fill=(30, 28, 36, 255))
-    for i in range(3):
-        d.ellipse([x0 + 48 + i * 18, 58, x0 + 58 + i * 18, 68], fill=(255, 255, 255, 255))
-    d.text((x0 + 124, 34), "COMENTE", font=f1, fill=(30, 28, 36))
+    if icon == "plus":  # follow button: round badge with a plus
+        d.ellipse([x0 + 38, 32, x0 + 104, 98], fill=(254, 44, 85, 255))
+        d.rectangle([x0 + 66, 46, x0 + 76, 84], fill=(255, 255, 255, 255))
+        d.rectangle([x0 + 52, 60, x0 + 90, 70], fill=(255, 255, 255, 255))
+    else:  # chat bubble
+        d.rounded_rectangle([x0 + 34, 36, x0 + 104, 92], 16, fill=(30, 28, 36, 255))
+        d.polygon([(x0 + 50, 90), (x0 + 50, 112), (x0 + 72, 90)], fill=(30, 28, 36, 255))
+        for i in range(3):
+            d.ellipse([x0 + 48 + i * 18, 58, x0 + 58 + i * 18, 68], fill=(255, 255, 255, 255))
+    d.text((x0 + 124, 34), head, font=f1, fill=(30, 28, 36))
     pulse = 1 + 0.04 * math.sin(t * 7)
     kb = [W / 2 - (kwlen / 2 + 44) * pulse, 130, W / 2 + (kwlen / 2 + 44) * pulse, 130 + 190 * pulse]
     d.rounded_rectangle(kb, 24, fill=YELLOW + (255,), outline=(30, 28, 36, 255), width=6)
     d.text((W / 2 - kwlen / 2, 140 + 8 * pulse), kw, font=f2, fill=(30, 28, 36))
-    sub = "que eu te mando no direct 📩".replace(" 📩", "")
     sw = d.textlength(sub, font=f3)
     d.text(((W - sw) / 2, 368), sub, font=f3, fill=(90, 90, 100))
     if k != 1:
@@ -1405,7 +1409,7 @@ TRANS_DUR = {"fade": 0.16, "whip": 0.24, "zoom": 0.22, "flash": 0.2, "cut": 0}
 
 # ---------------------------------------------------------------- composer
 def make_composer(series_dir, part_no, fps, timeline, env):
-    series = json.loads((pathlib.Path(series_dir) / "series.json").read_text())
+    series = json.loads((pathlib.Path(series_dir) / "series.json").read_text(encoding="utf-8"))
     part = next(p for p in series["parts"] if p["part"] == part_no)
     total = len(series["parts"])
     first_seen = {}
@@ -1436,7 +1440,8 @@ def make_composer(series_dir, part_no, fps, timeline, env):
             draw_title_card(frame, card["title"], card.get("sub", ""), st)
         for e, et in labels:
             if e["type"] == "cta":
-                draw_cta(frame, e["keyword"], et, e.get("y", 560))
+                extra = {a: e[a] for a in ("head", "sub", "icon") if a in e}
+                draw_cta(frame, e["keyword"], et, e.get("y", 560), **extra)
             elif et < e.get("dur", 99):
                 draw_label(frame, e["text"], e.get("color", "#ffffff"), int(e.get("size", 120) * 0.8), et, e.get("y", 560))
         for name, role, x, y in tags:
@@ -1455,7 +1460,7 @@ def make_composer(series_dir, part_no, fps, timeline, env):
 
 
 # ---------------------------------------------------------------- narration (per-scene voices)
-def narrate(series, part, workdir):
+def narrate(series, part, workdir, tag=""):
     """TTS per scene (tts.py: Google Chirp 3 HD, Kokoro fallback). A scene can set "voice" (e.g. a
     character quote), else the speaker's character voice, else the series narrator voice."""
     import tts
@@ -1501,7 +1506,7 @@ def narrate(series, part, workdir):
         t += (len(audio) + len(gap)) / sr
         timeline.append({"scene": sc, "start": start, "end": t, "words": wt})
     voice = np.concatenate(chunks)
-    wav = workdir / f"part{part['part']}_voice.wav"
+    wav = workdir / f"part{part['part']}{tag}_voice.wav"
     sf.write(wav, voice, sr)
     return timeline, wav, t
 
@@ -1695,21 +1700,67 @@ def default_workers():
     return max(1, min(os.cpu_count() or 4, int(total_ram_gb() // 3)))
 
 
-def render(series_dir, part_no, fps, preview, workers):
-    series = json.loads((series_dir / "series.json").read_text())
+PLATFORMS = ("instagram", "tiktok")
+_NUM = {"pt": {2: "dois", 3: "três", 4: "quatro", 5: "cinco", 6: "seis"},
+        "en": {2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}}
+
+
+def adapt_for_platform(series, part, platform):
+    """TikTok has no comment->DM automation (ManyChat only runs on Instagram), so the
+    'comenta PALAVRA que eu te mando no direct' scene becomes a follow call-to-action:
+    'me segue pra não perder a parte N' (or 'tem história nova todo dia' on the last part).
+    A scene can set its own line with "tiktok_text". Returns a modified copy of the part."""
+    if platform != "tiktok":
+        return part
+    pt = series.get("lang", "en").startswith("pt")
+    lang = "pt" if pt else "en"
+    total = len(series["parts"])
+    nxt = part["part"] + 1 if part["part"] < total else None
+    part = json.loads(json.dumps(part))
+    for sc in part["scenes"]:
+        ctas = [e for e in sc.get("fx", []) if e.get("type") == "cta"]
+        if not ctas:
+            continue
+        if nxt:
+            num = _NUM[lang].get(nxt, str(nxt))
+            line = (f"E se você quer ver o que acontece, me segue pra não perder a parte {num}." if pt
+                    else f"And if you want to see what happens, follow so you don't miss part {num}.")
+            card = {"head": "ME SEGUE" if pt else "FOLLOW", "keyword": f"{'PARTE' if pt else 'PART'} {nxt}",
+                    "sub": "pra não perder" if pt else "so you don't miss it"}
+        else:
+            line = ("Gostou? Me segue, que tem história nova todo dia." if pt
+                    else "Liked it? Follow, there's a new story every day.")
+            card = {"head": "ME SEGUE" if pt else "FOLLOW", "keyword": "TEM MAIS" if pt else "MORE",
+                    "sub": "história nova todo dia" if pt else "new story every day"}
+        sc["text"] = sc.get("tiktok_text", line)
+        anchor = "segue" if pt else "follow"
+        for e in ctas:
+            e.update(card, icon="plus")
+            e.pop("word", None)
+            if anchor in sc["text"].lower():
+                e["word"] = anchor
+            else:
+                e["at"] = 0.35
+    return part
+
+
+def render(series_dir, part_no, fps, preview, workers, platform=None):
+    series = json.loads((series_dir / "series.json").read_text(encoding="utf-8"))
     part = next(p for p in series["parts"] if p["part"] == part_no)
+    part = adapt_for_platform(series, part, platform)
+    tag = f"_{platform}" if platform == "tiktok" else ""
     if series.get("style") and "SF_STYLE" not in os.environ:
         os.environ["SF_STYLE"] = series["style"]
     workdir = series_dir / "out"
     workdir.mkdir(exist_ok=True)
     print("narrating...", flush=True)
-    timeline, wav, dur = narrate(series, part, workdir)
+    timeline, wav, dur = narrate(series, part, workdir, tag)
     print(f"duration {dur:.1f}s", flush=True)
     nframes = int(dur * fps)
     env = mouth_envelope(wav, fps, nframes + 2)
-    env_path = workdir / f"part{part_no}_mouth.npy"
+    env_path = workdir / f"part{part_no}{tag}_mouth.npy"
     np.save(env_path, env)
-    audio = mix_audio(wav, timeline, series, workdir / f"part{part_no}_mix.wav")
+    audio = mix_audio(wav, timeline, series, workdir / f"part{part_no}{tag}_mix.wav")
     if preview:
         nframes = min(nframes, int(preview * fps))
     chunk = math.ceil(nframes / workers)
@@ -1717,12 +1768,12 @@ def render(series_dir, part_no, fps, preview, workers):
     for i in range(workers):
         f0, f1 = i * chunk, min(nframes, (i + 1) * chunk)
         if f0 < f1:
-            jobs.append((str(series_dir), part_no, fps, f0, f1, timeline, str(env_path), str(workdir / f"seg{i}.mp4")))
+            jobs.append((str(series_dir), part_no, fps, f0, f1, timeline, str(env_path), str(workdir / f"seg{tag}{i}.mp4")))
     with Pool(len(jobs)) as pool:
         segs = pool.map(render_range, jobs)
-    lst = workdir / "segs.txt"
-    lst.write_text("".join(f"file '{pathlib.Path(s).name}'\n" for s in segs))
-    out = workdir / f"part{part_no}_v2{'_preview' if preview else ''}.mp4"
+    lst = workdir / f"segs{tag}.txt"
+    lst.write_text("".join(f"file '{pathlib.Path(s).name}'\n" for s in segs), encoding="utf-8")
+    out = workdir / f"part{part_no}_v2{tag}{'_preview' if preview else ''}.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio),
                     "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
     for s in segs:
@@ -1740,5 +1791,7 @@ if __name__ == "__main__":
     ap.add_argument("--preview", type=float, default=0, help="render only the first N seconds")
     ap.add_argument("--workers", type=int, default=default_workers(),
                     help="processos de render (padrão: limitado pela RAM, ~3 GB cada; ou SF_WORKERS)")
+    ap.add_argument("--platform", choices=PLATFORMS, default=None,
+                    help="tiktok: troca o CTA \"comenta PALAVRA\" por \"me segue pra ver a parte N\" e salva partN_v2_tiktok.mp4")
     a = ap.parse_args()
-    render(ROOT / a.series_dir, a.part, a.fps, a.preview, a.workers)
+    render(ROOT / a.series_dir, a.part, a.fps, a.preview, a.workers, a.platform)

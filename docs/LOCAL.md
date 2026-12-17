@@ -35,6 +35,7 @@ Em cada terminal novo, na pasta do projeto:
 & "$env:USERPROFILE\.venvs\stickman-factory\Scripts\Activate.ps1"
 python factory2.py series/water-war 1 --preview 4     # prévia de 4 s
 python factory2.py series/water-war 1                 # parte completa
+python factory2.py series/<slug> 1 --platform tiktok  # versão TikTok (CTA "me segue" no lugar de "comenta")
 ```
 O número de processos já é limitado pela RAM (~3 GB cada). Se faltar memória, use `--workers 2`.
 

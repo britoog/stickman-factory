@@ -1,7 +1,7 @@
 # Postagem automática (Buffer, grátis)
 
 ```
-series/<serie>/out/partN_v2.mp4 ──► branch `midia` (link público raw.githubusercontent.com)
+series/<serie>/out/partN_v2.mp4 (+ partN_v2_tiktok.mp4) ──► branch `midia` (link público raw.githubusercontent.com)
                                        │
 series/<serie>/posts.json (legendas) ──┴─► Buffer API (createPost agendado) ──► YouTube EN / TikTok PT / Instagram PT
 ```
@@ -21,6 +21,12 @@ series/<serie>/posts.json (legendas) ──┴─► Buffer API (createPost agen
    (segredo de rede do ambiente, host `api.buffer.com`). Nunca cole a chave no chat nem no repositório.
 3. `python3 buffer.py canais` → copie os IDs para `config.json`.
 4. `python3 agendar.py` (simulação) e depois `python3 agendar.py --enviar`.
+
+## Versão do TikTok
+O canal `tiktok` em `config.json` tem `"variante": "tiktok"`: ele recebe `partN_v2_tiktok.mp4`
+(`python3 factory2.py series/<serie> N --platform tiktok`), em que o CTA "comenta PALAVRA" vira
+"me segue pra não perder a parte X", porque o TikTok não tem o ManyChat. Se esse arquivo não existir,
+a parte do TikTok não é agendada e o `agendar.py` avisa qual comando rodar.
 
 ## Horários padrão
 - Instagram: 12h e 19h (Brasília) · TikTok: 12h30 e 19h30 (Brasília) · YouTube: 12h e 19h (Nova York).

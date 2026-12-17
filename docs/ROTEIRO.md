@@ -51,6 +51,7 @@ Todo roteiro de série segue esta estrutura. Cada parte tem de 60 a 75 s, entre 
 - **Um produto por série.** O tema da história **é** o problema que o produto resolve: não sabe cozinhar → e-book de receitas fáceis.
 - O produto aparece **dentro da história**, como a "solução" do final (na parte 3, a receita que salva o dia é a nº 1 do e-book). Nunca é um comercial solto.
 - O CTA entra **depois do cliffhanger**, numa cena separada e curta (fx `cta`): *"Comenta QUERO que eu te mando no direct…"*. A palavra é sempre **QUERO** (é a que o ManyChat escuta; o direct leva para a central de links). Só a primeira série usou RECEITA, que também continua ativa. O cliffhanger vem primeiro, para não matar a retenção.
+- No TikTok não existe o direct automático: a versão do TikTok (`factory2.py ... --platform tiktok`) troca essa cena por "me segue pra não perder a parte X" sozinha. Se quiser outra fala, use `"tiktok_text"` na cena.
 - Palavra-chave curta, fácil de digitar e ligada ao tema (RECEITA, PLANILHA, TREINO…). Sem acento, porque o worker ignora acentos de qualquer forma.
 - Nada de promessas que o produto não cumpre, depoimentos falsos ou escassez falsa.
 - Em `series.json`, preencha `"product": {"name", "keyword", "dir"}`. As legendas de post ficam em `posts.md`.

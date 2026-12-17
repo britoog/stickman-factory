@@ -11,19 +11,20 @@ import subprocess
 import urllib.request
 from pathlib import Path
 
-CFG = json.loads((Path(__file__).parent / "config.json").read_text())
+CFG = json.loads((Path(__file__).parent / "config.json").read_text(encoding="utf-8"))
 REPO = CFG["repo"]
 BRANCH = "midia"
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = Path.home() / ".cache" / "sf-midia"
 
 
-def nome(serie, parte):
-    return f"{serie}-parte{parte}.mp4"
+def nome(serie, parte, variante=""):
+    """variante: "" (vídeo padrão) ou "tiktok" (CTA 'me segue' no lugar de 'comenta')."""
+    return f"{serie}-parte{parte}{'-' + variante if variante else ''}.mp4"
 
 
-def url(serie, parte):
-    return f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{nome(serie, parte)}"
+def url(serie, parte, variante=""):
+    return f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{nome(serie, parte, variante)}"
 
 
 def git(*args, cwd=CACHE):
@@ -33,8 +34,8 @@ def git(*args, cwd=CACHE):
     return r.stdout
 
 
-def no_ar(serie, parte):
-    req = urllib.request.Request(url(serie, parte), method="HEAD")
+def no_ar(serie, parte, variante=""):
+    req = urllib.request.Request(url(serie, parte, variante), method="HEAD")
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.status == 200
@@ -43,9 +44,9 @@ def no_ar(serie, parte):
 
 
 def sincronizar(necessarios):
-    """necessarios: {(serie, parte): Path local ou None}. Deixa no branch exatamente
+    """necessarios: {(serie, parte, variante): Path local ou None}. Deixa no branch exatamente
     esses vídeos (os sem arquivo local são mantidos da versão publicada).
-    Devolve o conjunto de (serie, parte) que ficaram disponíveis."""
+    Devolve o conjunto de (serie, parte, variante) que ficaram disponíveis."""
     remoto = subprocess.run(["git", "config", "--get", "remote.origin.url"], cwd=ROOT,
                             capture_output=True, text=True).stdout.strip()
     shutil.rmtree(CACHE, ignore_errors=True)
@@ -58,17 +59,17 @@ def sincronizar(necessarios):
         git("checkout", "-q", "FETCH_HEAD")
     git("checkout", "-q", "--orphan", "novo")
 
-    queridos = {nome(s, p) for s, p in necessarios}
+    queridos = {nome(s, p, v) for s, p, v in necessarios}
     for f in CACHE.glob("*.mp4"):
         if f.name not in queridos:
             f.unlink()
     disponiveis = set()
-    for (s, p), local in necessarios.items():
-        destino = CACHE / nome(s, p)
+    for (s, p, v), local in necessarios.items():
+        destino = CACHE / nome(s, p, v)
         if local and local.exists():
             shutil.copy2(local, destino)
         if destino.exists():
-            disponiveis.add((s, p))
+            disponiveis.add((s, p, v))
     (CACHE / "README.md").write_text(
         "Vídeos para postagem automática. Este branch é refeito a cada execução.\n")
     git("add", "-A")

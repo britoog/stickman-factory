@@ -11,7 +11,9 @@ Regras:
   `intervalo_min_entre_partes_horas` entre uma e outra (o vídeo diz "parte 2 amanhã");
 - cada canal usa os horários fixos dele e nunca passa de `limite_fila_por_canal`
   posts agendados no futuro (o plano grátis do Buffer aceita 10);
-- o que foi agendado fica em `fila.json` (commitado), então a próxima execução continua de onde parou.
+- o que foi agendado fica em `fila.json` (commitado), então a próxima execução continua de onde parou;
+- um canal com `"variante"` em config.json (o TikTok usa "tiktok") recebe `partN_v2_<variante>.mp4`,
+  gerado com `factory2.py ... --platform <variante>`.
 """
 import datetime as dt
 import json
@@ -21,18 +23,18 @@ from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).parent
 ROOT = AQUI.parents[1]
-CFG = json.loads((AQUI / "config.json").read_text())
+CFG = json.loads((AQUI / "config.json").read_text(encoding="utf-8"))
 FILA = AQUI / "fila.json"
 UTC = dt.timezone.utc
 
 
 def carregar_fila():
-    return json.loads(FILA.read_text()) if FILA.exists() else {"posts": []}
+    return json.loads(FILA.read_text(encoding="utf-8")) if FILA.exists() else {"posts": []}
 
 
 def salvar_fila(f):
     f["posts"].sort(key=lambda p: p["due_at"])
-    FILA.write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n")
+    FILA.write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def pendentes():
@@ -44,7 +46,7 @@ def pendentes():
         if not pj.exists():
             print(f"! {serie}: sem posts.json, pulando")
             continue
-        posts = json.loads(pj.read_text())
+        posts = json.loads(pj.read_text(encoding="utf-8"))
         for parte in sorted(posts["parts"], key=int):
             for plat in posts["targets"]:
                 if (serie, int(parte), plat) not in feitos:
@@ -102,8 +104,12 @@ def planejar(agora=None):
     return plano
 
 
-def video_local(serie, parte):
-    f = ROOT / "series" / serie / "out" / f"part{parte}_v2.mp4"
+def variante(plat):
+    return CFG["canais"][plat].get("variante", "")
+
+
+def video_local(serie, parte, var=""):
+    f = ROOT / "series" / serie / "out" / f"part{parte}_v2{'_' + var if var else ''}.mp4"
     return f if f.exists() else None
 
 
@@ -111,13 +117,15 @@ def hospedar(plano, agora=None):
     """Mantém no branch de mídia os vídeos ainda não postados e os postados há menos de 3 dias."""
     import hospedagem
     agora = agora or dt.datetime.now(UTC)
-    precisa = {(s, p) for s, p, _, _ in pendentes()}
-    precisa |= {(p["serie"], p["parte"]) for p in carregar_fila()["posts"]
+    precisa = {(s, p, variante(pl)) for s, p, pl, _ in pendentes()}
+    # posts já agendados guardam a variante com que foram enviados (os antigos não têm: vídeo padrão)
+    precisa |= {(p["serie"], p["parte"], p.get("variante", "")) for p in carregar_fila()["posts"]
                 if dt.datetime.fromisoformat(p["due_at"]) > agora - dt.timedelta(days=3)}
     disp = hospedagem.sincronizar({k: video_local(*k) for k in sorted(precisa)})
-    falta = sorted({(i["serie"], i["parte"]) for i in plano} - disp)
-    for s, p in falta:
-        print(f"! {s} parte {p}: vídeo não renderizado nesta máquina nem publicado antes")
+    falta = sorted({(i["serie"], i["parte"], variante(i["plataforma"])) for i in plano} - disp)
+    for s, p, v in falta:
+        extra = f" (versão {v}: factory2.py series/{s} {p} --platform {v})" if v else ""
+        print(f"! {s} parte {p}{extra}: vídeo não renderizado nesta máquina nem publicado antes")
     return disp
 
 
@@ -131,15 +139,16 @@ def enviar(plano):
         if not c["channel_id"]:
             print(f"! {plat}: channel_id vazio em config.json (rode `python3 buffer.py canais`)")
             continue
-        if (item["serie"], item["parte"]) not in disp:
+        var = variante(plat)
+        if (item["serie"], item["parte"], var) not in disp:
             continue
-        url = hospedagem.url(item["serie"], item["parte"])
+        url = hospedagem.url(item["serie"], item["parte"], var)
         leg = item["legenda"]
         texto, titulo = (leg["text"], leg["title"]) if isinstance(leg, dict) else (leg, None)
         inp = buffer.montar_input(plat, c, texto, url, item["due_at"], titulo)
         post = buffer.criar_post(inp)
         fila["posts"].append({k: item[k] for k in ("serie", "parte", "plataforma", "due_at")}
-                             | {"buffer_id": post["id"], "video": url})
+                             | {"buffer_id": post["id"], "video": url} | ({"variante": var} if var else {}))
         salvar_fila(fila)  # salva a cada post: se cair no meio, não duplica
         print(f"✓ {plat:<9} {item['due_at']}  {item['serie']} parte {item['parte']}")
 
