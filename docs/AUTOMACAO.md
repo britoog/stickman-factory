@@ -39,6 +39,9 @@ Siga `docs/ROTEIRO.md` à risca: gancho, volta no tempo, escalada, virada em ~70
 - Crie as pastas `series/<slug-pt>/` e `series/<slug-en>/`, cada uma com `series.json` e `posts.json`
   (copie o formato de `series/primeiro-encontro/` e `series/first-date-en/`).
   - PT: `"lang": "pt-br"`, vozes `pm_alex`/`pf_dora`/`pm_santa`, `targets: ["instagram", "tiktok"]`.
+    Narrador sempre `pm_alex` (vira a voz Piper **jeff**, escolhida pelo dono do canal). Homens: `pm_santa`
+    (faber) ou outro `pm_*`/`"pvoice": "cadu"`. Mulheres: `pf_dora` (Kokoro; o Piper não tem voz feminina
+    em PT). Não mude `"tts"` nem o narrador sem pedido.
   - EN: `"lang": "en-us"`, vozes `am_michael`/`af_heart`/`bf_emma`/`am_puck`/`am_santa`, `targets: ["youtube"]`,
     legenda com `title` (até 100 caracteres) e `text`; termina pedindo pra seguir/inscrever, sem CTA de produto.
   - Toda âncora `{"word": ...}` precisa existir no texto da cena (confira com um script antes de renderizar).
