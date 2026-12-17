@@ -19,8 +19,8 @@ navegador (ManyChat, painel da PerfectPay, Google Cloud) e para renderizar mais 
    thewh1teagle/kokoro-onnx, em `models/`.
 
 ## Chaves (nunca no git)
-Na nuvem o proxy injeta as chaves. No PC, defina como variáveis de usuário (ou num `.env` que o
-`.gitignore` exclui) e abra um terminal novo:
+Na nuvem o proxy injeta as chaves. No PC, defina como variáveis de usuário do Windows e abra um
+terminal novo:
 ```
 [Environment]::SetEnvironmentVariable("BUFFER_API_KEY", "<chave>", "User")
 [Environment]::SetEnvironmentVariable("PERFECTPAY_API_KEY", "<chave ppk_>", "User")

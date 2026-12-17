@@ -22,7 +22,7 @@ Saída: `series/<nome>/out/partN.mp4`
   e cai no Kokoro sozinho se não houver. `SF_TTS=kokoro` força o Kokoro, sem o aviso.
 - Processos de render: o padrão já é limitado pela RAM (~3 GB por processo); `--workers N` ou
   `SF_WORKERS=N` para escolher.
-- No Windows, veja `docs/LOCAL.md` (caminhos longos, venv fora do projeto, chaves no `.env`).
+- No Windows, veja `docs/LOCAL.md` (caminhos longos, venv fora do projeto, chaves como variáveis de usuário).
 
 ## Formato de série (engajamento)
 - Parte 1 termina em gancho + "PART 2 →" e selo "PART 1/3" fixo no canto.
