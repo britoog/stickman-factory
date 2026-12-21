@@ -33,7 +33,8 @@
       ],
       "categoria_id": "23",
       "privacidade": "public",
-      "selo_ia": false
+      "selo_ia": false,
+      "max_por_dia": 1
     }
   },
   "ordem_series": [

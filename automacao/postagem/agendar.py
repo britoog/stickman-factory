@@ -71,6 +71,12 @@ def planejar(agora=None):
     agora = agora or dt.datetime.now(UTC)
     fila = carregar_fila()
     usados = {(p["plataforma"], p["due_at"]) for p in fila["posts"]}
+    por_dia = {}  # (plataforma, data UTC) -> posts; o Buffer limita o YouTube a 1 por dia (dia em UTC)
+    def dia_local(plat, iso):
+        return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(UTC).date()
+    for p in fila["posts"]:
+        k = (p["plataforma"], dia_local(p["plataforma"], p["due_at"]))
+        por_dia[k] = por_dia.get(k, 0) + 1
     ultimo = {}  # (serie, plataforma) -> due_at da última parte
     for p in fila["posts"]:
         k = (p["serie"], p["plataforma"])
@@ -94,9 +100,12 @@ def planejar(agora=None):
             desde = max(desde, dt.datetime.fromisoformat(ultimo[(serie, plat)]) + gap)
         for t in proximos_horarios(plat, desde):
             iso = t.isoformat().replace("+00:00", "Z")
-            if (plat, iso) not in usados:
+            cap = CFG["canais"][plat].get("max_por_dia", 99)
+            if (plat, iso) not in usados and por_dia.get((plat, dia_local(plat, iso)), 0) < cap:
                 break
         usados.add((plat, iso))
+        k = (plat, dia_local(plat, iso))
+        por_dia[k] = por_dia.get(k, 0) + 1
         ultimo[(serie, plat)] = iso
         no_futuro[plat] = no_futuro.get(plat, 0) + 1
         plano.append({"serie": serie, "parte": parte, "plataforma": plat,

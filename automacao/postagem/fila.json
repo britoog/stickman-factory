@@ -71,6 +71,156 @@
    "due_at": "2026-12-18T15:30:00Z",
    "buffer_id": "6b21c553cb7ccd93779c7f66",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/primeiro-encontro-parte3.mp4"
+  },
+  {
+   "serie": "peru-de-natal",
+   "parte": 1,
+   "plataforma": "instagram",
+   "due_at": "2026-12-21T22:00:00Z",
+   "buffer_id": "6b29665b41d6af49db69dd75",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/peru-de-natal-parte1.mp4"
+  },
+  {
+   "serie": "peru-de-natal",
+   "parte": 1,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-21T22:30:00Z",
+   "buffer_id": "6b29665ca56bea5a802dff80",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/peru-de-natal-parte1-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
+   "serie": "christmas-turkey-en",
+   "parte": 1,
+   "plataforma": "youtube",
+   "due_at": "2026-12-22T00:00:00Z",
+   "buffer_id": "6b296661bed1ad5fc9f70e77",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/christmas-turkey-en-parte1.mp4"
+  },
+  {
+   "serie": "vovo-casa-inteligente",
+   "parte": 1,
+   "plataforma": "instagram",
+   "due_at": "2026-12-22T15:00:00Z",
+   "buffer_id": "6b296664a56bea5a802dffb9",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/vovo-casa-inteligente-parte1.mp4"
+  },
+  {
+   "serie": "vovo-casa-inteligente",
+   "parte": 1,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-22T15:30:00Z",
+   "buffer_id": "6b296665a56bea5a802dffbd",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/vovo-casa-inteligente-parte1-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
+   "serie": "peru-de-natal",
+   "parte": 2,
+   "plataforma": "instagram",
+   "due_at": "2026-12-22T22:00:00Z",
+   "buffer_id": "6b29665dbed1ad5fc9f70cf9",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/peru-de-natal-parte2.mp4"
+  },
+  {
+   "serie": "peru-de-natal",
+   "parte": 2,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-22T22:30:00Z",
+   "buffer_id": "6b29665ee64b62e1bd12cd3b",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/peru-de-natal-parte2-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
+   "serie": "christmas-turkey-en",
+   "parte": 2,
+   "plataforma": "youtube",
+   "due_at": "2026-12-23T00:00:00Z",
+   "buffer_id": "6b2966627a792a6c599cd7c4",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/christmas-turkey-en-parte2.mp4"
+  },
+  {
+   "serie": "vovo-casa-inteligente",
+   "parte": 2,
+   "plataforma": "instagram",
+   "due_at": "2026-12-23T15:00:00Z",
+   "buffer_id": "6b2966667b445fa261061b8b",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/vovo-casa-inteligente-parte2.mp4"
+  },
+  {
+   "serie": "vovo-casa-inteligente",
+   "parte": 2,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-23T15:30:00Z",
+   "buffer_id": "6b296667bed1ad5fc9f70eec",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/vovo-casa-inteligente-parte2-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
+   "serie": "peru-de-natal",
+   "parte": 3,
+   "plataforma": "instagram",
+   "due_at": "2026-12-23T22:00:00Z",
+   "buffer_id": "6b29665fa56bea5a802dff98",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/peru-de-natal-parte3.mp4"
+  },
+  {
+   "serie": "peru-de-natal",
+   "parte": 3,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-23T22:30:00Z",
+   "buffer_id": "6b296660e64b62e1bd12cdaf",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/peru-de-natal-parte3-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
+   "serie": "christmas-turkey-en",
+   "parte": 3,
+   "plataforma": "youtube",
+   "due_at": "2026-12-24T00:00:00Z",
+   "buffer_id": "6b296663a56bea5a802dffb5",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/christmas-turkey-en-parte3.mp4"
+  },
+  {
+   "serie": "vovo-casa-inteligente",
+   "parte": 3,
+   "plataforma": "instagram",
+   "due_at": "2026-12-24T15:00:00Z",
+   "buffer_id": "6b2966697a792a6c599cd842",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/vovo-casa-inteligente-parte3.mp4"
+  },
+  {
+   "serie": "vovo-casa-inteligente",
+   "parte": 3,
+   "plataforma": "tiktok",
+   "due_at": "2026-12-24T15:30:00Z",
+   "buffer_id": "6b29666a7b445fa261061cb6",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/vovo-casa-inteligente-parte3-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
+   "serie": "smart-grandpa-en",
+   "parte": 1,
+   "plataforma": "youtube",
+   "due_at": "2026-12-25T00:00:00Z",
+   "buffer_id": "6b2966ae7b445fa2610635f7",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/smart-grandpa-en-parte1.mp4"
+  },
+  {
+   "serie": "smart-grandpa-en",
+   "parte": 2,
+   "plataforma": "youtube",
+   "due_at": "2026-12-26T00:00:00Z",
+   "buffer_id": "6b2966afbed1ad5fc9f71f7e",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/smart-grandpa-en-parte2.mp4"
+  },
+  {
+   "serie": "smart-grandpa-en",
+   "parte": 3,
+   "plataforma": "youtube",
+   "due_at": "2026-12-27T00:00:00Z",
+   "buffer_id": "6b2966b0bed1ad5fc9f71f89",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/smart-grandpa-en-parte3.mp4"
   }
  ]
 }
