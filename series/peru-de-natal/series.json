@@ -1,0 +1,2556 @@
+{
+ "title": "Era só buscar o peru de Natal",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.08,
+ "pspeed": 1.08,
+ "product": {
+  "name": "Jantar Pra Impressionar: 25 receitas fáceis pra quem não sabe cozinhar",
+  "keyword": "QUERO",
+  "dir": "produtos/receitas-faceis"
+ },
+ "characters": {
+  "me": {
+   "name": "TIAGO",
+   "role": "o filho",
+   "shirt": "#c0392b",
+   "stripe": "#ffffff",
+   "hair": "short",
+   "hair_color": "#1b1b1b",
+   "skin": "#d9a066",
+   "pants": "#2c3e50"
+  },
+  "mae": {
+   "name": "DONA NEIDE",
+   "role": "a mãe",
+   "shirt": "#2e8b57",
+   "belt": "#ffd23f",
+   "hair": "short",
+   "hair_color": "#9e9e9e",
+   "skin": "#f1c27d",
+   "pants": "#5d4037",
+   "voice": "pf_dora"
+  },
+  "nonato": {
+   "name": "SEU NONATO",
+   "role": "o padeiro",
+   "shirt": "#f5f5f5",
+   "hair": "cap",
+   "cap": "#2980b9",
+   "skin": "#a0663c",
+   "pants": "#7f8c8d",
+   "voice": "pm_santa"
+  },
+  "tiagao": {
+   "name": "TIAGÃO",
+   "role": "o vizinho",
+   "shirt": "#6c3483",
+   "hair": "bowl",
+   "hair_color": "#e0b040",
+   "beard": "#a0522d",
+   "skin": "#ffdbac",
+   "pants": "#1c2833",
+   "voice": "pm_santa",
+   "pvoice": "cadu"
+  },
+  "zizi": {
+   "name": "DONA ZIZI",
+   "role": "a avó dele",
+   "shirt": "#ff6fa5",
+   "hair": "bun",
+   "hair_color": "#f0f0f0",
+   "glasses": "sun",
+   "skin": "#c68642",
+   "pants": "#4a235a",
+   "voice": "pf_dora"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Só busca o peru, filho. Já tá pago, e já tá assado.",
+     "bg": "livingroom",
+     "speaker": "mae",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "mae",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "card": {
+      "title": "ERA SÓ BUSCAR\nO PERU",
+      "sub": "...e eu sequestrei o Natal do vizinho"
+     }
+    },
+    {
+     "text": "Seis horas depois, eu estava na porta de um estranho, implorando por meio peru.",
+     "bg": "frontdoor",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "turkey",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6 HORAS DEPOIS",
+       "color": "#7fd3ff",
+       "size": 110,
+       "word": "Seis"
+      }
+     ],
+     "punch": [
+      {
+       "word": "peru",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "Manhã do dia vinte e quatro. Catorze parentes confirmados.",
+     "bg": "livingroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "24/12",
+       "color": "#ffd23f",
+       "size": 130,
+       "start": 0.0,
+       "dur": 1.2
+      },
+      {
+       "type": "label",
+       "text": "14 PARENTES",
+       "color": "#ff5a5a",
+       "size": 120,
+       "word": "Catorze"
+      }
+     ]
+    },
+    {
+     "text": "Minha mãe foi pro salão e me deu a missão mais fácil da família.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "down"
+      },
+      {
+       "id": "mae",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point",
+       "keys": [
+        {
+         "word": "fácil",
+         "expr": "happy"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Padaria lotada. Senha oitenta e sete.",
+     "bg": "bakery",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.12
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.55,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SENHA 87",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "oitenta",
+       "sfx": "ding"
+      }
+     ]
+    },
+    {
+     "text": "Duas horas depois, o Seu Nonato chamou o meu nome.",
+     "bg": "bakery",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "nome",
+         "expr": "happy",
+         "pose": "up"
+        }
+       ]
+      },
+      {
+       "id": "nonato",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "2 HORAS",
+       "color": "#7fd3ff",
+       "size": 110,
+       "word": "Duas",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "text": "Tiago? Tá aqui o seu. Boas festas!",
+     "bg": "bakery",
+     "speaker": "nonato",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "nonato",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ]
+    },
+    {
+     "text": "Ele não estava assado.",
+     "bg": "livingroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "punch": [
+      {
+       "word": "não",
+       "z": 0.12
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Estava cru. Congelado. Onze quilos de pedra.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "turkey",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CONGELADO",
+       "color": "#7fd3ff",
+       "size": 120,
+       "word": "congelado",
+       "dur": 1.2
+      },
+      {
+       "type": "label",
+       "text": "11 KG",
+       "color": "#ffd23f",
+       "size": 160,
+       "word": "Onze"
+      }
+     ]
+    },
+    {
+     "text": "Eu bati nele. Fez toc, toc.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "impact",
+       "x": 0.5,
+       "y": 0.62,
+       "word": "toc"
+      },
+      {
+       "type": "impact",
+       "x": 0.52,
+       "y": 0.6,
+       "word": "toc",
+       "nth": 2
+      },
+      {
+       "type": "label",
+       "text": "TOC TOC",
+       "color": "#ffffff",
+       "size": 120,
+       "word": "toc",
+       "nth": 2
+      }
+     ]
+    },
+    {
+     "text": "Plano A: banheira com água quente.",
+     "bg": "bathroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PLANO A",
+       "color": "#3ddc5a",
+       "size": 120,
+       "start": 0.0,
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "text": "Plano B: secador de cabelo. Quarenta minutos.",
+     "bg": "bathroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "hairdryer",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PLANO B",
+       "color": "#ffd23f",
+       "size": 120,
+       "start": 0.0,
+       "dur": 1.3
+      },
+      {
+       "type": "label",
+       "text": "40 MIN",
+       "color": "#7fd3ff",
+       "size": 140,
+       "word": "Quarenta"
+      }
+     ]
+    },
+    {
+     "text": "Descongelou dois centímetros.",
+     "bg": "bathroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "2 CM",
+       "color": "#ff5a5a",
+       "size": 170,
+       "word": "dois"
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Aí eu li a etiqueta da caixa.",
+     "bg": "livingroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Tiago M. Peru cru congelado.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIAGO M.",
+       "color": "#ff5a5a",
+       "size": 170,
+       "start": 0.0,
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "Eu sou Tiago S.",
+     "bg": "livingroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIAGO S.",
+       "color": "#ffd23f",
+       "size": 170,
+       "start": 0.0
+      }
+     ],
+     "punch": [
+      {
+       "word": "S",
+       "z": 0.15
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "E o celular vibrou: seu peru assado já foi retirado, às dez e cinco.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "RETIRADO 10:05",
+       "color": "#3ddc5a",
+       "size": 110,
+       "word": "retirado"
+      }
+     ]
+    },
+    {
+     "text": "Já tá pago, e já tá assado. Só que na casa de outro Tiago.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "punch": [
+      {
+       "word": "outro",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "A padaria me passou o endereço. Era a casa do lado. Do vizinho que não fala comigo há três anos.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.15
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.56,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "turkey",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 ANOS SEM FALAR",
+       "color": "#ff5a5a",
+       "size": 100,
+       "word": "três"
+      }
+     ],
+     "punch": [
+      {
+       "word": "vizinho",
+       "z": 0.08,
+       "x": 0.55,
+       "y": 0.52
+      }
+     ]
+    },
+    {
+     "text": "Parte dois amanhã.",
+     "bg": "livingroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "point",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 2 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "start": 0.0
+      }
+     ]
+    },
+    {
+     "text": "Se a cozinha do Natal sobrou pra você, comenta quero, que eu te mando no direct as receitas fáceis que salvaram a minha ceia.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "E se você quer saber o que tinha naquela casa, me segue pra não perder a parte dois."
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "O meu peru assado foi parar na casa do vizinho que me odeia.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "turkey",
+       "sweat": true
+      }
+     ],
+     "card": {
+      "title": "PARTE 2",
+      "sub": "o vizinho que me odeia está com o meu peru"
+     }
+    },
+    {
+     "text": "Três anos atrás, eu pendurei luz de Natal no muro dele. Sem pedir.",
+     "bg": "frontdoor",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.5,
+       0.5
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 ANOS ATRÁS",
+       "color": "#7fd3ff",
+       "size": 110,
+       "start": 0.0,
+       "dur": 1.4
+      },
+      {
+       "type": "label",
+       "text": "SEM PEDIR",
+       "color": "#ff5a5a",
+       "size": 110,
+       "word": "Sem"
+      }
+     ]
+    },
+    {
+     "text": "Ele reclamou na prefeitura. Por escrito. Quatro páginas.",
+     "bg": "frontdoor",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "4 PÁGINAS",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "Quatro"
+      }
+     ],
+     "punch": [
+      {
+       "word": "páginas",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Mesmo assim, toquei a campainha. Abraçado no peru congelado.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "color": "#ffffff",
+       "size": 120,
+       "word": "campainha",
+       "sfx": "ding"
+      }
+     ]
+    },
+    {
+     "text": "Você de novo?",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "tiagao",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.56,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "turkey"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "shake": [
+      {
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "text": "O Tiagão tem dois metros de altura e zero de paciência.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "2 METROS",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "dois"
+      },
+      {
+       "type": "label",
+       "text": "0 PACIÊNCIA",
+       "color": "#ff5a5a",
+       "size": 110,
+       "word": "zero",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "text": "Acho que você levou o meu peru. E eu trouxe o seu.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "me",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Aquele peru seco? Minha família reclamou dele a tarde toda.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "tiagao",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "smug",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SECO",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "seco"
+      }
+     ]
+    },
+    {
+     "text": "Esse aí é o meu peru cru?",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "turkey"
+      },
+      {
+       "id": "zizi",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open",
+       "enter": "right"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Era a avó dele. Ela tinha encomendado o peru cru pra uma receita de mil novecentos e setenta e quatro.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "RECEITA DE 1974",
+       "color": "#ffd23f",
+       "size": 110,
+       "word": "receita"
+      }
+     ]
+    },
+    {
+     "text": "Ela abraçou o peru congelado como se fosse um neto.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "zizi",
+       "word": "abraçou",
+       "kind": "hearts"
+      }
+     ]
+    },
+    {
+     "text": "Só tem um probleminha.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "tiagao",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.2,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "text": "Do peru da minha mãe, sobrou uma coxa. Uma.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.2,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "roast"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1 COXA",
+       "color": "#ff5a5a",
+       "size": 170,
+       "word": "Uma"
+      }
+     ],
+     "punch": [
+      {
+       "word": "Uma",
+       "z": 0.12,
+       "x": 0.65,
+       "y": 0.55
+      }
+     ]
+    },
+    {
+     "text": "Dezessete pessoas reclamaram dele. E comeram tudo.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "17 PESSOAS",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "Dezessete"
+      }
+     ]
+    },
+    {
+     "text": "Filho, chego em uma hora. Cadê o peru?",
+     "bg": "street",
+     "mood": "sunset",
+     "speaker": "mae",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "mae",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1 HORA",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "hora"
+      }
+     ]
+    },
+    {
+     "text": "Era só buscar o peru. Agora eu tinha uma coxa, um vizinho que me odeia, e sessenta minutos.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "roast",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "60 MIN",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "sessenta"
+      }
+     ]
+    },
+    {
+     "text": "Aí a Dona Zizi largou o peru e falou:",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.15
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.57
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "zizi",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Menino, você tem forno?",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "forno",
+       "z": 0.12
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Parte três amanhã.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 3 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "start": 0.0
+      }
+     ]
+    },
+    {
+     "text": "Comenta quero, que eu te mando no direct a receita que salvou a ceia.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "Comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "Uma hora pra ceia. Uma coxa de peru. E uma senhora de óculos escuros na minha cozinha.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "zizi",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "card": {
+      "title": "PARTE 3",
+      "sub": "a ceia mais estranha da minha vida"
+     }
+    },
+    {
+     "text": "Peru não dá tempo. Sobrecoxa dá.",
+     "bg": "kitchen",
+     "mood": "night",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "Sobrecoxa",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "O Tiagão correu no mercado e voltou com oito sobrecoxas e batata.",
+     "bg": "market",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.15,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "bag",
+       "anim": "walk",
+       "to": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "speedlines",
+       "start": 0.0
+      },
+      {
+       "type": "label",
+       "text": "8 SOBRECOXAS",
+       "color": "#ffd23f",
+       "size": 120,
+       "word": "oito"
+      }
+     ]
+    },
+    {
+     "text": "Azeite, limão, alho, páprica. Batata por baixo, pele pra cima. Forno a duzentos e vinte.",
+     "bg": "kitchen",
+     "mood": "night",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "pan"
+      },
+      {
+       "id": "zizi",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "normal",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "220 °C",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "duzentos"
+      }
+     ]
+    },
+    {
+     "text": "Quarenta e cinco minutos. Eu encarei o forno os quarenta e cinco.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "45 MIN",
+       "color": "#7fd3ff",
+       "size": 150,
+       "word": "Quarenta"
+      }
+     ]
+    },
+    {
+     "text": "Enquanto isso, o homem das quatro páginas dobrava guardanapo na minha sala.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.2,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "towel"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "GUARDANAPO",
+       "color": "#ffd23f",
+       "size": 120,
+       "word": "guardanapo"
+      }
+     ]
+    },
+    {
+     "text": "A coxa de peru que sobrou foi pro meio da travessa. Como decoração.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "roast"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "decoração"
+      }
+     ]
+    },
+    {
+     "text": "Ding dong. A minha mãe chegou. Com os catorze parentes.",
+     "bg": "frontdoor",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "mae",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "color": "#ffffff",
+       "size": 120,
+       "start": 0.0,
+       "dur": 1.0,
+       "sfx": "ding"
+      },
+      {
+       "type": "label",
+       "text": "+14",
+       "color": "#ffd23f",
+       "size": 170,
+       "word": "catorze"
+      }
+     ]
+    },
+    {
+     "text": "Que cheiro é esse? Isso não é o peru da padaria.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "mae",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "roast"
+      },
+      {
+       "id": "mae",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "não",
+       "z": 0.1,
+       "x": 0.7,
+       "y": 0.55
+      }
+     ]
+    },
+    {
+     "text": "Eu confessei tudo. O peru errado, o vizinho, a coxa, a avó de óculos escuros.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "me",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ]
+    },
+    {
+     "text": "Eu sei. A padaria me ligou às onze da manhã.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "mae",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "mae",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "11:00",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "onze"
+      }
+     ],
+     "punch": [
+      {
+       "word": "sei",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "Eu só queria ver até onde você ia.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "mae",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake"
+      },
+      {
+       "id": "mae",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "A ceia teve duas famílias, uma coxa decorativa, e nenhuma sobrecoxa sobrando.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "zizi",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.8,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roast"
+      },
+      {
+       "id": "mae",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "0 SOBRAS",
+       "color": "#3ddc5a",
+       "size": 120,
+       "word": "nenhuma"
+      }
+     ]
+    },
+    {
+     "text": "Ano que vem, a ceia é lá em casa. E quem busca o peru é você.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "Eu aceitei. Mas dessa vez, eu vou ler a etiqueta.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "LER A ETIQUETA",
+       "color": "#ffd23f",
+       "size": 110,
+       "word": "etiqueta"
+      }
+     ]
+    },
+    {
+     "text": "A sobrecoxa tá no meu guia de receitas fáceis. Comenta quero, que eu te mando no direct. Feliz Natal!",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "Comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "Gostou? Me segue, que amanhã tem outra coisa que era pra ser simples. Feliz Natal!"
+    }
+   ]
+  }
+ ]
+}

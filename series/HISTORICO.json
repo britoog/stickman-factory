@@ -10,6 +10,27 @@
    "narrador": "eu", "piadas": ["mentir que sabe cozinhar", "risoto queimado chamado de 'técnica francesa'", "mãe da crush é chef",
      "entregador de pizza grita o nome", "15 minutos e um limão vencem risoto de 400 reais"],
    "elenco": ["Leo: camisa azul, cabelo tigela", "Júlia: camisa vermelha, cabelo longo", "Dona Célia: chef", "Seu Jorge: caixa", "Rafa", "entregador"],
-   "produto": "receitas-faceis (RECEITA)", "status": "publicada"}
+   "produto": "receitas-faceis (RECEITA)", "status": "publicada"},
+  {"slug_pt": "peru-de-natal", "slug_en": "christmas-turkey-en", "titulo": "Era só buscar o peru de Natal",
+   "area": "família/festa (Natal)", "cenario": "padaria, banheiro, sala com árvore de Natal, fachada do vizinho", "gancho": "frase-de-alguem", "virada": "erro-de-identidade",
+   "narrador": "eu (o filho)", "ritmo": "narração com muitas falas curtas de 4 personagens",
+   "piadas": ["peru assado vira peru cru congelado de 11 kg ('toc toc')", "descongelar com secador: 40 min, 2 cm", "etiqueta Tiago M. vs Tiago S.",
+     "o vizinho que reclamou em 4 páginas fica com o peru", "17 pessoas reclamaram do peru seco e comeram tudo", "avó de óculos escuros: 'menino, você tem forno?'",
+     "coxa de peru que sobrou vira decoração", "a mãe sabia desde as 11h: 'queria ver até onde você ia'"],
+   "fala_final": "Eu aceitei. Mas dessa vez, eu vou ler a etiqueta.",
+   "elenco": ["Tiago: suéter vermelho com listra branca, cabelo curto preto", "Dona Neide: blusa verde com cinto amarelo, cabelo curto grisalho",
+     "Seu Nonato: camisa branca, boné azul", "Tiagão: camisa roxa, cabelo tigela loiro, barba ruiva, grande", "Dona Zizi: blusa rosa, coque branco, óculos escuros"],
+   "produto": "receitas-faceis (QUERO) - sobrecoxa assada com batatas", "status": "publicada"},
+  {"slug_pt": "vovo-casa-inteligente", "slug_en": "smart-grandpa-en", "titulo": "Meu neto deixou a minha casa inteligente",
+   "area": "tecnologia", "cenario": "escritório com janela, quintal ao amanhecer, cerca da vizinha, rua", "gancho": "objeto-misterioso", "virada": "ironia",
+   "narrador": "o avô de 84 anos (não é o 'eu' jovem)", "ritmo": "semana em lista (terça/quarta/quinta), assistente de voz como personagem sem corpo",
+   "piadas": ["lâmpada inteligente tranca o avô fora de casa de pijama", "vilã da novela grita 'apaga tudo' e a casa apaga", "'tá um forno aqui' e o ar vai a 16 °C",
+     "espirro faz a assistente ligar pro médico", "'que vontade de tirar férias' ativa modo férias até 02/01", "assistente chama a polícia por movimento suspeito (era ele)",
+     "neto cadastrou a si mesmo como morador", "enquete do bairro: é ou não é o Osvaldo? (perdeu, 60%)", "vizinha fofoqueira tinha filmado o tutorial pela janela",
+     "vingança: avô deixa o neto 5 min no frio com o modo férias"],
+   "fala_final": "Agora, quem precisa de tutorial nessa família, é ele.",
+   "elenco": ["Seu Osvaldo: careca, barba branca, óculos redondos, camisa marrom com listra bege", "Caio: camisa ciano, cabelo espetado preto",
+     "Sargento Rita: farda azul-marinho com cinto amarelo, coque preto", "Dona Lurdes: blusa verde-clara, cabelo longo ruivo, sempre com celular", "Nina: assistente de voz (sem corpo)"],
+   "produto": null, "status": "publicada"}
  ]
 }

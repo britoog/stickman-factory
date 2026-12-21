@@ -1,0 +1,2358 @@
+{
+ "title": "Meu neto deixou a minha casa inteligente",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.08,
+ "pspeed": 1.08,
+ "characters": {
+  "me": {
+   "name": "SEU OSVALDO",
+   "role": "eu, 84 anos",
+   "shirt": "#8d6e63",
+   "stripe": "#d7ccc8",
+   "hair": "none",
+   "beard": "#eeeeee",
+   "glasses": "round",
+   "skin": "#e0ac69",
+   "pants": "#455a64"
+  },
+  "caio": {
+   "name": "CAIO",
+   "role": "o neto",
+   "shirt": "#00bcd4",
+   "hair": "spiky",
+   "hair_color": "#212121",
+   "skin": "#e0ac69",
+   "pants": "#37474f",
+   "voice": "pm_santa"
+  },
+  "rita": {
+   "name": "SARGENTO RITA",
+   "role": "a polícia",
+   "shirt": "#283593",
+   "belt": "#ffd23f",
+   "hair": "bun",
+   "hair_color": "#1b1b1b",
+   "skin": "#8d5524",
+   "pants": "#1a237e",
+   "voice": "pf_dora"
+  },
+  "lurdes": {
+   "name": "DONA LURDES",
+   "role": "a vizinha",
+   "shirt": "#7cb342",
+   "hair": "long",
+   "hair_color": "#e65100",
+   "skin": "#ffdbac",
+   "pants": "#6d4c41",
+   "voice": "pf_dora"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Essa lâmpada me trancou do lado de fora da minha própria casa. De pijama. Às seis da manhã.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.12
+      ],
+      "x": [
+       0.48,
+       0.48
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "bulb",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6:00",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "seis"
+      }
+     ],
+     "punch": [
+      {
+       "word": "pijama",
+       "z": 0.1
+      }
+     ],
+     "card": {
+      "title": "UMA LÂMPADA\nME TRANCOU FORA",
+      "sub": "...e eu tenho 84 anos"
+     }
+    },
+    {
+     "text": "Meu nome é Osvaldo, oitenta e quatro anos. E o meu neto achou que eu precisava de uma casa inteligente.",
+     "bg": "window",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CASA INTELIGENTE",
+       "color": "#5ee0ff",
+       "size": 110,
+       "word": "inteligente"
+      }
+     ]
+    },
+    {
+     "text": "Ele chegou num sábado com vinte e três caixinhas.",
+     "bg": "window",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "caio",
+       "x": 0.68,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "bag",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "23 APARELHOS",
+       "color": "#ffd23f",
+       "size": 120,
+       "word": "vinte"
+      }
+     ]
+    },
+    {
+     "text": "Vô, a Nina mora nessa lâmpada. É só falar com ela. Ela faz tudo.",
+     "bg": "window",
+     "speaker": "caio",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "caio",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "bulb"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NINA",
+       "color": "#5ee0ff",
+       "size": 100,
+       "start": 0.0,
+       "dur": 1.2,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Luz, cortina, ar-condicionado, televisão. E a fechadura da porta.",
+     "bg": "window",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "caio",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FECHADURA",
+       "color": "#ff5a5a",
+       "size": 120,
+       "word": "fechadura"
+      }
+     ]
+    },
+    {
+     "text": "Eu desconfiei. Eu não confio nem no micro-ondas.",
+     "bg": "window",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "micro-ondas",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Nina, acende a luz.",
+     "bg": "window",
+     "mood": "night",
+     "speaker": "me",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "Acendendo a luz da sala.",
+     "bg": "window",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "point",
+       "keys": [
+        {
+         "at": 0.4,
+         "expr": "happy",
+         "pose": "up"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NINA",
+       "color": "#5ee0ff",
+       "size": 100,
+       "start": 0.0,
+       "dur": 1.2,
+       "y": 420
+      },
+      {
+       "type": "stars",
+       "on": "me",
+       "at": 0.4
+      }
+     ],
+     "voice": "pf_dora",
+     "speed": 0.95
+    },
+    {
+     "text": "Funcionou. Funcionou bem demais.",
+     "bg": "window",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "demais",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "text": "Terça: a novela. A vilã gritou apaga tudo, e a casa inteira apagou.",
+     "bg": "window",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "remote",
+       "keys": [
+        {
+         "word": "apagou",
+         "expr": "shock"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TERÇA",
+       "color": "#7fd3ff",
+       "size": 110,
+       "start": 0.0,
+       "dur": 1.2
+      },
+      {
+       "type": "label",
+       "text": "APAGOU",
+       "color": "#ffffff",
+       "size": 140,
+       "word": "apagou"
+      }
+     ]
+    },
+    {
+     "text": "Quarta: falei pra minha irmã no telefone que tava um forno aqui. O ar foi pra dezesseis graus.",
+     "bg": "window",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "phone",
+       "keys": [
+        {
+         "word": "dezesseis",
+         "expr": "shock",
+         "anim": "shake"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "QUARTA",
+       "color": "#7fd3ff",
+       "size": 110,
+       "start": 0.0,
+       "dur": 1.2
+      },
+      {
+       "type": "label",
+       "text": "16 °C",
+       "color": "#5ee0ff",
+       "size": 160,
+       "word": "dezesseis"
+      }
+     ]
+    },
+    {
+     "text": "Quinta: eu espirrei. A Nina ligou pro meu médico.",
+     "bg": "window",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "médico",
+         "expr": "angry",
+         "pose": "face"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "QUINTA",
+       "color": "#7fd3ff",
+       "size": 110,
+       "start": 0.0,
+       "dur": 1.2
+      },
+      {
+       "type": "label",
+       "text": "LIGANDO...",
+       "color": "#3ddc5a",
+       "size": 120,
+       "word": "ligou"
+      }
+     ]
+    },
+    {
+     "text": "Sexta, seis da manhã. Saí de pijama pra pegar o jornal, e falei pro meu cachorro:",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down",
+       "anim": "walk",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Fica aí, Pipoca. Fecha a porta que eu já volto.",
+     "bg": "yard",
+     "mood": "sunset",
+     "speaker": "me",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "Porta trancada.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NINA",
+       "color": "#5ee0ff",
+       "size": 100,
+       "start": 0.0,
+       "dur": 1.2,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "TRANCADA",
+       "color": "#ff5a5a",
+       "size": 150,
+       "start": 0.2,
+       "sfx": "click"
+      }
+     ],
+     "voice": "pf_dora",
+     "speed": 0.95
+    },
+    {
+     "text": "Ai, ai. Que vontade de tirar umas férias.",
+     "bg": "yard",
+     "mood": "sunset",
+     "speaker": "me",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Modo férias ativado. Até dois de janeiro.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NINA",
+       "color": "#5ee0ff",
+       "size": 100,
+       "start": 0.0,
+       "dur": 1.2,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "ATÉ 02/01",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "dois"
+      }
+     ],
+     "voice": "pf_dora",
+     "speed": 0.95
+    },
+    {
+     "text": "Movimento suspeito no quintal. Chamando a polícia.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NINA",
+       "color": "#5ee0ff",
+       "size": 100,
+       "start": 0.0,
+       "dur": 1.2,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "POLÍCIA",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "polícia",
+       "sfx": "boom"
+      }
+     ],
+     "voice": "pf_dora",
+     "speed": 0.95
+    },
+    {
+     "text": "O movimento suspeito era eu. Me segue pra ver a parte dois.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 2 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "parte"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Seis e dez. A polícia chegou, e achou um velho de pijama tentando abrir a janela.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "up",
+       "sweat": true
+      },
+      {
+       "id": "rita",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point",
+       "enter": "right"
+      }
+     ],
+     "card": {
+      "title": "PARTE 2",
+      "sub": "a polícia acha que o ladrão sou eu"
+     }
+    },
+    {
+     "text": "Mãos pra cima, senhor.",
+     "bg": "yard",
+     "mood": "sunset",
+     "speaker": "rita",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "rita",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "Moça, eu moro aqui! Há cinquenta e um anos!",
+     "bg": "yard",
+     "mood": "sunset",
+     "speaker": "me",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "up",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "51 ANOS",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "cinquenta"
+      }
+     ]
+    },
+    {
+     "text": "A sargento foi até a porta, e perguntou pra lâmpada.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.35,
+       0.35
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "rita",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "down",
+       "anim": "walk",
+       "to": 0.15
+      }
+     ]
+    },
+    {
+     "text": "Nina, quem mora nessa casa?",
+     "bg": "yard",
+     "mood": "sunset",
+     "speaker": "rita",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "rita",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "Morador cadastrado: Caio. Viajando até dois de janeiro.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "rita",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NINA",
+       "color": "#5ee0ff",
+       "size": 100,
+       "start": 0.0,
+       "dur": 1.2,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "CAIO?!",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "Caio"
+      }
+     ],
+     "voice": "pf_dora",
+     "speed": 0.95
+    },
+    {
+     "text": "O meu neto tinha cadastrado ele mesmo. Na minha casa.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips",
+       "anim": "shake"
+      }
+     ],
+     "punch": [
+      {
+       "word": "minha",
+       "nth": 1,
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "E aí a Dona Lurdes, a vizinha, apareceu na cerca. Filmando.",
+     "bg": "fence",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "lurdes",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "● REC",
+       "color": "#ff5a5a",
+       "size": 120,
+       "word": "Filmando"
+      }
+     ]
+    },
+    {
+     "text": "Bom dia, Osvaldo! Você tá ao vivo no grupo do bairro!",
+     "bg": "fence",
+     "mood": "sunset",
+     "speaker": "lurdes",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "lurdes",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Em vinte minutos: cento e doze mensagens, trinta figurinhas, e uma enquete. É ou não é o Osvaldo?",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "112 MENSAGENS",
+       "color": "#3ddc5a",
+       "size": 110,
+       "word": "doze"
+      },
+      {
+       "type": "label",
+       "text": "ENQUETE",
+       "color": "#ffd23f",
+       "size": 120,
+       "word": "enquete",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "text": "Eu perdi a enquete. Sessenta por cento achou que não era eu.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "60% NÃO",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "Sessenta"
+      }
+     ],
+     "punch": [
+      {
+       "word": "perdi",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Então liga pro seu neto.",
+     "bg": "yard",
+     "mood": "sunset",
+     "speaker": "rita",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "rita",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "O meu celular estava lá dentro. Carregando. Do lado da Nina.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ]
+    },
+    {
+     "text": "A Lurdes ligou pro Caio. Caixa postal. Ele estava num avião.",
+     "bg": "fence",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "lurdes",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NO AVIÃO",
+       "color": "#7fd3ff",
+       "size": 130,
+       "word": "avião"
+      }
+     ]
+    },
+    {
+     "text": "Uma lâmpada, um pijama, uma policial, e um bairro inteiro votando contra mim.",
+     "bg": "street",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "rita",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      },
+      {
+       "id": "lurdes",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Aí a Lurdes falou a frase mais perigosa do bairro.",
+     "bg": "street",
+     "mood": "sunset",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "lurdes",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Peraí. Eu tenho um vídeo.",
+     "bg": "street",
+     "mood": "sunset",
+     "speaker": "lurdes",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "lurdes",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "vídeo",
+       "z": 0.12
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Parte três amanhã. Segue aí, que essa vizinha guarda tudo.",
+     "bg": "street",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 3 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "start": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "A Dona Lurdes filma tudo. Inclusive o dia em que o Caio instalou a Nina.",
+     "bg": "fence",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.52,
+       0.52
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "lurdes",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "card": {
+      "title": "PARTE 3",
+      "sub": "o vídeo da vizinha"
+     }
+    },
+    {
+     "text": "Quarenta minutos de tutorial, gravados pela minha janela. Sem eu saber.",
+     "bg": "window",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "caio",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "40 MIN",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "Quarenta"
+      },
+      {
+       "type": "label",
+       "text": "● REC",
+       "color": "#ff5a5a",
+       "size": 100,
+       "start": 0.0,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Ela adiantou. E adiantou. A sargento segurando o celular, e eu segurando a respiração.",
+     "bg": "street",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "rita",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "speedlines",
+       "word": "adiantou"
+      }
+     ]
+    },
+    {
+     "text": "Nina, desativar modo férias, e abrir a porta.",
+     "bg": "window",
+     "speaker": "caio",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "caio",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "▶ VÍDEO",
+       "color": "#ffffff",
+       "size": 100,
+       "start": 0.0,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Bem-vindo de volta, Caio.",
+     "bg": "yard",
+     "mood": "sunset",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NINA",
+       "color": "#5ee0ff",
+       "size": 100,
+       "start": 0.0,
+       "dur": 1.2,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "DESTRANCADA",
+       "color": "#3ddc5a",
+       "size": 140,
+       "start": 0.3,
+       "sfx": "click"
+      }
+     ],
+     "voice": "pf_dora",
+     "speed": 0.95
+    },
+    {
+     "text": "A porta abriu. A rua aplaudiu. E a enquete virou: noventa por cento achou que era eu.",
+     "bg": "street",
+     "mood": "sunset",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "rita",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "lurdes",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "aplaudiu"
+      },
+      {
+       "type": "label",
+       "text": "90% SIM",
+       "color": "#3ddc5a",
+       "size": 150,
+       "word": "noventa"
+      }
+     ]
+    },
+    {
+     "text": "Desculpa, seu Osvaldo. Mas cadastra o senhor na sua própria casa, por favor.",
+     "bg": "street",
+     "mood": "sunset",
+     "speaker": "rita",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "rita",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "Eu cadastrei. E passei a semana inteira estudando a Nina.",
+     "bg": "window",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1 SEMANA",
+       "color": "#7fd3ff",
+       "size": 130,
+       "word": "semana"
+      }
+     ]
+    },
+    {
+     "text": "Comando por comando. Até decorar os cento e quarenta.",
+     "bg": "window",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "bulb"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "140",
+       "color": "#ffd23f",
+       "size": 170,
+       "word": "quarenta"
+      }
+     ]
+    },
+    {
+     "text": "O Caio ligou do aeroporto, preocupado. Eu disse que estava tudo ótimo. E estava. Pra mim.",
+     "bg": "window",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone",
+       "keys": [
+        {
+         "word": "mim",
+         "expr": "smug"
+        }
+       ]
+      }
+     ],
+     "punch": [
+      {
+       "word": "mim",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "Dia vinte e quatro, o Caio chegou pra ceia de Natal. Bateu na porta.",
+     "bg": "yard",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "caio",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down",
+       "anim": "walk",
+       "to": 0.4
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "24/12",
+       "color": "#ff5a5a",
+       "size": 130,
+       "start": 0.0,
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "text": "Vô, abre aí! Tá frio aqui fora!",
+     "bg": "yard",
+     "mood": "night",
+     "speaker": "caio",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "caio",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "up",
+       "anim": "shake"
+      }
+     ]
+    },
+    {
+     "text": "Nina, modo férias. Até dois de janeiro.",
+     "bg": "window",
+     "mood": "night",
+     "speaker": "me",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "férias",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Modo férias ativado.",
+     "bg": "yard",
+     "mood": "night",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "caio",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NINA",
+       "color": "#5ee0ff",
+       "size": 100,
+       "start": 0.0,
+       "dur": 1.2,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "TRANCADA",
+       "color": "#ff5a5a",
+       "size": 150,
+       "start": 0.3,
+       "sfx": "click"
+      }
+     ],
+     "voice": "pf_dora",
+     "speed": 0.95
+    },
+    {
+     "text": "Deixei só cinco minutos. Pra ele sentir o que é ser usuário.",
+     "bg": "window",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "5 MIN",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "cinco"
+      }
+     ]
+    },
+    {
+     "text": "Agora, quem precisa de tutorial nessa família, é ele.",
+     "bg": "window",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "tutorial"
+      }
+     ]
+    },
+    {
+     "text": "Segue aí, porque a próxima história também era pra ser simples.",
+     "bg": "window",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SEGUE AÍ",
+       "color": "#ffd23f",
+       "size": 130,
+       "start": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

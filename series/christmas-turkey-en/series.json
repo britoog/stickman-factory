@@ -1,0 +1,2472 @@
+{
+ "title": "All I had to do was pick up the Christmas turkey",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "characters": {
+  "me": {
+   "name": "TIAGO",
+   "role": "the son",
+   "shirt": "#c0392b",
+   "stripe": "#ffffff",
+   "hair": "short",
+   "hair_color": "#1b1b1b",
+   "skin": "#d9a066",
+   "pants": "#2c3e50"
+  },
+  "mae": {
+   "name": "MOM",
+   "role": "the mom",
+   "shirt": "#2e8b57",
+   "belt": "#ffd23f",
+   "hair": "short",
+   "hair_color": "#9e9e9e",
+   "skin": "#f1c27d",
+   "pants": "#5d4037",
+   "voice": "af_heart"
+  },
+  "nonato": {
+   "name": "MR. NONATO",
+   "role": "the baker",
+   "shirt": "#f5f5f5",
+   "hair": "cap",
+   "cap": "#2980b9",
+   "skin": "#a0663c",
+   "pants": "#7f8c8d",
+   "voice": "am_santa"
+  },
+  "tiagao": {
+   "name": "BIG TIAGO",
+   "role": "the neighbor",
+   "shirt": "#6c3483",
+   "hair": "bowl",
+   "hair_color": "#e0b040",
+   "beard": "#a0522d",
+   "skin": "#ffdbac",
+   "pants": "#1c2833",
+   "voice": "am_puck",
+   "pvoice": "cadu"
+  },
+  "zizi": {
+   "name": "GRANDMA ZIZI",
+   "role": "his grandma",
+   "shirt": "#ff6fa5",
+   "hair": "bun",
+   "hair_color": "#f0f0f0",
+   "glasses": "sun",
+   "skin": "#c68642",
+   "pants": "#4a235a",
+   "voice": "bf_emma"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Just pick up the turkey, honey. It's paid for, and it's already roasted.",
+     "bg": "livingroom",
+     "speaker": "mae",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "mae",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "card": {
+      "title": "ALL I HAD TO DO\nWAS GET THE TURKEY",
+      "sub": "...and I kidnapped my neighbor's Christmas"
+     }
+    },
+    {
+     "text": "Six hours later, I was on a stranger's doorstep, begging for half a turkey.",
+     "bg": "frontdoor",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "turkey",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6 HOURS LATER",
+       "color": "#7fd3ff",
+       "size": 110,
+       "word": "Six"
+      }
+     ],
+     "punch": [
+      {
+       "word": "turkey",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "December twenty-fourth, morning. Fourteen relatives confirmed.",
+     "bg": "livingroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DEC 24",
+       "color": "#ffd23f",
+       "size": 130,
+       "start": 0.0,
+       "dur": 1.2
+      },
+      {
+       "type": "label",
+       "text": "14 RELATIVES",
+       "color": "#ff5a5a",
+       "size": 120,
+       "word": "Fourteen"
+      }
+     ]
+    },
+    {
+     "text": "My mom went to the hair salon and gave me the easiest job in the family.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "down"
+      },
+      {
+       "id": "mae",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point",
+       "keys": [
+        {
+         "word": "easiest",
+         "expr": "happy"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The bakery was packed. Ticket eighty-seven.",
+     "bg": "bakery",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.12
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.55,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TICKET 87",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "eighty-seven",
+       "sfx": "ding"
+      }
+     ]
+    },
+    {
+     "text": "Two hours later, Mr. Nonato called my name.",
+     "bg": "bakery",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down",
+       "keys": [
+        {
+         "word": "name",
+         "expr": "happy",
+         "pose": "up"
+        }
+       ]
+      },
+      {
+       "id": "nonato",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "2 HOURS",
+       "color": "#7fd3ff",
+       "size": 110,
+       "word": "Two",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "text": "Tiago? Here's yours. Happy holidays!",
+     "bg": "bakery",
+     "speaker": "nonato",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "nonato",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ]
+    },
+    {
+     "text": "It was not roasted.",
+     "bg": "livingroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "punch": [
+      {
+       "word": "not",
+       "z": 0.12
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Raw. Frozen. Twenty-four pounds of solid rock.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "turkey",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FROZEN",
+       "color": "#7fd3ff",
+       "size": 120,
+       "word": "frozen",
+       "dur": 1.2
+      },
+      {
+       "type": "label",
+       "text": "24 LB",
+       "color": "#ffd23f",
+       "size": 160,
+       "word": "Twenty-four"
+      }
+     ]
+    },
+    {
+     "text": "I knocked on it. It went knock, knock.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "impact",
+       "x": 0.5,
+       "y": 0.62,
+       "word": "knock"
+      },
+      {
+       "type": "impact",
+       "x": 0.52,
+       "y": 0.6,
+       "word": "knock",
+       "nth": 2
+      },
+      {
+       "type": "label",
+       "text": "KNOCK KNOCK",
+       "color": "#ffffff",
+       "size": 120,
+       "word": "knock",
+       "nth": 2
+      }
+     ]
+    },
+    {
+     "text": "Plan A: a bathtub full of hot water.",
+     "bg": "bathroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PLAN A",
+       "color": "#3ddc5a",
+       "size": 120,
+       "start": 0.0,
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "text": "Plan B: a hair dryer. Forty minutes.",
+     "bg": "bathroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "hairdryer",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PLAN B",
+       "color": "#ffd23f",
+       "size": 120,
+       "start": 0.0,
+       "dur": 1.3
+      },
+      {
+       "type": "label",
+       "text": "40 MIN",
+       "color": "#7fd3ff",
+       "size": 140,
+       "word": "Forty"
+      }
+     ]
+    },
+    {
+     "text": "It thawed about one inch.",
+     "bg": "bathroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1 INCH",
+       "color": "#ff5a5a",
+       "size": 170,
+       "word": "one"
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Then I read the label on the box.",
+     "bg": "livingroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Tiago M. Raw frozen turkey.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIAGO M.",
+       "color": "#ff5a5a",
+       "size": 170,
+       "start": 0.0,
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "I'm Tiago S.",
+     "bg": "livingroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIAGO S.",
+       "color": "#ffd23f",
+       "size": 170,
+       "start": 0.0
+      }
+     ],
+     "punch": [
+      {
+       "word": "S",
+       "z": 0.15
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Then a text: your roasted turkey was picked up at ten-oh-five.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PICKED UP 10:05",
+       "color": "#3ddc5a",
+       "size": 110,
+       "word": "picked"
+      }
+     ]
+    },
+    {
+     "text": "Paid for, and already roasted. Just at some other Tiago's house.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "punch": [
+      {
+       "word": "other",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "The bakery gave me the address. The house next door. The neighbor who hasn't spoken to me in three years.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.15
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.56,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "turkey",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 YEARS OF SILENCE",
+       "color": "#ff5a5a",
+       "size": 100,
+       "word": "three"
+      }
+     ],
+     "punch": [
+      {
+       "word": "neighbor",
+       "z": 0.08,
+       "x": 0.55,
+       "y": 0.52
+      }
+     ]
+    },
+    {
+     "text": "Part two tomorrow. Follow, or you'll never know.",
+     "bg": "livingroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "point",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 2 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "start": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "My roasted turkey ended up at the neighbor who hates me.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "turkey",
+       "sweat": true
+      }
+     ],
+     "card": {
+      "title": "PART 2",
+      "sub": "the neighbor who hates me has my turkey"
+     }
+    },
+    {
+     "text": "Three years ago, I hung Christmas lights on his wall. Without asking.",
+     "bg": "frontdoor",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.5,
+       0.5
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 YEARS AGO",
+       "color": "#7fd3ff",
+       "size": 110,
+       "start": 0.0,
+       "dur": 1.4
+      },
+      {
+       "type": "label",
+       "text": "WITHOUT ASKING",
+       "color": "#ff5a5a",
+       "size": 110,
+       "word": "Without"
+      }
+     ]
+    },
+    {
+     "text": "He filed a complaint with the city. In writing. Four pages.",
+     "bg": "frontdoor",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "4 PAGES",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "Four"
+      }
+     ],
+     "punch": [
+      {
+       "word": "pages",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "I rang the doorbell anyway. Hugging the frozen turkey.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "color": "#ffffff",
+       "size": 120,
+       "word": "doorbell",
+       "sfx": "ding"
+      }
+     ]
+    },
+    {
+     "text": "You again?",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "tiagao",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.56,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "turkey"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "shake": [
+      {
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Big Tiago is six foot six, with zero patience.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6'6\"",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "six"
+      },
+      {
+       "type": "label",
+       "text": "0 PATIENCE",
+       "color": "#ff5a5a",
+       "size": 110,
+       "word": "zero",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "text": "I think you took my turkey. And I brought yours.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "me",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "That dry turkey? My family's been complaining about it all afternoon.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "tiagao",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "smug",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DRY",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "dry"
+      }
+     ]
+    },
+    {
+     "text": "Is that my raw turkey?",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "turkey"
+      },
+      {
+       "id": "zizi",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open",
+       "enter": "right"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.25,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "His grandma. She had ordered the raw turkey for a recipe from nineteen seventy-four.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1974 RECIPE",
+       "color": "#ffd23f",
+       "size": 110,
+       "word": "recipe"
+      }
+     ]
+    },
+    {
+     "text": "She hugged that frozen turkey like a long-lost grandchild.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "turkey"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "zizi",
+       "word": "hugged",
+       "kind": "hearts"
+      }
+     ]
+    },
+    {
+     "text": "There's just one tiny problem.",
+     "bg": "frontdoor",
+     "mood": "sunset",
+     "speaker": "tiagao",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.2,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "text": "Of my mom's turkey, one leg was left. One.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.2,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "roast"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1 LEG",
+       "color": "#ff5a5a",
+       "size": 170,
+       "word": "One"
+      }
+     ],
+     "punch": [
+      {
+       "word": "One",
+       "z": 0.12,
+       "x": 0.65,
+       "y": 0.55
+      }
+     ]
+    },
+    {
+     "text": "Seventeen people complained about it. And ate every bite.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "17 PEOPLE",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "Seventeen"
+      }
+     ]
+    },
+    {
+     "text": "Honey, I'm home in one hour. Where's the turkey?",
+     "bg": "street",
+     "mood": "sunset",
+     "speaker": "mae",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "mae",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1 HOUR",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "hour"
+      }
+     ]
+    },
+    {
+     "text": "All I had to do was get the turkey. Now I had one leg, a neighbor who hates me, and sixty minutes.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "roast",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "60 MIN",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "sixty"
+      }
+     ]
+    },
+    {
+     "text": "Then Grandma Zizi put down the turkey and said:",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.15
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.57,
+       0.57
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "zizi",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Boy, do you have an oven?",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "oven",
+       "z": 0.12
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Part three tomorrow. Follow so you don't miss it.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 3 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "start": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "One hour to dinner. One turkey leg. And a grandma in sunglasses in my kitchen.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "zizi",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "card": {
+      "title": "PART 3",
+      "sub": "the strangest Christmas dinner of my life"
+     }
+    },
+    {
+     "text": "No time for turkey. Chicken thighs, we can do.",
+     "bg": "kitchen",
+     "mood": "night",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "thighs",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Big Tiago sprinted to the store and came back with eight chicken thighs and potatoes.",
+     "bg": "market",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.15,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "bag",
+       "anim": "walk",
+       "to": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "speedlines",
+       "start": 0.0
+      },
+      {
+       "type": "label",
+       "text": "8 THIGHS",
+       "color": "#ffd23f",
+       "size": 120,
+       "word": "eight"
+      }
+     ]
+    },
+    {
+     "text": "Olive oil, lemon, garlic, paprika. Potatoes underneath, skin side up. Oven at four twenty-five.",
+     "bg": "kitchen",
+     "mood": "night",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "pan"
+      },
+      {
+       "id": "zizi",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "left",
+       "expr": "normal",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "425 °F",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "four"
+      }
+     ]
+    },
+    {
+     "text": "Forty-five minutes. I stared at that oven for all forty-five.",
+     "bg": "kitchen",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "45 MIN",
+       "color": "#7fd3ff",
+       "size": 150,
+       "word": "Forty-five"
+      }
+     ]
+    },
+    {
+     "text": "Meanwhile, the four-page complaint guy was folding napkins in my living room.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "tiagao",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.2,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "towel"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NAPKINS",
+       "color": "#ffd23f",
+       "size": 120,
+       "word": "napkins"
+      }
+     ]
+    },
+    {
+     "text": "The one leftover turkey leg went right in the middle of the platter. As decoration.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "roast"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "decoration"
+      }
+     ]
+    },
+    {
+     "text": "Ding dong. My mom was home. With all fourteen relatives.",
+     "bg": "frontdoor",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "mae",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "color": "#ffffff",
+       "size": 120,
+       "start": 0.0,
+       "dur": 1.0,
+       "sfx": "ding"
+      },
+      {
+       "type": "label",
+       "text": "+14",
+       "color": "#ffd23f",
+       "size": 170,
+       "word": "fourteen"
+      }
+     ]
+    },
+    {
+     "text": "What's that smell? That is not the bakery turkey.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "mae",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "roast"
+      },
+      {
+       "id": "mae",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "not",
+       "z": 0.1,
+       "x": 0.7,
+       "y": 0.55
+      }
+     ]
+    },
+    {
+     "text": "I confessed everything. The wrong turkey, the neighbor, the leg, the grandma in sunglasses.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "me",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ]
+    },
+    {
+     "text": "I know. The bakery called me at eleven this morning.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "mae",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "mae",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "11:00",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "eleven"
+      }
+     ],
+     "punch": [
+      {
+       "word": "know",
+       "z": 0.12
+      }
+     ]
+    },
+    {
+     "text": "I just wanted to see how far you'd go.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "mae",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake"
+      },
+      {
+       "id": "mae",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "text": "Dinner had two families, one decorative turkey leg, and zero chicken left over.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.06
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "zizi",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.8,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      },
+      {
+       "id": "tiagao",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roast"
+      },
+      {
+       "id": "mae",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "0 LEFTOVERS",
+       "color": "#3ddc5a",
+       "size": 120,
+       "word": "zero"
+      }
+     ]
+    },
+    {
+     "text": "Next year, dinner's at my place. And you're picking up the turkey.",
+     "bg": "livingroom",
+     "mood": "night",
+     "speaker": "zizi",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.4300000000000002
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "zizi",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "I said yes. But this time, I'm reading the label.",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.3800000000000001
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.57,
+       0.55
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "READ THE LABEL",
+       "color": "#ffd23f",
+       "size": 110,
+       "word": "label"
+      }
+     ]
+    },
+    {
+     "text": "Follow, because next time it's supposed to be easy too. Merry Christmas!",
+     "bg": "livingroom",
+     "mood": "night",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FOLLOW!",
+       "color": "#ffd23f",
+       "size": 130,
+       "start": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

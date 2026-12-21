@@ -1,0 +1,27 @@
+{
+ "series": "smart-grandpa-en",
+ "lang": "en-us",
+ "targets": [
+  "youtube"
+ ],
+ "parts": {
+  "1": {
+   "youtube": {
+    "title": "I'm 84 And A Light Bulb Locked Me Out Of My House 💡 (Part 1)",
+    "text": "My grandson gave me a smart home. It worked perfectly. That was the problem.\nPart 2 drops tomorrow. Subscribe so you don't miss it!\n#animation #storytime #smarthome #grandpa #funny #shorts"
+   }
+  },
+  "2": {
+   "youtube": {
+    "title": "The Police Think I'm Breaking Into My Own House 🚓 (Part 2)",
+    "text": "Locked out in my pajamas, and the whole neighborhood voted on whether I'm really me.\nPart 3 tomorrow. Subscribe!\n#animation #storytime #smarthome #grandpa #funny #shorts"
+   }
+  },
+  "3": {
+   "youtube": {
+    "title": "Grandpa's Revenge On The Smart Home 😎 (Part 3, Finale)",
+    "text": "The nosy neighbor saved the day. Then I learned all 140 commands.\nFollow for more stories that were supposed to be easy!\n#animation #storytime #smarthome #grandpa #funny #shorts"
+   }
+  }
+ }
+}

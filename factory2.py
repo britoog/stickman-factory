@@ -177,6 +177,46 @@ def draw_item(d, item, hx, hy, u, t, anim):
         R(-8, -70, 40, 10, 8, (40, 40, 48))
         d.rectangle([hx - 2 * u, hy - 62 * u, hx + 34 * u, hy - 2 * u], fill=(110, 200, 255))
         return (hx + 16 * u, hy - 30 * u)
+    if item == "turkey":       # frozen raw turkey (hard as a rock)
+        ice = (170, 215, 255)
+        for lx_ in (-30, 120):
+            d.line([hx + (lx_ + 40 - 70) * u, hy - 30 * u, hx + (lx_ + 10 - 70) * u, hy - 120 * u], fill=(236, 205, 190), width=int(30 * u))
+            E(lx_ - 6 - 70, -150, lx_ + 30 - 70, -112, (250, 250, 250))
+        d.ellipse([hx + -110 * u, hy - 70 * u, hx + 120 * u, hy + 70 * u], fill=(238, 210, 196), outline=ice, width=int(8 * u))
+        d.ellipse([hx + -80 * u, hy - 50 * u, hx + 20 * u, hy - 10 * u], fill=(250, 232, 222))
+        for fx_, fy_ in ((20, 20), (70, -30), (130, 10), (160, -20), (100, 40), (40, -40)):
+            d.ellipse([hx + (fx_ - 6 - 70) * u, hy + (fy_ - 6) * u, hx + (fx_ + 6 - 70) * u, hy + (fy_ + 6) * u], fill=(225, 245, 255))
+        return (hx + 5 * u, hy - 60 * u)
+    if item == "roast":        # golden roasted turkey on a platter
+        E(-40 - 50, 20, 210 - 50, 70, (245, 245, 245))
+        for lx_ in (-10, 130):
+            d.line([hx + (lx_ + 30 - 50) * u, hy + 10 * u, hx + (lx_ + 5 - 50) * u, hy - 70 * u], fill=(170, 95, 40), width=int(28 * u))
+            E(lx_ - 10 - 50, -100, lx_ + 22 - 50, -66, (250, 250, 250))
+        d.ellipse([hx + -70 * u, hy - 60 * u, hx + 130 * u, hy + 50 * u], fill=(196, 118, 48), outline=(130, 70, 25), width=int(6 * u))
+        d.ellipse([hx + -40 * u, hy - 44 * u, hx + 50 * u, hy - 10 * u], fill=(225, 160, 80))
+        for gx_ in (-26, 170):
+            E(gx_ - 18 - 50, 14, gx_ + 18 - 50, 46, (120, 190, 80))
+        return (hx + 30 * u, hy - 60 * u)
+    if item == "hairdryer":
+        R(-10, -30, 110, 26, 24, (240, 110, 170))
+        R(100, -20, 150, 16, 8, (70, 70, 80))
+        R(-6, 10, 30, 110, 12, (240, 110, 170))
+        E(-26, -26, 18, 22, (255, 170, 210))
+        return (hx + 152 * u, hy - 2 * u)
+    if item == "bulb":         # smart light bulb (glowing)
+        for r_, a_ in ((80, 60), (60, 110)):
+            d.ellipse([hx + (30 - r_) * u, hy + (-90 - r_) * u, hx + (30 + r_) * u, hy + (-90 + r_) * u], fill=(255, 240, 150, a_))
+        E(-10, -140, 70, -60, (255, 236, 140))
+        R(10, -66, 50, -30, 6, (170, 175, 185))
+        d.line([hx + 14 * u, hy - 54 * u, hx + 46 * u, hy - 54 * u], fill=(120, 125, 135), width=int(4 * u))
+        d.ellipse([hx + 20 * u, hy - 112 * u, hx + 40 * u, hy - 92 * u], fill=(90, 220, 255))
+        return (hx + 30 * u, hy - 100 * u)
+    if item == "remote":
+        R(-10, -80, 34, 20, 10, (50, 50, 60))
+        for by_ in (-66, -46, -26):
+            d.ellipse([hx + 2 * u, hy + by_ * u, hx + 12 * u, hy + (by_ + 10) * u], fill=(220, 80, 80))
+            d.ellipse([hx + 16 * u, hy + by_ * u, hx + 26 * u, hy + (by_ + 10) * u], fill=(200, 200, 210))
+        return (hx + 12 * u, hy - 80 * u)
     return (hx, hy)
 
 
@@ -816,6 +856,176 @@ class BG:
         self.rr(734, 1094, 946, 1244, 6, (120, 205, 255))
         self.rr(780, 1140, 900, 1180, 10, (255, 210, 63))
 
+    def floor_boards(self, y0, floor):
+        self.d.rectangle(self.B(0, y0, W, H), fill=floor)
+        y, gap = y0, 40
+        while y < H:
+            self.d.line([(0, y * K), (W * K, y * K)], fill=shade(floor, 0.82), width=int(4 * K))
+            y += gap
+            gap *= 1.14
+
+    def xmas_tree(self, x, y, s=1.0):
+        for i, (w, top, bot) in enumerate(((300, 300, 560), (240, 160, 420), (170, 40, 270))):
+            c = (40, 140, 80) if i % 2 == 0 else (50, 160, 90)
+            self.poly([(x - w * s, y - (560 - bot) * s - 0), (x + w * s, y - (560 - bot) * s), (x, y - (600 - top) * s - 340 * s)],
+                      c, shade(c, 0.7), 4)
+        self.rr(x - 40 * s, y, x + 40 * s, y + 90 * s, 6, (140, 90, 50))
+        cols = [(240, 70, 70), (255, 210, 63), (90, 170, 255), (255, 255, 255), (240, 120, 200)]
+        for j in range(26):
+            yy = y - self.rnd.uniform(20, 520) * s
+            half = (yy - (y - 640 * s)) / (640 * s) * 280 * s
+            xx = x + self.rnd.uniform(-half * 0.85, half * 0.85)
+            c = cols[j % len(cols)]
+            self.ell(xx - 14, yy - 14, xx + 14, yy + 14, c, shade(c, 0.7), 2)
+        sx, sy = x, y - 650 * s
+        self.poly([(sx + 48 * math.cos(a) * (1 if k % 2 == 0 else 0.45), sy + 48 * math.sin(a) * (1 if k % 2 == 0 else 0.45))
+                   for k, a in enumerate([-math.pi / 2 + k * math.pi / 5 for k in range(10)])], (255, 210, 63), (200, 150, 30), 3)
+
+    def bg_bakery(self):
+        wall = (250, 232, 200)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        for x in range(0, W, 140):
+            self.d.rectangle(self.B(x, 0, x + 70, 1150), fill=shade(wall, 1.03))
+        for x in range(80, W, 320):   # pendant lamps
+            self.d.line([((x + 80) * K, 0), ((x + 80) * K, 90 * K)], fill=(70, 60, 60), width=int(4 * K))
+            self.poly([(x + 30, 150), (x + 130, 150), (x + 105, 90), (x + 55, 90)], (60, 120, 110), (40, 80, 70), 3)
+            self.ell(x + 62, 140, x + 98, 170, (255, 240, 180))
+        wood = (170, 115, 70)
+        for sy in (330, 560, 790):     # bread shelves
+            self.rr(40, sy + 120, 760, sy + 142, 4, wood, shade(wood, 0.7), 3)
+            x = 60
+            while x < 720:
+                w = self.rnd.choice([90, 110, 130])
+                c = self.rnd.choice([(214, 150, 80), (196, 128, 60), (230, 175, 100), (180, 110, 55)])
+                self.ell(x, sy + 120 - w * 0.55, x + w, sy + 122, c, shade(c, 0.7), 3)
+                for k in range(3):
+                    cx = x + w * (0.3 + 0.2 * k)
+                    self.d.line([(cx * K, (sy + 120 - w * 0.45) * K), ((cx + 10) * K, (sy + 115 - w * 0.25) * K)], fill=shade(c, 1.2), width=int(4 * K))
+                x += w + 14
+        # ticket display (number only, works in any language)
+        self.rr(800, 280, 1040, 440, 16, (40, 36, 44), (20, 18, 24), 5)
+        self.d.text((842 * K, 300 * K), "87", font=font(MONO, int(110 * K)), fill=(255, 70, 60))
+        # glass display counter
+        self.rr(-10, 1120, W + 10, 1150, 6, (200, 205, 215))
+        self.d.rectangle(self.B(0, 1150, W, 1330), fill=(214, 236, 245))
+        for x, c in ((80, (240, 190, 200)), (300, (120, 80, 50)), (520, (250, 230, 170)), (740, (230, 120, 90)), (930, (250, 240, 230))):
+            self.rr(x, 1230, x + 140, 1310, 14, c, shade(c, 0.7), 3)
+            self.rr(x + 10, 1218, x + 130, 1236, 8, shade(c, 1.2))
+        self.d.line([(0, 1190 * K), (W * K, 1170 * K)], fill=(255, 255, 255), width=int(6 * K))
+        self.d.rectangle(self.B(0, 1330, W, 1500), fill=wood)
+        for x in range(0, W, 120):
+            self.d.line([(x * K, 1330 * K), (x * K, 1500 * K)], fill=shade(wood, 0.85), width=int(4 * K))
+        for y in range(1500, H, 90):
+            for x in range(0, W, 90):
+                c = (245, 240, 230) if ((x + y) // 90) % 2 else (60, 110, 100)
+                self.d.rectangle(self.B(x, y, x + 90, y + 90), fill=c)
+
+    def bg_bathroom(self):
+        tile = (190, 225, 235)
+        self.d.rectangle(self.B(0, 0, W, H), fill=tile)
+        for y in range(0, 1560, 80):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=shade(tile, 0.9), width=int(3 * K))
+        for x in range(0, W, 80):
+            self.d.line([(x * K, 0), (x * K, 1560 * K)], fill=shade(tile, 0.9), width=int(3 * K))
+        self.rr(660, 260, 1000, 720, 30, (225, 245, 250), (150, 160, 170), 12)   # mirror
+        self.d.line([(720 * K, 330 * K), (800 * K, 420 * K)], fill=(255, 255, 255), width=int(10 * K))
+        self.rr(700, 760, 960, 800, 8, (240, 240, 245))                               # sink
+        self.rr(780, 800, 880, 1120, 10, (240, 240, 245), (180, 185, 190), 4)
+        self.rr(120, 520, 420, 545, 8, (170, 170, 180))                              # towel bar + towel
+        self.rr(160, 545, 380, 820, 12, (240, 120, 110), (190, 80, 75), 4)
+        self.d.rectangle(self.B(160, 760, 380, 790), fill=(255, 255, 255))
+        # bathtub
+        self.rr(40, 1080, 640, 1110, 12, (250, 250, 252), (180, 185, 195), 4)
+        self.rr(60, 1100, 620, 1420, 60, (250, 250, 252), (180, 185, 195), 6)
+        self.rr(80, 1096, 600, 1130, 10, (120, 195, 240))
+        self.rr(520, 980, 560, 1090, 10, (180, 185, 195))
+        self.rr(520, 980, 610, 1010, 10, (180, 185, 195))
+        for x in (120, 560):
+            self.rr(x - 20, 1410, x + 20, 1450, 8, (200, 170, 70))
+        for _ in range(9):
+            bx, by = self.rnd.uniform(110, 580), self.rnd.uniform(1050, 1110)
+            r = self.rnd.uniform(14, 28)
+            self.ell(bx - r, by - r, bx + r, by + r, (245, 252, 255), (200, 225, 240), 2)
+        for y in range(1560, H, 100):
+            for x in range(0, W, 100):
+                c = (250, 250, 250) if ((x + y) // 100) % 2 else (70, 90, 120)
+                self.d.rectangle(self.B(x, y, x + 100, y + 100), fill=c)
+        self.d.rectangle(self.B(0, 1540, W, 1560), fill=(160, 175, 190))
+
+    def bg_livingroom(self):
+        wall = (150, 120, 160) if self.mood == "night" else (206, 222, 196)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        for x in range(0, W, 110):
+            self.d.rectangle(self.B(x, 0, x + 8, 1400), fill=shade(wall, 0.95))
+        top, bot, sun = SKIES[self.mood]
+        wx0, wy0, wx1, wy1 = 620, 250, 1000, 760
+        for y in range(wy0, wy1):
+            self.d.line([(wx0 * K, y * K), (wx1 * K, y * K)], fill=mix(top, bot, (y - wy0) / (wy1 - wy0)))
+        if self.mood == "night":
+            self.ell(880, 300, 940, 360, (250, 245, 220))
+        self.d.rectangle(self.B(wx0, wy0, wx1, wy1), outline=(255, 255, 255), width=int(18 * K))
+        self.d.line([(810 * K, wy0 * K), (810 * K, wy1 * K)], fill=(255, 255, 255), width=int(12 * K))
+        self.rr(590, 220, 650, 820, 10, (190, 70, 70))
+        self.rr(970, 220, 1030, 820, 10, (190, 70, 70))
+        # string lights along the top
+        for i, x in enumerate(range(20, W, 70)):
+            yy = 120 + 30 * math.sin(i * 0.9)
+            c = [(240, 70, 70), (255, 210, 63), (90, 200, 120), (90, 170, 255)][i % 4]
+            self.ell(x - 12, yy - 12, x + 12, yy + 16, c)
+        # frame
+        self.rr(220, 360, 480, 600, 8, (250, 245, 230), (140, 100, 60), 12)
+        self.ell(270, 410, 430, 560, (120, 180, 230))
+        self.floor_boards(1400, (170, 120, 80))
+        self.ell(150, 1560, 950, 1800, (190, 60, 70), (150, 40, 50), 6)          # rug
+        # sofa
+        sofa = (70, 110, 160)
+        self.rr(260, 1000, 860, 1220, 40, sofa, shade(sofa, 0.7), 6)
+        self.rr(220, 1150, 900, 1380, 40, shade(sofa, 1.1), shade(sofa, 0.7), 6)
+        for x in (220, 830):
+            self.rr(x, 1100, x + 70, 1380, 30, shade(sofa, 0.9), shade(sofa, 0.7), 5)
+        self.rr(320, 1060, 460, 1170, 24, (250, 200, 80))
+        # side table + smart speaker
+        self.rr(920, 1180, 1060, 1210, 6, (130, 90, 60))
+        self.rr(970, 1210, 1010, 1400, 6, (110, 75, 50))
+        self.rr(950, 1060, 1030, 1184, 30, (60, 60, 70), (35, 35, 42), 4)
+        self.ell(950, 1046, 1030, 1076, (90, 220, 255))
+        self.xmas_tree(110, 1330, 0.75)
+
+    def bg_frontdoor(self):
+        hz = 900
+        self.sky(hz)
+        wall = (230, 200, 160) if self.mood != "night" else (170, 140, 120)
+        self.d.rectangle(self.B(0, 180, W, 1440), fill=wall)
+        for y in range(200, 1440, 50):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=shade(wall, 0.9), width=int(4 * K))
+        self.poly([(-40, 230), (W + 40, 230), (W + 40, 140), (-40, 140)], (140, 60, 50), (100, 40, 35), 4)
+        for i, x in enumerate(range(20, W, 70)):
+            yy = 260 + 22 * math.sin(i * 0.9)
+            c = [(240, 70, 70), (255, 210, 63), (90, 200, 120), (90, 170, 255)][i % 4]
+            self.ell(x - 12, yy - 12, x + 12, yy + 16, c)
+        door = (150, 40, 45)
+        self.rr(560, 640, 880, 1445, 10, door, shade(door, 0.6), 8)
+        for y in (700, 1050):
+            self.rr(600, y, 840, y + 300, 10, shade(door, 0.9), shade(door, 0.7), 5)
+        self.ell(830, 1060, 860, 1090, (230, 190, 80))
+        self.rr(890, 980, 950, 1100, 10, (50, 50, 60), (30, 30, 36), 3)        # smart lock keypad
+        self.ell(905, 995, 935, 1025, (90, 220, 255))
+        for k in range(3):
+            self.rr(902, 1040 + k * 18, 938, 1050 + k * 18, 3, (140, 140, 150))
+        self.ell(630, 760, 810, 940, (40, 130, 70), (30, 90, 50), 6)            # wreath
+        self.ell(675, 805, 765, 895, door)
+        self.poly([(700, 920), (740, 920), (760, 980), (720, 950), (680, 980)], (230, 50, 50))
+        self.rr(90, 600, 430, 980, 10, (255, 230, 150) if self.mood == "night" else (175, 220, 240), (255, 255, 255), 14)
+        self.d.line([(260 * K, 600 * K), (260 * K, 980 * K)], fill=(255, 255, 255), width=int(10 * K))
+        self.rr(520, 1440, 920, 1490, 6, (190, 190, 195))
+        self.rr(480, 1490, 960, 1540, 6, (170, 170, 178))
+        self.d.rectangle(self.B(0, 1540, W, H), fill=(120, 185, 95))
+        self.d.rectangle(self.B(0, 1440, 480, 1540), fill=(205, 205, 210))
+        self.d.rectangle(self.B(960, 1440, W, 1540), fill=(205, 205, 210))
+        pot = (200, 110, 70)
+        self.poly([(950, 1330), (1060, 1330), (1045, 1440), (965, 1440)], pot, shade(pot, 0.7), 4)
+        self.bush(1005, 1340, 0.7)
+
 
 _bg_cache = {}
 
@@ -1215,7 +1425,7 @@ def fx_hearts_or_stars(d, x, y, et, z, kind="stars"):
 
 
 # ---------------------------------------------------------------- scene frame
-OUTDOOR = {"fence", "yard", "street", "sprinklers"}
+OUTDOOR = {"fence", "yard", "street", "sprinklers", "frontdoor"}
 
 
 def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):

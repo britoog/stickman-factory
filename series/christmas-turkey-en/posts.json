@@ -1,0 +1,27 @@
+{
+ "series": "christmas-turkey-en",
+ "lang": "en-us",
+ "targets": [
+  "youtube"
+ ],
+ "parts": {
+  "1": {
+   "youtube": {
+    "title": "All I Had To Do Was Pick Up The Christmas Turkey… 🦃 (Part 1)",
+    "text": "Mom gave me one job for Christmas dinner: pick up the turkey. Already paid for, already roasted. What could go wrong?\nPart 2 drops tomorrow. Subscribe so you don't miss it!\n#animation #storytime #christmas #funny #shorts"
+   }
+  },
+  "2": {
+   "youtube": {
+    "title": "The Neighbor Who Hates Me Ate My Christmas Turkey 💀 (Part 2)",
+    "text": "I rang the doorbell of the guy who hasn't talked to me in 3 years, holding 24 pounds of frozen turkey.\nPart 3 tomorrow. Subscribe!\n#animation #storytime #christmas #neighbors #funny #shorts"
+   }
+  },
+  "3": {
+   "youtube": {
+    "title": "One Hour, One Turkey Leg, One Grandma In Sunglasses 🎄 (Part 3, Finale)",
+    "text": "The strangest Christmas dinner of my life, and my mom knew the whole time.\nFollow for more stories that were supposed to be easy. Merry Christmas!\n#animation #storytime #christmas #funny #shorts"
+   }
+  }
+ }
+}
