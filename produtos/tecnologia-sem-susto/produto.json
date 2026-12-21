@@ -1,0 +1,21 @@
+{
+ "nome": "Tecnologia Sem Susto: o guia pra ensinar pais e avós a usar celular, WhatsApp e casa inteligente",
+ "nome_curto": "Tecnologia Sem Susto",
+ "descricao": "E-book em PDF (25 páginas) para quem quer ensinar pais e avós a usar a tecnologia com segurança: como ensinar sem perder a paciência, celular com letra grande e botão de emergência, chamada de vídeo e o básico do WhatsApp, os 6 golpes mais comuns e como se proteger, o que fazer nos primeiros 30 minutos depois de um golpe, casa inteligente configurada sem trancar ninguém pra fora, checklist de configuração e cola de geladeira para imprimir.",
+ "chamada": "O guia pra ninguém da família cair em golpe nem ficar trancado do lado de fora (como o Seu Osvaldo da série).",
+ "serie": "Meu neto deixou a minha casa inteligente",
+ "palavras": ["QUERO"],
+ "preco": 27.0,
+ "garantia_dias": 7,
+ "formato_busca": ["e-book", "ebook", "livro digital", "digital"],
+ "categoria_busca": ["informática", "inform", "produtividade", "educacional"],
+ "imagem": "capa_produto.png",
+ "imagem_site": "mockup_3d.png",
+ "arquivo": "ebook.pdf",
+ "arquivo_titulo": "Tecnologia Sem Susto (PDF)",
+ "arquivo_descricao": "Guia completo: celular, WhatsApp, golpes, casa inteligente, checklist e cola de geladeira.",
+ "mensagem_email": "Oi! Obrigado pela compra 📱 O seu guia Tecnologia Sem Susto está no link de acesso deste e-mail. Sugestão: comece pela chamada de vídeo (página 8) e pelas proteções contra golpe (página 15), e imprima a cola de geladeira. Qualquer dúvida, é só responder este e-mail.",
+ "url_venda": "https://britoog.github.io/stickman-factory/produtos/tecnologia-sem-susto/",
+ "pagina": "pagina.md",
+ "criado_em": "2026-12-21"
+}
