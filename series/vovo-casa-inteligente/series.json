@@ -855,7 +855,7 @@
      "speed": 0.95
     },
     {
-     "text": "O movimento suspeito era eu. Me segue pra ver a parte dois.",
+     "text": "O movimento suspeito era eu. Parte dois amanhã.",
      "bg": "yard",
      "mood": "sunset",
      "trans": "cut",
@@ -893,6 +893,45 @@
        "word": "parte"
       }
      ]
+    },
+    {
+     "text": "Se na sua família também tem alguém brigando com a tecnologia, comenta quero, que eu te mando no direct o guia que o Caio teve que escrever depois disso.",
+     "bg": "yard",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "E se você quer ver como eu saí dessa, me segue pra não perder a parte dois."
     }
    ]
   },
@@ -1578,7 +1617,7 @@
      "pause": 0.45
     },
     {
-     "text": "Parte três amanhã. Segue aí, que essa vizinha guarda tudo.",
+     "text": "Parte três amanhã.",
      "bg": "street",
      "mood": "sunset",
      "trans": "whip",
@@ -1616,6 +1655,45 @@
        "start": 0.0
       }
      ]
+    },
+    {
+     "text": "E comenta quero, que eu te mando no direct o guia pra ninguém da sua família passar por isso. Nem cair em golpe.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "E se você quer ver o vídeo da Lurdes, me segue pra não perder a parte três."
     }
    ]
   },
@@ -2313,10 +2391,9 @@
      ]
     },
     {
-     "text": "Segue aí, porque a próxima história também era pra ser simples.",
+     "text": "Depois disso, o Caio fez um guia pra família toda: celular, WhatsApp, golpe e casa inteligente, sem trancar ninguém pra fora. Comenta quero, que eu te mando no direct.",
      "bg": "window",
-     "mood": "night",
-     "trans": "whip",
+     "trans": "cut",
      "cam": {
       "z": [
        1.0,
@@ -2344,15 +2421,20 @@
      ],
      "fx": [
       {
-       "type": "label",
-       "text": "SEGUE AÍ",
-       "color": "#ffd23f",
-       "size": 130,
-       "start": 0.0
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
       }
-     ]
+     ],
+     "tiktok_text": "Gostou? Me segue, que tem história nova todo dia."
     }
    ]
   }
- ]
+ ],
+ "product": {
+  "name": "Tecnologia Sem Susto: o guia pra ensinar pais e avós a usar celular, WhatsApp e casa inteligente",
+  "keyword": "QUERO",
+  "dir": "produtos/tecnologia-sem-susto"
+ }
 }
