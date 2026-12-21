@@ -12,13 +12,16 @@ agendar no Buffer → commitar → resumir.**
   Se não existir, baixe de `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/`.
 - Leia `automacao/postagem/config.json` e rode `python3 automacao/postagem/agendar.py` para ver a fila.
 
-## 1. Decidir quanto produzir
+## 1. Decidir quanto produzir (economia de cota: no máximo 1 história por execução)
+Cada execução gasta a cota semanal do plano do dono do canal; já estourou o limite (18/12). Por isso:
 - **Estoque** = séries em `ordem_series` que ainda têm alguma parte fora de `automacao/postagem/fila.json`.
-- Conte o estoque de PT (lang `pt-br`) e de EN (lang `en-us`) separadamente.
-- Se o estoque de um idioma tiver **menos de 3 séries**, crie **1 história nova** (versão PT + versão EN).
-  Se tiver menos de 2, crie até 2.
-- Se o Buffer ainda não estiver configurado (`channel_id` vazio em `config.json`), não passe de 4 séries
-  em estoque: não adianta acumular.
+  Conte PT (lang `pt-br`) e EN (lang `en-us`) separadamente.
+- Se o estoque de algum idioma tiver **menos de 2 séries**, crie **1 história nova** (versão PT + versão EN).
+  **Nunca mais de 1 por execução**, mesmo com estoque zerado.
+- Com estoque de 2 ou mais nos dois idiomas, **não escreva nem renderize nada**: só rode o passo 4
+  (agendar o que couber), o `perfectpay.py status` e o resumo. Execução curta.
+- Seja econômico: uma folha de contato por parte, sem renders de teste repetidos, sem reescrever o que
+  já está bom.
 
 ## 2. Escrever a série
 O estilo visual padrão é **papel** (recorte de papel, ver `styles.py`); não troque sem o dono do canal pedir.
