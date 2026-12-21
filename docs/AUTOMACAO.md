@@ -81,8 +81,13 @@ SERIES=series/<slug> PART=1 python3 tools/sheet.py
   autenticação (401/403), não tente contornar: anote no resumo que a chave do Buffer precisa ser refeita.
 
 ## 4b. Produto da série (só séries em português)
-Cada série PT promove um infoproduto. Reaproveite um produto que combine com o tema; crie um novo só
-quando nenhum servir (no máximo 1 produto novo por dia).
+**Toda série PT nova promove um infoproduto, sem exceção** (é o que paga a operação). Reaproveite um
+produto que combine com o tema; se nenhum servir, crie um novo **na mesma execução**: o produto faz parte
+da entrega, não é opcional (como só sai 1 história por execução, sai no máximo 1 produto novo por dia).
+Prefira escolher o tema da história já pensando num produto útil e vendável. O CTA da série PT usa
+QUERO e o vídeo é renderizado com o produto definido em `"product"` no `series.json`.
+Se faltar tempo para terminar o produto, termine o roteiro e os vídeos, deixe o produto pendente e
+diga no resumo; a execução seguinte (curta, com estoque) termina o produto antes de qualquer outra coisa.
 - Produto novo: pasta `produtos/<slug>/` com `produto.json` (mesmos campos de `produtos/receitas-faceis/`,
   com `criado_em` = data de hoje), `pagina.md` (copy de vendas com `{{BOTAO:texto}}` e `{{PRECO}}`),
   o PDF, a capa (`imagem`, PNG até 5 MB) e o mockup (`imagem_site`). Conteúdo real e útil, sem depoimento
