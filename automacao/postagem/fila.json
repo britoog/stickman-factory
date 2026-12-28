@@ -229,6 +229,22 @@
    "due_at": "2026-12-28T22:00:00Z",
    "buffer_id": "6b32cdc961da62bb5d3242e1",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/casa-de-praia-parte1.mp4"
+  },
+  {
+   "serie": "casa-de-praia",
+   "parte": 2,
+   "plataforma": "instagram",
+   "due_at": "2026-12-29T22:00:00Z",
+   "buffer_id": "6b32d6c4bea3262700096bb5",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/casa-de-praia-parte2.mp4"
+  },
+  {
+   "serie": "casa-de-praia",
+   "parte": 3,
+   "plataforma": "instagram",
+   "due_at": "2026-12-30T22:00:00Z",
+   "buffer_id": "6b32d6c5fc98c3714256ecbe",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/casa-de-praia-parte3.mp4"
   }
  ]
 }
