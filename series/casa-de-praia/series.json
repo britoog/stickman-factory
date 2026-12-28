@@ -985,15 +985,6 @@
        "anim": "shake"
       }
      ],
-     "fx": [
-      {
-       "type": "label",
-       "text": "QUEM FOI?",
-       "color": "#ff5a5a",
-       "size": 130,
-       "word": "dedurou"
-      }
-     ],
      "card": {
       "title": "TEM UM TRAIDOR\nNO GRUPO",
       "sub": "...e eu vou achar"
@@ -1819,15 +1810,6 @@
        "face": "left",
        "expr": "smug",
        "pose": "down"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "text": "23:58",
-       "color": "#ffd23f",
-       "size": 150,
-       "word": "Meia-noite"
       }
      ],
      "card": {

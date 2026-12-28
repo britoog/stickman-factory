@@ -221,6 +221,14 @@
    "due_at": "2026-12-27T00:00:00Z",
    "buffer_id": "6b2966b0bed1ad5fc9f71f89",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/smart-grandpa-en-parte3.mp4"
+  },
+  {
+   "serie": "casa-de-praia",
+   "parte": 1,
+   "plataforma": "instagram",
+   "due_at": "2026-12-28T22:00:00Z",
+   "buffer_id": "6b32cdc961da62bb5d3242e1",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/casa-de-praia-parte1.mp4"
   }
  ]
 }

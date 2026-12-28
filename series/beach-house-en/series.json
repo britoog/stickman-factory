@@ -939,15 +939,6 @@
        "anim": "shake"
       }
      ],
-     "fx": [
-      {
-       "type": "label",
-       "text": "WHO DID IT?",
-       "color": "#ff5a5a",
-       "size": 130,
-       "word": "snitched"
-      }
-     ],
      "card": {
       "title": "THERE'S A SNITCH\nIN THE GROUP",
       "sub": "...and I'll find them"
@@ -1734,15 +1725,6 @@
        "face": "left",
        "expr": "smug",
        "pose": "down"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "text": "23:58",
-       "color": "#ffd23f",
-       "size": 150,
-       "word": "Midnight"
       }
      ],
      "card": {
