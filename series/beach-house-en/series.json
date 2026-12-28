@@ -1,0 +1,2505 @@
+{
+ "title": "We just had to split a beach house",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "characters": {
+  "me": {
+   "name": "DANNY",
+   "role": "me, the organizer",
+   "shirt": "#ff7043",
+   "stripe": "#ffe0b2",
+   "hair": "cap",
+   "cap": "#1565c0",
+   "skin": "#c68642",
+   "pants": "#3e2723"
+  },
+  "duda": {
+   "name": "JESS",
+   "role": "the best friend",
+   "shirt": "#26a69a",
+   "hair": "bun",
+   "hair_color": "#6d4c41",
+   "glasses": "sun",
+   "skin": "#f1c27d",
+   "pants": "#263238",
+   "voice": "af_heart"
+  },
+  "lipe": {
+   "name": "TOBY",
+   "role": "the one who owes",
+   "shirt": "#fdd835",
+   "stripe": "#43a047",
+   "hair": "spiky",
+   "hair_color": "#ffb300",
+   "skin": "#ffdbac",
+   "pants": "#1e88e5",
+   "voice": "am_puck"
+  },
+  "marina": {
+   "name": "MEGAN",
+   "role": "'can I pay in January?'",
+   "shirt": "#ec407a",
+   "hair": "long",
+   "hair_color": "#212121",
+   "skin": "#8d5524",
+   "pants": "#5d4037",
+   "voice": "bf_emma"
+  },
+  "geraldo": {
+   "name": "MR. GERALD",
+   "role": "the house owner",
+   "shirt": "#1e88e5",
+   "belt": "#795548",
+   "hair": "bowl",
+   "hair_color": "#9e9e9e",
+   "skin": "#e0ac69",
+   "pants": "#424242",
+   "voice": "am_santa"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "I paid three thousand two hundred dollars to spend New Year's Eve sleeping in a hammock.",
+     "bg": "beach",
+     "trans": "fade",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "punch": [
+      {
+       "word": "hammock",
+       "z": 0.1
+      }
+     ],
+     "card": {
+      "title": "I PAID $3,200\nFOR A HAMMOCK",
+      "sub": "...on New Year's Eve"
+     }
+    },
+    {
+     "text": "And it all started with one text in the group chat: who wants to rent a beach house?",
+     "bg": "livingroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "WHO'S IN?",
+       "color": "#5ee0ff",
+       "size": 130,
+       "word": "beach"
+      }
+     ]
+    },
+    {
+     "text": "Eight friends. A twenty four hundred dollar house. Three hundred each.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "$300 EACH",
+       "color": "#7CFC8A",
+       "size": 130,
+       "word": "hundred"
+      }
+     ]
+    },
+    {
+     "text": "I'll put it on my card. You guys just pay me back.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "speaker": "me",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "punch": [
+      {
+       "word": "card",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "That sentence should come with a warning label.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "⚠ WARNING",
+       "color": "#ff5a5a",
+       "size": 130,
+       "word": "warning"
+      }
+     ]
+    },
+    {
+     "text": "Three people paid the same day.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3/8",
+       "color": "#7CFC8A",
+       "size": 160,
+       "word": "Three"
+      }
+     ]
+    },
+    {
+     "text": "Toby sent me twenty five dollars. And a sticker.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "$25 + A STICKER",
+       "color": "#ffd23f",
+       "size": 100,
+       "word": "sticker"
+      }
+     ]
+    },
+    {
+     "text": "Danny, can I pay you in January? I'm better in January.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "speaker": "marina",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.58,
+       0.58
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marina",
+       "x": 0.58,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone",
+       "enter": "right"
+      }
+     ]
+    },
+    {
+     "text": "Nobody is better in January.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "January",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Oh, my girlfriend is coming too. And my cousin. And my cousin's dog.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "speaker": "lipe",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+1",
+       "color": "#5ee0ff",
+       "size": 110,
+       "word": "girlfriend",
+       "y": 380
+      },
+      {
+       "type": "label",
+       "text": "+2",
+       "color": "#5ee0ff",
+       "size": 120,
+       "word": "cousin",
+       "y": 520
+      },
+      {
+       "type": "label",
+       "text": "+3",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "dog",
+       "y": 680
+      }
+     ]
+    },
+    {
+     "text": "In one week, the group had fourteen people and a dog named Biscuit.",
+     "bg": "livingroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "14 PEOPLE + 1 DOG",
+       "color": "#ffd23f",
+       "size": 95,
+       "word": "fourteen"
+      }
+     ]
+    },
+    {
+     "text": "The house charged fifty dollars per extra guest. A hundred fifty for the dog. Three fifty for cleaning.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+ $800",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "cleaning",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "All on my card.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "punch": [
+      {
+       "word": "card",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "On the thirtieth, we got there. Six bedrooms. Fourteen people.",
+     "bg": "beach",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "lipe",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6 BEDROOMS",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "bedrooms"
+      }
+     ]
+    },
+    {
+     "text": "The guy who paid for the whole house got the hammock.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.72,
+       0.72
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "punch": [
+      {
+       "word": "hammock",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Then my phone rang.",
+     "bg": "beach",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "RIIING",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "rang"
+      }
+     ]
+    },
+    {
+     "text": "This is Gerald, the owner. Someone sent me a photo of you all. The contract says ten people, max. The fine is one thousand dollars.",
+     "bg": "frontdoor",
+     "trans": "whip",
+     "speaker": "geraldo",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "geraldo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MAX 10",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "max",
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "A thousand bucks. On my card.",
+     "bg": "beach",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FINE: $1,000",
+       "color": "#ff5a5a",
+       "size": 130,
+       "word": "thousand",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "Except nobody had posted anything. No stories. No photos.",
+     "bg": "beach",
+     "trans": "zoom",
+     "mood": "sunset",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      },
+      {
+       "id": "marina",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ]
+    },
+    {
+     "text": "So who sent the owner that photo? Part two drops tomorrow. Follow, or you'll never know.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "sunset",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 2 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "Part"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Someone in my own group chat snitched to the owner. And the fine was a thousand dollars.",
+     "bg": "beach",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "WHO DID IT?",
+       "color": "#ff5a5a",
+       "size": 130,
+       "word": "snitched"
+      }
+     ],
+     "card": {
+      "title": "THERE'S A SNITCH\nIN THE GROUP",
+      "sub": "...and I'll find them"
+     }
+    },
+    {
+     "text": "So I made a list of suspects.",
+     "bg": "kitchen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SUSPECTS",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "suspects"
+      }
+     ]
+    },
+    {
+     "text": "Suspect number one: Megan. She wanted to pay in January. If the trip got cancelled, she'd never pay at all.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.58,
+       0.58
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marina",
+       "x": 0.58,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "#1",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "one"
+      }
+     ]
+    },
+    {
+     "text": "Suspect number two: Toby. He owed me two hundred seventy five dollars and an apology.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.58,
+       0.58
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.58,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "#2",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "two"
+      }
+     ]
+    },
+    {
+     "text": "Suspect number three: Toby's cousin. Nobody knew his name. Not even Toby.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      },
+      {
+       "id": "lipe",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "#3",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "three"
+      }
+     ]
+    },
+    {
+     "text": "I questioned them one by one. In the kitchen. With the lights off.",
+     "bg": "kitchen",
+     "trans": "zoom",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      },
+      {
+       "id": "marina",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "punch": [
+      {
+       "word": "off",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Danny, I don't even know the address. You drove us here.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "marina",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marina",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "Me? I don't even have data on my phone.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "lipe",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Fair. He didn't have credit with me either.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "either",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "The only one helping me was Jess. My best friend since fifth grade.",
+     "bg": "beach",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "BEST FRIEND",
+       "color": "#5ee0ff",
+       "size": 120,
+       "word": "best"
+      }
+     ]
+    },
+    {
+     "text": "Relax. I'll help you collect from everyone. Spreadsheet, reminders, everything.",
+     "bg": "beach",
+     "trans": "cut",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SPREADSHEET",
+       "color": "#7CFC8A",
+       "size": 120,
+       "word": "Spreadsheet"
+      }
+     ]
+    },
+    {
+     "text": "Then she went for a swim. And left her phone on the chair.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ]
+    },
+    {
+     "text": "I wasn't going to look. I swear.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "face"
+      }
+     ],
+     "punch": [
+      {
+       "word": "swear",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "The screen lit up. A text from Gerald.",
+     "bg": "beach",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "GERALD",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "Gerald"
+      }
+     ]
+    },
+    {
+     "text": "Thanks for the photo, Jess. Say hi to your mom.",
+     "bg": "frontdoor",
+     "trans": "cut",
+     "speaker": "geraldo",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "geraldo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Say hi to your mom. Jess knew the owner.",
+     "bg": "beach",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "punch": [
+      {
+       "word": "knew",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "My best friend was the snitch.",
+     "bg": "beach",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TRAITOR",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "snitch",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "She came back from the water. Looked at me. Looked at her phone.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "phone"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down",
+       "enter": "right"
+      }
+     ]
+    },
+    {
+     "text": "I can explain. But not here. Midnight, at the hammock.",
+     "bg": "beach",
+     "trans": "cut",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "hammock",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Three hours until New Year's. Part three drops tomorrow. Follow so you don't miss it.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "sunset",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 3 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "Part"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "Midnight. Fireworks. And my best friend was about to explain why she snitched on me.",
+     "bg": "beach",
+     "trans": "fade",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "23:58",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "Midnight"
+      }
+     ],
+     "card": {
+      "title": "MY BEST FRIEND\nSNITCHED ON ME",
+      "sub": "...and she had a reason"
+     }
+    },
+    {
+     "text": "Gerald is my uncle. And there is no fine.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "UNCLE",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "uncle"
+      }
+     ]
+    },
+    {
+     "text": "There is no fine.",
+     "bg": "beach",
+     "trans": "flash",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake"
+      }
+     ],
+     "punch": [
+      {
+       "word": "fine",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "You were going to spend the whole year chasing these people. So I asked my uncle to scare them.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "scare",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "And it worked.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face"
+      }
+     ]
+    },
+    {
+     "text": "After that call, I got thirteen payments in seven minutes.",
+     "bg": "beach",
+     "trans": "zoom",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "13 PAYMENTS IN 7 MIN",
+       "color": "#7CFC8A",
+       "size": 110,
+       "word": "thirteen",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "Megan paid in December after all.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marina",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "phone",
+       "enter": "right"
+      }
+     ],
+     "punch": [
+      {
+       "word": "December",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Toby paid his three hundred. Plus twenty five more. He said it was interest.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "phone",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+ INTEREST",
+       "color": "#ffd23f",
+       "size": 120,
+       "word": "interest"
+      }
+     ]
+    },
+    {
+     "text": "The cousin paid too. And we finally found out his name is Wellington.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      },
+      {
+       "id": "lipe",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "WELLINGTON",
+       "color": "#5ee0ff",
+       "size": 130,
+       "word": "Wellington"
+      }
+     ]
+    },
+    {
+     "text": "I got every cent back. Three thousand two hundred.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "$3,200 ✓",
+       "color": "#7CFC8A",
+       "size": 140,
+       "word": "Three"
+      }
+     ]
+    },
+    {
+     "text": "Plus a thousand from the fine that didn't exist.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+ $1,000",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "thousand"
+      }
+     ]
+    },
+    {
+     "text": "That thousand goes back. Or it's the deposit for next year's house. Everyone votes.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "back",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Then she gave me three rules.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 RULES",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "rules"
+      }
+     ]
+    },
+    {
+     "text": "One: nobody puts the whole trip on their card. Two: everyone pays before you book. Three: bring a plus one, pay for the plus one.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "One",
+       "y": 380
+      },
+      {
+       "type": "label",
+       "text": "2",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "Two",
+       "y": 540
+      },
+      {
+       "type": "label",
+       "text": "3",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "Three",
+       "y": 700
+      }
+     ]
+    },
+    {
+     "text": "I wrote them down. And I'm never paying for fourteen people again.",
+     "bg": "livingroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "NEVER AGAIN",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "never"
+      }
+     ]
+    },
+    {
+     "text": "Three. Two. One.",
+     "bg": "beach",
+     "trans": "zoom",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "lipe",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3",
+       "color": "#ffd23f",
+       "size": 160,
+       "word": "Three",
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "2",
+       "color": "#ffd23f",
+       "size": 160,
+       "word": "Two",
+       "y": 600
+      },
+      {
+       "type": "label",
+       "text": "1",
+       "color": "#ff5a5a",
+       "size": 180,
+       "word": "One",
+       "y": 780
+      }
+     ]
+    },
+    {
+     "text": "Happy New Year. And for the first time, I did not sleep in the hammock.",
+     "bg": "beach",
+     "trans": "flash",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "HAPPY 2027!",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "Happy",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "Next year, Jess is organizing. And the hammock goes to Toby. Follow for a new story every day.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      },
+      {
+       "id": "lipe",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "Toby",
+       "z": 0.1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

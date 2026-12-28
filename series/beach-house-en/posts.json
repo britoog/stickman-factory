@@ -1,0 +1,27 @@
+{
+ "series": "beach-house-en",
+ "lang": "en-us",
+ "targets": [
+  "youtube"
+ ],
+ "parts": {
+  "1": {
+   "youtube": {
+    "title": "I Paid $3,200 To Sleep In A Hammock On New Year's Eve 🏖️ (Part 1)",
+    "text": "Eight friends, one beach house, and I said the worst sentence ever: \"I'll put it on my card.\"\nPart 2 drops tomorrow. Subscribe so you don't miss it!\n#animation #storytime #newyearseve #friends #funny #shorts"
+   }
+  },
+  "2": {
+   "youtube": {
+    "title": "There's A Snitch In Our Beach House Group Chat 🕵️ (Part 2)",
+    "text": "Someone told the owner. A thousand dollar fine. And the suspect list got personal.\nPart 3 tomorrow. Subscribe!\n#animation #storytime #newyearseve #friends #funny #shorts"
+   }
+  },
+  "3": {
+   "youtube": {
+    "title": "The Fine That Didn't Exist 🎆 (Part 3)",
+    "text": "My best friend snitched on me. And it was the best thing that happened all year.\nNew story every day. Subscribe!\n#animation #storytime #newyearseve #friends #funny #shorts"
+   }
+  }
+ }
+}

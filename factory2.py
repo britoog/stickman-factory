@@ -1026,6 +1026,54 @@ class BG:
         self.poly([(950, 1330), (1060, 1330), (1045, 1440), (965, 1440)], pot, shade(pot, 0.7), 4)
         self.bush(1005, 1340, 0.7)
 
+    def palm(self, x, y, s=1.0):
+        trunk = (150, 105, 65) if self.mood != "night" else (90, 70, 55)
+        for i in range(9):
+            yy = y - i * 70 * s
+            xx = x + math.sin(i * 0.35) * 26 * s
+            self.rr(xx - 26 * s, yy - 74 * s, xx + 26 * s, yy, 12, trunk, shade(trunk, 0.7), 3)
+        tx, ty = x + math.sin(8 * 0.35) * 26 * s, y - 640 * s
+        leaf = (60, 160, 80) if self.mood != "night" else (30, 75, 55)
+        for a in (-160, -125, -85, -50, -15, 20):
+            r = math.radians(a)
+            ex, ey = tx + math.cos(r) * 240 * s, ty + math.sin(r) * 120 * s + 60 * s
+            mx, my = tx + math.cos(r) * 120 * s, ty + math.sin(r) * 60 * s - 40 * s
+            self.poly([(tx, ty), (mx, my - 22 * s), (ex, ey), (mx, my + 22 * s)], leaf, shade(leaf, 0.7), 3)
+        self.palm_top = (tx, ty)
+
+    def bg_beach(self):
+        hz = 880
+        self.sky(hz)
+        sea = {"day": (40, 150, 200), "sunset": (110, 90, 150), "night": (20, 40, 80)}[self.mood]
+        self.d.rectangle(self.B(0, hz, W, 1180), fill=sea)
+        for i, y in enumerate(range(hz + 40, 1180, 55)):
+            for x in range(-60 + (i % 2) * 70, W, 140):
+                self.d.arc(self.B(x, y, x + 90, y + 26), 200, 340, fill=shade(sea, 1.25), width=int(5 * K))
+        sand = {"day": (240, 215, 160), "sunset": (225, 185, 140), "night": (120, 110, 105)}[self.mood]
+        self.poly([(-20, 1200), (300, 1170), (700, 1190), (W + 20, 1165), (W + 20, H + 20), (-20, H + 20)], sand)
+        self.poly([(-20, 1200), (300, 1170), (700, 1190), (W + 20, 1165), (W + 20, 1195), (700, 1222), (300, 1202), (-20, 1232)],
+                  (250, 250, 250) if self.mood != "night" else (170, 180, 200))
+        for _ in range(70):
+            x, y = self.rnd.uniform(0, W), self.rnd.uniform(1260, H)
+            self.ell(x - 4, y - 3, x + 4, y + 3, shade(sand, 0.85))
+        self.house(40, 1210, 400, 300, (250, 245, 235) if self.mood != "night" else (150, 140, 150), (60, 140, 170))
+        self.palm(760, 1290, 0.95)
+        self.palm(1010, 1270, 0.9)
+        a, b = self.palm_top, (790, 820)
+        # hammock between the palms
+        self.d.line([((785) * K, 870 * K), ((1015) * K, 850 * K)], fill=(120, 90, 60), width=int(5 * K))
+        self.poly([(790, 880), (900, 990), (1010, 862), (995, 900), (900, 1020), (805, 915)], (230, 80, 70), (160, 50, 45), 4)
+        for k in range(4):
+            x = 830 + k * 50
+            self.d.line([(x * K, (930 + abs(900 - x) * -0.2) * K), (x * K, (990 - abs(900 - x) * 0.6) * K)], fill=(255, 210, 63), width=int(5 * K))
+        if self.mood == "night":
+            for fx_, fy_, c in ((260, 300, (255, 210, 63)), (620, 210, (255, 90, 120)), (930, 380, (110, 220, 255)), (420, 520, (150, 255, 140))):
+                for k in range(14):
+                    r = math.radians(k * 360 / 14)
+                    self.d.line([((fx_ + math.cos(r) * 30) * K, (fy_ + math.sin(r) * 30) * K),
+                                 ((fx_ + math.cos(r) * 95) * K, (fy_ + math.sin(r) * 95) * K)], fill=c, width=int(6 * K))
+                self.ell(fx_ - 12, fy_ - 12, fx_ + 12, fy_ + 12, (255, 255, 255))
+
 
 _bg_cache = {}
 

@@ -1,0 +1,20 @@
+{
+ "produto": {
+  "code": "PPPBG19J",
+  "formato": "Produto Digital (Ebook, Vídeo, Webinário, Curso online, Site Membros ...)",
+  "categoria": "Investimentos e Finanças"
+ },
+ "imagem": "capa_produto.png",
+ "plano": {
+  "code": "PPLQQRCU7",
+  "preco": 27.0
+ },
+ "arquivo": {
+  "code": "PPFBBRG7",
+  "nome": "ebook.pdf",
+  "bytes": 674710
+ },
+ "status": "em configuração (falta enviar para análise no painel)",
+ "links_bloqueados": false,
+ "checkout": "https://go.perfectpay.com.br/PPU38CQIP1G"
+}

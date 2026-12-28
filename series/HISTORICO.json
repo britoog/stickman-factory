@@ -1,36 +1,150 @@
 {
  "_leia": "Registro de cada série publicada, da mais antiga para a mais nova. A rotina diária lê antes de escrever e acrescenta a série nova no fim. Regras em docs/ROTEIRO.md (Variedade).",
  "series": [
-  {"slug_pt": null, "slug_en": "water-war", "titulo": "The Water Gun War",
-   "area": "vizinhos", "cenario": "quintal e cerca", "gancho": "flash-forward", "virada": null,
-   "narrador": "eu", "piadas": ["perder guerra de água pra uma senhora de 70 anos", "arma de água precisava de pilha", "clique atrás de mim"],
-   "elenco": ["eu: camisa amarela, cabelo tigela", "vizinho Gary", "vovó"], "status": "só parte 1 (não publicada)"},
-  {"slug_pt": "primeiro-encontro", "slug_en": "first-date-en", "titulo": "Tentei cozinhar pra impressionar no primeiro encontro",
-   "area": "namoro/cozinha", "cenario": "cozinha e sala de jantar", "gancho": "flash-forward", "virada": "inimigo-salva",
-   "narrador": "eu", "piadas": ["mentir que sabe cozinhar", "risoto queimado chamado de 'técnica francesa'", "mãe da crush é chef",
-     "entregador de pizza grita o nome", "15 minutos e um limão vencem risoto de 400 reais"],
-   "elenco": ["Leo: camisa azul, cabelo tigela", "Júlia: camisa vermelha, cabelo longo", "Dona Célia: chef", "Seu Jorge: caixa", "Rafa", "entregador"],
-   "produto": "receitas-faceis (RECEITA)", "status": "publicada"},
-  {"slug_pt": "peru-de-natal", "slug_en": "christmas-turkey-en", "titulo": "Era só buscar o peru de Natal",
-   "area": "família/festa (Natal)", "cenario": "padaria, banheiro, sala com árvore de Natal, fachada do vizinho", "gancho": "frase-de-alguem", "virada": "erro-de-identidade",
-   "narrador": "eu (o filho)", "ritmo": "narração com muitas falas curtas de 4 personagens",
-   "piadas": ["peru assado vira peru cru congelado de 11 kg ('toc toc')", "descongelar com secador: 40 min, 2 cm", "etiqueta Tiago M. vs Tiago S.",
-     "o vizinho que reclamou em 4 páginas fica com o peru", "17 pessoas reclamaram do peru seco e comeram tudo", "avó de óculos escuros: 'menino, você tem forno?'",
-     "coxa de peru que sobrou vira decoração", "a mãe sabia desde as 11h: 'queria ver até onde você ia'"],
+  {
+   "slug_pt": null,
+   "slug_en": "water-war",
+   "titulo": "The Water Gun War",
+   "area": "vizinhos",
+   "cenario": "quintal e cerca",
+   "gancho": "flash-forward",
+   "virada": null,
+   "narrador": "eu",
+   "piadas": [
+    "perder guerra de água pra uma senhora de 70 anos",
+    "arma de água precisava de pilha",
+    "clique atrás de mim"
+   ],
+   "elenco": [
+    "eu: camisa amarela, cabelo tigela",
+    "vizinho Gary",
+    "vovó"
+   ],
+   "status": "só parte 1 (não publicada)"
+  },
+  {
+   "slug_pt": "primeiro-encontro",
+   "slug_en": "first-date-en",
+   "titulo": "Tentei cozinhar pra impressionar no primeiro encontro",
+   "area": "namoro/cozinha",
+   "cenario": "cozinha e sala de jantar",
+   "gancho": "flash-forward",
+   "virada": "inimigo-salva",
+   "narrador": "eu",
+   "piadas": [
+    "mentir que sabe cozinhar",
+    "risoto queimado chamado de 'técnica francesa'",
+    "mãe da crush é chef",
+    "entregador de pizza grita o nome",
+    "15 minutos e um limão vencem risoto de 400 reais"
+   ],
+   "elenco": [
+    "Leo: camisa azul, cabelo tigela",
+    "Júlia: camisa vermelha, cabelo longo",
+    "Dona Célia: chef",
+    "Seu Jorge: caixa",
+    "Rafa",
+    "entregador"
+   ],
+   "produto": "receitas-faceis (RECEITA)",
+   "status": "publicada"
+  },
+  {
+   "slug_pt": "peru-de-natal",
+   "slug_en": "christmas-turkey-en",
+   "titulo": "Era só buscar o peru de Natal",
+   "area": "família/festa (Natal)",
+   "cenario": "padaria, banheiro, sala com árvore de Natal, fachada do vizinho",
+   "gancho": "frase-de-alguem",
+   "virada": "erro-de-identidade",
+   "narrador": "eu (o filho)",
+   "ritmo": "narração com muitas falas curtas de 4 personagens",
+   "piadas": [
+    "peru assado vira peru cru congelado de 11 kg ('toc toc')",
+    "descongelar com secador: 40 min, 2 cm",
+    "etiqueta Tiago M. vs Tiago S.",
+    "o vizinho que reclamou em 4 páginas fica com o peru",
+    "17 pessoas reclamaram do peru seco e comeram tudo",
+    "avó de óculos escuros: 'menino, você tem forno?'",
+    "coxa de peru que sobrou vira decoração",
+    "a mãe sabia desde as 11h: 'queria ver até onde você ia'"
+   ],
    "fala_final": "Eu aceitei. Mas dessa vez, eu vou ler a etiqueta.",
-   "elenco": ["Tiago: suéter vermelho com listra branca, cabelo curto preto", "Dona Neide: blusa verde com cinto amarelo, cabelo curto grisalho",
-     "Seu Nonato: camisa branca, boné azul", "Tiagão: camisa roxa, cabelo tigela loiro, barba ruiva, grande", "Dona Zizi: blusa rosa, coque branco, óculos escuros"],
-   "produto": "receitas-faceis (QUERO) - sobrecoxa assada com batatas", "status": "publicada"},
-  {"slug_pt": "vovo-casa-inteligente", "slug_en": "smart-grandpa-en", "titulo": "Meu neto deixou a minha casa inteligente",
-   "area": "tecnologia", "cenario": "escritório com janela, quintal ao amanhecer, cerca da vizinha, rua", "gancho": "objeto-misterioso", "virada": "ironia",
-   "narrador": "o avô de 84 anos (não é o 'eu' jovem)", "ritmo": "semana em lista (terça/quarta/quinta), assistente de voz como personagem sem corpo",
-   "piadas": ["lâmpada inteligente tranca o avô fora de casa de pijama", "vilã da novela grita 'apaga tudo' e a casa apaga", "'tá um forno aqui' e o ar vai a 16 °C",
-     "espirro faz a assistente ligar pro médico", "'que vontade de tirar férias' ativa modo férias até 02/01", "assistente chama a polícia por movimento suspeito (era ele)",
-     "neto cadastrou a si mesmo como morador", "enquete do bairro: é ou não é o Osvaldo? (perdeu, 60%)", "vizinha fofoqueira tinha filmado o tutorial pela janela",
-     "vingança: avô deixa o neto 5 min no frio com o modo férias"],
+   "elenco": [
+    "Tiago: suéter vermelho com listra branca, cabelo curto preto",
+    "Dona Neide: blusa verde com cinto amarelo, cabelo curto grisalho",
+    "Seu Nonato: camisa branca, boné azul",
+    "Tiagão: camisa roxa, cabelo tigela loiro, barba ruiva, grande",
+    "Dona Zizi: blusa rosa, coque branco, óculos escuros"
+   ],
+   "produto": "receitas-faceis (QUERO) - sobrecoxa assada com batatas",
+   "status": "publicada"
+  },
+  {
+   "slug_pt": "vovo-casa-inteligente",
+   "slug_en": "smart-grandpa-en",
+   "titulo": "Meu neto deixou a minha casa inteligente",
+   "area": "tecnologia",
+   "cenario": "escritório com janela, quintal ao amanhecer, cerca da vizinha, rua",
+   "gancho": "objeto-misterioso",
+   "virada": "ironia",
+   "narrador": "o avô de 84 anos (não é o 'eu' jovem)",
+   "ritmo": "semana em lista (terça/quarta/quinta), assistente de voz como personagem sem corpo",
+   "piadas": [
+    "lâmpada inteligente tranca o avô fora de casa de pijama",
+    "vilã da novela grita 'apaga tudo' e a casa apaga",
+    "'tá um forno aqui' e o ar vai a 16 °C",
+    "espirro faz a assistente ligar pro médico",
+    "'que vontade de tirar férias' ativa modo férias até 02/01",
+    "assistente chama a polícia por movimento suspeito (era ele)",
+    "neto cadastrou a si mesmo como morador",
+    "enquete do bairro: é ou não é o Osvaldo? (perdeu, 60%)",
+    "vizinha fofoqueira tinha filmado o tutorial pela janela",
+    "vingança: avô deixa o neto 5 min no frio com o modo férias"
+   ],
    "fala_final": "Agora, quem precisa de tutorial nessa família, é ele.",
-   "elenco": ["Seu Osvaldo: careca, barba branca, óculos redondos, camisa marrom com listra bege", "Caio: camisa ciano, cabelo espetado preto",
-     "Sargento Rita: farda azul-marinho com cinto amarelo, coque preto", "Dona Lurdes: blusa verde-clara, cabelo longo ruivo, sempre com celular", "Nina: assistente de voz (sem corpo)"],
-   "produto": null, "status": "publicada"}
+   "elenco": [
+    "Seu Osvaldo: careca, barba branca, óculos redondos, camisa marrom com listra bege",
+    "Caio: camisa ciano, cabelo espetado preto",
+    "Sargento Rita: farda azul-marinho com cinto amarelo, coque preto",
+    "Dona Lurdes: blusa verde-clara, cabelo longo ruivo, sempre com celular",
+    "Nina: assistente de voz (sem corpo)"
+   ],
+   "produto": null,
+   "status": "publicada"
+  },
+  {
+   "slug_pt": "casa-de-praia",
+   "slug_en": "beach-house-en",
+   "titulo": "Era só dividir a casa de praia",
+   "area": "dinheiro/viagem/festa (Réveillon)",
+   "cenario": "sala do Diego, casa de praia com rede e fogos, cozinha à noite, porta do dono",
+   "gancho": "numero-absurdo",
+   "virada": "aliado-trai (parte 2) + revelacao (parte 3)",
+   "narrador": "eu (o amigo que organizou e pagou no cartão)",
+   "ritmo": "lista de suspeitos e interrogatório; contagem regressiva no final",
+   "piadas": [
+    "'deixa que eu pago no meu cartão, depois vocês me fazem o pix'",
+    "pix de R$ 50 e uma figurinha",
+    "'pode ser em janeiro? janeiro eu tô melhor' / 'ninguém tá melhor em janeiro'",
+    "namorada + primo + cachorro do primo: 14 pessoas e a Brisa",
+    "quem pagou a casa dorme na rede",
+    "primo sem nome (Wellington)",
+    "'não tenho crédito no celular' / nem comigo",
+    "'beijo pra sua mãe': o dono era tio da melhor amiga",
+    "multa inventada: 13 pix em 7 minutos",
+    "Lipe paga R$ 50 a mais e chama de juros"
+   ],
+   "fala_final": "Ano que vem, quem organiza é a Duda. E quem dorme na rede, é o Lipe.",
+   "elenco": [
+    "Diego: camisa laranja com listra creme, boné azul",
+    "Duda: camisa verde-água, coque castanho, óculos escuros",
+    "Lipe: camisa amarela com listra verde, cabelo espetado loiro",
+    "Marina: camisa rosa, cabelo longo preto",
+    "Seu Geraldo: camisa azul com cinto marrom, cabelo tigela grisalho"
+   ],
+   "produto": "janeiro-sem-aperto (QUERO)",
+   "status": "produzida 28/12; TikTok PT postado à mão"
+  }
  ]
 }

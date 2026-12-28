@@ -1,0 +1,2630 @@
+{
+ "title": "Era só dividir a casa de praia",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.08,
+ "pspeed": 1.08,
+ "characters": {
+  "me": {
+   "name": "DIEGO",
+   "role": "eu, o organizador",
+   "shirt": "#ff7043",
+   "stripe": "#ffe0b2",
+   "hair": "cap",
+   "cap": "#1565c0",
+   "skin": "#c68642",
+   "pants": "#3e2723"
+  },
+  "duda": {
+   "name": "DUDA",
+   "role": "a melhor amiga",
+   "shirt": "#26a69a",
+   "hair": "bun",
+   "hair_color": "#6d4c41",
+   "glasses": "sun",
+   "skin": "#f1c27d",
+   "pants": "#263238",
+   "voice": "pf_dora"
+  },
+  "lipe": {
+   "name": "LIPE",
+   "role": "o que deve",
+   "shirt": "#fdd835",
+   "stripe": "#43a047",
+   "hair": "spiky",
+   "hair_color": "#ffb300",
+   "skin": "#ffdbac",
+   "pants": "#1e88e5",
+   "voice": "pm_santa"
+  },
+  "marina": {
+   "name": "MARINA",
+   "role": "'pode ser em janeiro?'",
+   "shirt": "#ec407a",
+   "hair": "long",
+   "hair_color": "#212121",
+   "skin": "#8d5524",
+   "pants": "#5d4037",
+   "voice": "pf_dora"
+  },
+  "geraldo": {
+   "name": "SEU GERALDO",
+   "role": "o dono da casa",
+   "shirt": "#1e88e5",
+   "belt": "#795548",
+   "hair": "bowl",
+   "hair_color": "#9e9e9e",
+   "skin": "#e0ac69",
+   "pants": "#424242",
+   "voice": "pm_santa",
+   "pvoice": "cadu"
+  }
+ },
+ "product": {
+  "name": "Janeiro Sem Aperto: o guia pra organizar as contas do começo do ano e dividir despesas sem brigar",
+  "keyword": "QUERO",
+  "dir": "produtos/janeiro-sem-aperto"
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Eu paguei seis mil e quatrocentos reais pra passar o Ano Novo dormindo numa rede.",
+     "bg": "beach",
+     "trans": "fade",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "punch": [
+      {
+       "word": "rede",
+       "z": 0.1
+      }
+     ],
+     "card": {
+      "title": "PAGUEI R$ 6.400\nPRA UMA REDE",
+      "sub": "...no Ano Novo"
+     }
+    },
+    {
+     "text": "E tudo começou com uma mensagem no grupo: bora alugar uma casa na praia?",
+     "bg": "livingroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "BORA?",
+       "color": "#5ee0ff",
+       "size": 130,
+       "word": "bora"
+      }
+     ]
+    },
+    {
+     "text": "Oito amigos. Uma casa de quatro mil e oitocentos. Seiscentos pra cada.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 600 CADA",
+       "color": "#7CFC8A",
+       "size": 130,
+       "word": "Seiscentos"
+      }
+     ]
+    },
+    {
+     "text": "Deixa que eu pago no meu cartão. Depois vocês me fazem o pix.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "speaker": "me",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "punch": [
+      {
+       "word": "cartão",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Essa frase devia vir com aviso.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "⚠ AVISO",
+       "color": "#ff5a5a",
+       "size": 130,
+       "word": "aviso"
+      }
+     ]
+    },
+    {
+     "text": "Três pessoas pagaram no mesmo dia.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3/8",
+       "color": "#7CFC8A",
+       "size": 160,
+       "word": "Três"
+      }
+     ]
+    },
+    {
+     "text": "O Lipe mandou cinquenta reais. E uma figurinha.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 50 + FIGURINHA",
+       "color": "#ffd23f",
+       "size": 100,
+       "word": "figurinha"
+      }
+     ]
+    },
+    {
+     "text": "Diego, pode ser em janeiro? Janeiro eu tô melhor.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "speaker": "marina",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.58,
+       0.58
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marina",
+       "x": 0.58,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone",
+       "enter": "right"
+      }
+     ]
+    },
+    {
+     "text": "Ninguém tá melhor em janeiro.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "janeiro",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Ah, a minha namorada vai também. E o meu primo. E o cachorro do meu primo.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "speaker": "lipe",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+1",
+       "color": "#5ee0ff",
+       "size": 110,
+       "word": "namorada",
+       "y": 380
+      },
+      {
+       "type": "label",
+       "text": "+2",
+       "color": "#5ee0ff",
+       "size": 120,
+       "word": "primo",
+       "y": 520
+      },
+      {
+       "type": "label",
+       "text": "+3",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "cachorro",
+       "y": 680
+      }
+     ]
+    },
+    {
+     "text": "Em uma semana, o grupo tinha catorze pessoas e um cachorro chamado Brisa.",
+     "bg": "livingroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "14 PESSOAS + 1 CACHORRO",
+       "color": "#ffd23f",
+       "size": 95,
+       "word": "catorze"
+      }
+     ]
+    },
+    {
+     "text": "A casa cobrava cem reais por pessoa extra. Trezentos pelo cachorro. Setecentos de limpeza.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+ R$ 1.600",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "limpeza",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "Tudo no meu cartão.",
+     "bg": "livingroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "punch": [
+      {
+       "word": "cartão",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "No dia trinta, a gente chegou. Seis quartos. Catorze pessoas.",
+     "bg": "beach",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "lipe",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6 QUARTOS",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "quartos"
+      }
+     ]
+    },
+    {
+     "text": "Quem pagou a casa inteira ficou com a rede.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.72,
+       0.72
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "punch": [
+      {
+       "word": "rede",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Aí o meu celular tocou.",
+     "bg": "beach",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TRIIIM",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "tocou"
+      }
+     ]
+    },
+    {
+     "text": "Aqui é o Geraldo, o dono da casa. Me mandaram uma foto de vocês. O contrato diz dez pessoas, no máximo. A multa é de dois mil reais.",
+     "bg": "frontdoor",
+     "trans": "whip",
+     "speaker": "geraldo",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "geraldo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MÁX. 10",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "máximo",
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Dois mil. No meu cartão.",
+     "bg": "beach",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MULTA R$ 2.000",
+       "color": "#ff5a5a",
+       "size": 130,
+       "word": "Dois",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "Só que ninguém tinha postado nada. Nenhum story. Nenhuma foto.",
+     "bg": "beach",
+     "trans": "zoom",
+     "mood": "sunset",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      },
+      {
+       "id": "marina",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ]
+    },
+    {
+     "text": "Então quem mandou a foto pro dono da casa? Parte dois amanhã.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "sunset",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 2 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "Parte"
+      }
+     ]
+    },
+    {
+     "text": "Se o seu cartão também já virou o banco dos amigos, comenta quero, que eu te mando no direct o guia que eu escrevi depois dessa viagem.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "Quer saber quem foi o traidor? Me segue pra não perder a parte dois."
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Alguém do meu próprio grupo me dedurou pro dono da casa. E a multa era de dois mil reais.",
+     "bg": "beach",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "QUEM FOI?",
+       "color": "#ff5a5a",
+       "size": 130,
+       "word": "dedurou"
+      }
+     ],
+     "card": {
+      "title": "TEM UM TRAIDOR\nNO GRUPO",
+      "sub": "...e eu vou achar"
+     }
+    },
+    {
+     "text": "Então eu fiz uma lista de suspeitos.",
+     "bg": "kitchen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SUSPEITOS",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "suspeitos"
+      }
+     ]
+    },
+    {
+     "text": "Suspeita número um: Marina. Ela queria pagar em janeiro. Se a viagem acabasse, ela não pagava nunca.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.58,
+       0.58
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marina",
+       "x": 0.58,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "#1",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "um"
+      }
+     ]
+    },
+    {
+     "text": "Suspeito número dois: o Lipe. Ele me devia quinhentos e cinquenta reais e um pedido de desculpa.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.58,
+       0.58
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.58,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "#2",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "dois"
+      }
+     ]
+    },
+    {
+     "text": "Suspeito número três: o primo do Lipe. Ninguém sabia o nome dele. Nem o Lipe.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      },
+      {
+       "id": "lipe",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "#3",
+       "color": "#ff5a5a",
+       "size": 160,
+       "word": "três"
+      }
+     ]
+    },
+    {
+     "text": "Eu interroguei um por um. Na cozinha. Com a luz apagada.",
+     "bg": "kitchen",
+     "trans": "zoom",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      },
+      {
+       "id": "marina",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "punch": [
+      {
+       "word": "apagada",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Diego, eu nem sei o endereço da casa. Quem dirigiu foi você.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "marina",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marina",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "text": "Eu? Eu nem tenho crédito no celular.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "lipe",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Fazia sentido. Ele não tinha crédito nem comigo.",
+     "bg": "kitchen",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "comigo",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "A única que me ajudava era a Duda. Minha melhor amiga desde a quinta série.",
+     "bg": "beach",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MELHOR AMIGA",
+       "color": "#5ee0ff",
+       "size": 120,
+       "word": "melhor"
+      }
+     ]
+    },
+    {
+     "text": "Calma. Eu vou cobrar todo mundo com você. Planilha, pix, tudo.",
+     "bg": "beach",
+     "trans": "cut",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PLANILHA",
+       "color": "#7CFC8A",
+       "size": 120,
+       "word": "Planilha"
+      }
+     ]
+    },
+    {
+     "text": "Aí ela foi tomar banho de mar. E deixou o celular na cadeira.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ]
+    },
+    {
+     "text": "Eu não ia olhar. Juro.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "face"
+      }
+     ],
+     "punch": [
+      {
+       "word": "Juro",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "A tela acendeu. Mensagem do Geraldo.",
+     "bg": "beach",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "GERALDO",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "Geraldo"
+      }
+     ]
+    },
+    {
+     "text": "Valeu pela foto, Duda. Beijo pra sua mãe.",
+     "bg": "frontdoor",
+     "trans": "cut",
+     "speaker": "geraldo",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "geraldo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ]
+    },
+    {
+     "text": "Beijo pra sua mãe. A Duda conhecia o dono da casa.",
+     "bg": "beach",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "punch": [
+      {
+       "word": "conhecia",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Minha melhor amiga tinha me dedurado.",
+     "bg": "beach",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TRAIDORA",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "dedurado",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "Ela voltou do mar. Olhou pra mim. Olhou pro celular.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "phone"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down",
+       "enter": "right"
+      }
+     ]
+    },
+    {
+     "text": "Eu explico. Mas não aqui. Meia-noite, na rede.",
+     "bg": "beach",
+     "trans": "cut",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "rede",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Faltavam três horas pro Ano Novo. Parte três amanhã.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "sunset",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 3 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "Parte"
+      }
+     ]
+    },
+    {
+     "text": "E se você já pagou a conta da galera e ficou no prejuízo, comenta quero, que eu te mando no direct o guia pra organizar o dinheiro de janeiro.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "A explicação da Duda ninguém esperava. Me segue pra ver a parte três."
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "Meia-noite. Fogos. E a minha melhor amiga ia me explicar por que me dedurou.",
+     "bg": "beach",
+     "trans": "fade",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "23:58",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "Meia-noite"
+      }
+     ],
+     "card": {
+      "title": "MINHA AMIGA\nME DEDUROU",
+      "sub": "...e tinha um motivo"
+     }
+    },
+    {
+     "text": "O Geraldo é meu tio. E não existe multa nenhuma.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.65,
+       0.65
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.65,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIO",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "tio"
+      }
+     ]
+    },
+    {
+     "text": "Não existe multa.",
+     "bg": "beach",
+     "trans": "flash",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake"
+      }
+     ],
+     "punch": [
+      {
+       "word": "multa",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Você ia passar o ano inteiro cobrando esse povo. Então eu pedi pro meu tio dar um susto.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "susto",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "E o susto funcionou.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face"
+      }
+     ]
+    },
+    {
+     "text": "Depois daquela ligação, chegaram treze pix em sete minutos.",
+     "bg": "beach",
+     "trans": "zoom",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "13 PIX EM 7 MIN",
+       "color": "#7CFC8A",
+       "size": 110,
+       "word": "treze",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "A Marina pagou em dezembro mesmo.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marina",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "phone",
+       "enter": "right"
+      }
+     ],
+     "punch": [
+      {
+       "word": "dezembro",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "O Lipe pagou os seiscentos. E mais cinquenta. Ele disse que era juros.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "lipe",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "phone",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+ JUROS",
+       "color": "#ffd23f",
+       "size": 120,
+       "word": "juros"
+      }
+     ]
+    },
+    {
+     "text": "O primo pagou também. E a gente descobriu que o nome dele é Wellington.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      },
+      {
+       "id": "lipe",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "WELLINGTON",
+       "color": "#5ee0ff",
+       "size": 130,
+       "word": "Wellington"
+      }
+     ]
+    },
+    {
+     "text": "Eu tinha recebido tudo. Seis mil e quatrocentos.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 6.400 ✓",
+       "color": "#7CFC8A",
+       "size": 140,
+       "word": "Seis"
+      }
+     ]
+    },
+    {
+     "text": "E mais dois mil da multa que não existia.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+ R$ 2.000",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "dois"
+      }
+     ]
+    },
+    {
+     "text": "Esses dois mil você devolve. Ou vira o sinal da casa do ano que vem. Todo mundo decide junto.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "punch": [
+      {
+       "word": "devolve",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Aí ela me passou três regras.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "duda",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 REGRAS",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "regras"
+      }
+     ]
+    },
+    {
+     "text": "Um: ninguém paga a viagem de todo mundo no cartão. Dois: pix antes da reserva. Três: quem leva gente, paga pela gente.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "speaker": "duda",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "Um",
+       "y": 380
+      },
+      {
+       "type": "label",
+       "text": "2",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "Dois",
+       "y": 540
+      },
+      {
+       "type": "label",
+       "text": "3",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "Três",
+       "y": 700
+      }
+     ]
+    },
+    {
+     "text": "Eu anotei tudo. Depois virou um guia inteiro, com a fatura de janeiro, o IPVA, o material escolar e tudo que chega junto.",
+     "bg": "livingroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "JANEIRO",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "janeiro"
+      }
+     ]
+    },
+    {
+     "text": "Três. Dois. Um.",
+     "bg": "beach",
+     "trans": "zoom",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "duda",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "lipe",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3",
+       "color": "#ffd23f",
+       "size": 160,
+       "word": "Três",
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "2",
+       "color": "#ffd23f",
+       "size": 160,
+       "word": "Dois",
+       "y": 600
+      },
+      {
+       "type": "label",
+       "text": "1",
+       "color": "#ff5a5a",
+       "size": 180,
+       "word": "Um",
+       "y": 780
+      }
+     ]
+    },
+    {
+     "text": "Feliz Ano Novo. E pela primeira vez, eu não dormi na rede.",
+     "bg": "beach",
+     "trans": "flash",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FELIZ 2027!",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "Feliz",
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "Ano que vem, quem organiza é a Duda. E quem dorme na rede, é o Lipe.",
+     "bg": "beach",
+     "trans": "cut",
+     "mood": "night",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      },
+      {
+       "id": "lipe",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "Lipe",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Se janeiro também chega pesado aí na sua casa, comenta quero, que eu te mando no direct o guia Janeiro Sem Aperto, com as regras da Duda e todo o resto.",
+     "bg": "beach",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "mood": "night",
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "E segue aí, que amanhã tem história nova. Feliz Ano Novo."
+    }
+   ]
+  }
+ ]
+}

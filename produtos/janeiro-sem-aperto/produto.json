@@ -1,0 +1,33 @@
+{
+ "nome": "Janeiro Sem Aperto: o guia pra organizar as contas do começo do ano e dividir despesas sem brigar",
+ "nome_curto": "Janeiro Sem Aperto",
+ "descricao": "E-book em PDF (28 páginas) para atravessar janeiro sem susto: método em 4 passos, as contas que chegam juntas e a ordem certa de pagar, IPVA e IPTU à vista ou parcelado, material escolar (o que a escola não pode exigir), matrícula e mensalidade, como cancelar assinaturas esquecidas, a fatura de dezembro (rotativo, parcelamento ou empréstimo) com roteiro pra negociar com o banco, e dinheiro em grupo sem briga: regras pra viagem, rateio justo e mensagens prontas pra cobrar amigo. Inclui planilha do mês, calendário de vencimentos e checklist pra imprimir.",
+ "chamada": "O guia pra janeiro não pesar e ninguém mais virar o banco dos amigos (como o Diego da série).",
+ "serie": "Era só dividir a casa de praia",
+ "palavras": [
+  "QUERO"
+ ],
+ "preco": 27.0,
+ "garantia_dias": 7,
+ "formato_busca": [
+  "e-book",
+  "ebook",
+  "livro digital",
+  "digital"
+ ],
+ "categoria_busca": [
+  "finanças",
+  "finan",
+  "negócios",
+  "educacional"
+ ],
+ "imagem": "capa_produto.png",
+ "imagem_site": "mockup_3d.png",
+ "arquivo": "ebook.pdf",
+ "arquivo_titulo": "Janeiro Sem Aperto (PDF)",
+ "arquivo_descricao": "Guia completo: contas de começo de ano, fatura do cartão, dinheiro em grupo, planilha e calendário pra imprimir.",
+ "mensagem_email": "Oi! Obrigado pela compra 🗓️ O seu guia Janeiro Sem Aperto está no link de acesso deste e-mail. Sugestão: comece listando as contas (página 6) e fazendo a conta do que sobra (página 7), e imprima a planilha do mês (página 25). Qualquer dúvida, é só responder este e-mail.",
+ "url_venda": "https://britoog.github.io/stickman-factory/produtos/janeiro-sem-aperto/",
+ "pagina": "pagina.md",
+ "criado_em": "2026-12-28"
+}
