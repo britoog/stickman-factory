@@ -18,6 +18,7 @@ Regras:
 import datetime as dt
 import json
 import sys
+import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -71,12 +72,18 @@ def planejar(agora=None):
     agora = agora or dt.datetime.now(UTC)
     fila = carregar_fila()
     usados = {(p["plataforma"], p["due_at"]) for p in fila["posts"]}
-    por_dia = {}  # (plataforma, data UTC) -> posts; o Buffer limita o YouTube a 1 por dia (dia em UTC)
-    def dia_local(plat, iso):
-        return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(UTC).date()
+    # (plataforma, "utc"/"local", data) -> posts. O Buffer limita o YouTube a 1 por dia e já recusou posts
+    # pelas duas contagens (dia em UTC e dia no fuso local), então o limite vale para ambas.
+    por_dia = {}
+    def dias(plat, iso):
+        t = dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+        return [(plat, "utc", t.astimezone(UTC).date()),
+                (plat, "local", t.astimezone(ZoneInfo(CFG["canais"][plat]["fuso"])).date())]
+    def contar(plat, iso):
+        for k in dias(plat, iso):
+            por_dia[k] = por_dia.get(k, 0) + 1
     for p in fila["posts"]:
-        k = (p["plataforma"], dia_local(p["plataforma"], p["due_at"]))
-        por_dia[k] = por_dia.get(k, 0) + 1
+        contar(p["plataforma"], p["due_at"])
     ultimo = {}  # (serie, plataforma) -> due_at da última parte
     for p in fila["posts"]:
         k = (p["serie"], p["plataforma"])
@@ -101,11 +108,10 @@ def planejar(agora=None):
         for t in proximos_horarios(plat, desde):
             iso = t.isoformat().replace("+00:00", "Z")
             cap = CFG["canais"][plat].get("max_por_dia", 99)
-            if (plat, iso) not in usados and por_dia.get((plat, dia_local(plat, iso)), 0) < cap:
+            if (plat, iso) not in usados and all(por_dia.get(k, 0) < cap for k in dias(plat, iso)):
                 break
         usados.add((plat, iso))
-        k = (plat, dia_local(plat, iso))
-        por_dia[k] = por_dia.get(k, 0) + 1
+        contar(plat, iso)
         ultimo[(serie, plat)] = iso
         no_futuro[plat] = no_futuro.get(plat, 0) + 1
         plano.append({"serie": serie, "parte": parte, "plataforma": plat,
@@ -138,6 +144,19 @@ def hospedar(plano, agora=None):
     return disp
 
 
+def criar_com_espera(buffer, inp, esperas=(20, 40, 60, 90)):
+    """Logo depois do push no branch `midia`, o Buffer pode ainda não conseguir ler o vídeo.
+    Só esse erro é repetido (o post não foi criado); qualquer outro para a execução."""
+    for espera in (*esperas, None):
+        try:
+            return buffer.criar_post(inp)
+        except buffer.BufferError as e:
+            if espera is None or "could not be read" not in str(e):
+                raise
+            print(f"  vídeo ainda não legível pelo Buffer; nova tentativa em {espera}s", flush=True)
+            time.sleep(espera)
+
+
 def enviar(plano):
     import buffer
     import hospedagem
@@ -155,7 +174,7 @@ def enviar(plano):
         leg = item["legenda"]
         texto, titulo = (leg["text"], leg["title"]) if isinstance(leg, dict) else (leg, None)
         inp = buffer.montar_input(plat, c, texto, url, item["due_at"], titulo)
-        post = buffer.criar_post(inp)
+        post = criar_com_espera(buffer, inp)
         fila["posts"].append({k: item[k] for k in ("serie", "parte", "plataforma", "due_at")}
                              | {"buffer_id": post["id"], "video": url} | ({"variante": var} if var else {}))
         salvar_fila(fila)  # salva a cada post: se cair no meio, não duplica
