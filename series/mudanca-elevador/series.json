@@ -1,0 +1,3094 @@
+{
+ "title": "Era só uma mudança",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.08,
+ "pspeed": 1.08,
+ "product": {
+  "name": "Mudança Sem Caos: o guia pra planejar, embalar e mudar de casa sem perder nada (nem a paciência)",
+  "keyword": "QUERO",
+  "dir": "produtos/mudanca-sem-caos"
+ },
+ "characters": {
+  "me": {
+   "name": "SEU VALDIR",
+   "role": "eu, o porteiro",
+   "shirt": "#90a4ae",
+   "stripe": "#37474f",
+   "hair": "short",
+   "hair_color": "#5d4037",
+   "beard": "#6d4c41",
+   "skin": "#a86b3c",
+   "pants": "#263238"
+  },
+  "bia": {
+   "name": "BIA",
+   "role": "a moça do 7º andar",
+   "shirt": "#ab6fd6",
+   "stripe": "#fff3e0",
+   "hair": "bun",
+   "hair_color": "#a01f55",
+   "skin": "#e8b98f",
+   "pants": "#455a8f",
+   "voice": "pf_dora"
+  },
+  "nando": {
+   "name": "NANDO",
+   "role": "o amigo da Kombi",
+   "shirt": "#9ccc3c",
+   "belt": "#5d4037",
+   "hair": "spiky",
+   "hair_color": "#4e342e",
+   "beard": "#4e342e",
+   "skin": "#f1c9a0",
+   "pants": "#8d6e63",
+   "voice": "pm_santa"
+  },
+  "marlene": {
+   "name": "DONA MARLENE",
+   "role": "a síndica",
+   "shirt": "#8e244d",
+   "belt": "#d4af37",
+   "hair": "long",
+   "hair_color": "#eceff1",
+   "glasses": "round",
+   "skin": "#d9a27a",
+   "pants": "#3a2230",
+   "voice": "pf_dora"
+  },
+  "v1": {
+   "shirt": "#ffcc80",
+   "hair": "none",
+   "glasses": "round",
+   "skin": "#8d5524",
+   "pants": "#546e7a"
+  },
+  "v2": {
+   "shirt": "#4fc3f7",
+   "stripe": "#e1f5fe",
+   "hair": "long",
+   "hair_color": "#d7a84a",
+   "skin": "#ffdbac",
+   "pants": "#6a1b9a"
+  },
+  "v3": {
+   "shirt": "#a1887f",
+   "hair": "bowl",
+   "hair_color": "#37474f",
+   "beard": "#546e7a",
+   "skin": "#c68642",
+   "pants": "#212121"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Eu tenho doze minutos pra tirar um sofá do elevador. E tem uma moça presa atrás dele.",
+     "bg": "lobbyopen",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.17,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "presa",
+       "z": 0.1
+      }
+     ],
+     "card": {
+      "title": "12 MINUTOS\n1 SOFÁ PRESO",
+      "sub": "...e uma moça atrás dele"
+     },
+     "pause": 0.22
+    },
+    {
+     "text": "Eu sou o Valdir. Porteiro desse prédio há vinte e dois anos. E hoje era só uma mudança.",
+     "bg": "lobby",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "ERA SÓ UMA MUDANÇA",
+       "color": "#ffd23f",
+       "size": 100,
+       "word": "só"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Duas horas antes. A Bia ia morar no sétimo andar. Elevador reservado, das dez ao meio-dia.",
+     "bg": "lobby",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "bia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "10:00 → 12:00",
+       "color": "#5ee0ff",
+       "size": 120,
+       "word": "dez"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Meio-dia e um, é multa. Quatrocentos reais. Página trinta e um do regulamento.",
+     "bg": "frontdesk",
+     "trans": "whip",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MULTA: R$ 400",
+       "color": "#ff5a5a",
+       "size": 120,
+       "word": "Quatrocentos"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Dez horas, nada. Dez e meia, nada. Dez e quarenta, chegou uma Kombi.",
+     "bg": "garage",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "10:40",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "quarenta"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Caminhão pra quê? Cabe tudo na Kombi.",
+     "bg": "garage",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "O Nando é o amigo que tem Kombi. Todo mundo tem um. E todo mundo se arrepende.",
+     "bg": "garage",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      },
+      {
+       "id": "nando",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "arrepende",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "São só doze caixas, seu Valdir. Rapidinho.",
+     "bg": "garage",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "12 CAIXAS",
+       "color": "#7CFC8A",
+       "size": 130,
+       "word": "doze"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Eu contei cinquenta e três.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.66,
+       "y": 0.84,
+       "s": 1.25,
+       "text": "DIVERSOS"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "53",
+       "color": "#ff5a5a",
+       "size": 190,
+       "word": "cinquenta"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "E em quarenta delas tava escrita a mesma palavra: diversos.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.62,
+       "y": 0.84,
+       "s": 1.25,
+       "text": "DIVERSOS"
+      }
+     ],
+     "punch": [
+      {
+       "word": "diversos",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Relaxa. Essa aqui é leve.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "carton"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Era a dos livros.",
+     "bg": "frontdesk",
+     "trans": "flash",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "carton",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Onze e meia, veio o sofá. Três lugares. O elevador tem um e meio.",
+     "bg": "lobbyopen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.17,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "nando",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.87,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 LUGARES",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "Três"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Eu medi, tá? Um metro e noventa.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Mediu o sofá. Não mediu o elevador.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "down"
+      }
+     ],
+     "punch": [
+      {
+       "word": "elevador",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Inclina. Gira. Agora empurra!",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "nando",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point",
+       "anim": "shake"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9,
+       "anim": "shake"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Ele empurrou. Com a Bia do lado de dentro.",
+     "bg": "lobbyopen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CRAC",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "empurrou",
+       "sfx": "boom"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Onze e quarenta e oito. O sofá não entra, não sai, e a dona Marlene vem vindo com a prancheta.",
+     "bg": "lobbyopen",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "sad",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.17,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "marlene",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard",
+       "enter": "right"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "11:48",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "Onze"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Foi aí que uma das caixas miou.",
+     "bg": "frontdesk",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.66,
+       "y": 0.84,
+       "s": 1.25,
+       "text": "DIVERSOS",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MIAU",
+       "color": "#ffd23f",
+       "size": 170,
+       "word": "miou"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Seu Valdir, eu não tenho gato.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "gato",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Quarenta caixas iguais, e uma delas mia. Na parte dois, eu abro.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.68,
+       "y": 0.84,
+       "s": 1.25,
+       "text": "DIVERSOS"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 2 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "parte"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Se você vai se mudar, ou conhece alguém que vai, comenta quero. Eu te mando no direct o guia pra mudança não virar isso aqui.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "De quem é esse gato? Me segue, que amanhã a gente descobre."
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Quarenta caixas escritas diversos. Uma delas tá miando. E a síndica tá a dez passos de mim.",
+     "bg": "frontdesk",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "marlene",
+       "x": 0.87,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.53,
+       "y": 0.84,
+       "s": 0.95,
+       "text": "DIVERSOS",
+       "anim": "shake"
+      }
+     ],
+     "card": {
+      "title": "UMA CAIXA\nTÁ MIANDO",
+      "sub": "...e a síndica ouviu"
+     },
+     "pause": 0.22
+    },
+    {
+     "text": "Valdir. Que barulho foi esse?",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Eu olhei pro Nando. O Nando olhou pra mim.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "nando",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Miau.",
+     "bg": "frontdesk",
+     "trans": "zoom",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "...MIAU?",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "Miau"
+      }
+     ],
+     "pause": 0.6
+    },
+    {
+     "text": "Vinte e dois anos de portaria. Eu nunca passei tanta vergonha.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Onze e cinquenta e dois. O senhor tem oito minutos.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "8 MINUTOS",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "oito"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "O plano era simples. Achar o gato, soltar o sofá, salvar a Bia.",
+     "bg": "lobbyopen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "sad",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.17,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      },
+      {
+       "id": "nando",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1. GATO",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "gato",
+       "y": 340
+      },
+      {
+       "type": "label",
+       "text": "2. SOFÁ",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "sofá",
+       "y": 460
+      },
+      {
+       "type": "label",
+       "text": "3. BIA",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "Bia",
+       "y": 580
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Primeira caixa: um ventilador, um xampu aberto e meio quebra-cabeça.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "carton"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.8,
+       "y": 0.84,
+       "s": 1.1,
+       "text": "DIVERSOS"
+      }
+     ],
+     "punch": [
+      {
+       "word": "xampu",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Segunda caixa: trinta e sete potes de plástico. Nenhuma tampa.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "carton"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "37 POTES, 0 TAMPAS",
+       "color": "#ffd23f",
+       "size": 85,
+       "word": "Nenhuma"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Gente! A chave do apartamento também tá numa caixa!",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "chave",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Eu perguntei qual. Eu não devia ter perguntado.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Na de diversos.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Aí os vizinhos começaram a chegar. Cada um com uma opinião.",
+     "bg": "lobbyopen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "v1",
+       "x": 0.12,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      },
+      {
+       "id": "v2",
+       "x": 0.88,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "O do quinto trouxe óleo de cozinha. A do nono trouxe um pé de cabra. O do terceiro trouxe uma cadeira, e sentou pra assistir.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold"
+      },
+      {
+       "id": "v2",
+       "x": 0.52,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "up"
+      },
+      {
+       "id": "v3",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "ÓLEO",
+       "color": "#ffd23f",
+       "size": 95,
+       "word": "óleo",
+       "y": 340
+      },
+      {
+       "type": "label",
+       "text": "PÉ DE CABRA",
+       "color": "#ffd23f",
+       "size": 95,
+       "word": "cabra",
+       "y": 460
+      },
+      {
+       "type": "label",
+       "text": "CADEIRA",
+       "color": "#7CFC8A",
+       "size": 95,
+       "word": "cadeira",
+       "y": 580
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Dezenove pessoas na portaria. Alguém passou café. Uma senhora da rua entrou na fila sem saber do que era.",
+     "bg": "frontdesk",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      },
+      {
+       "id": "v2",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "19 PESSOAS",
+       "color": "#ff5a5a",
+       "size": 130,
+       "word": "Dezenove"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "No três, todo mundo empurra! Três!",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      },
+      {
+       "id": "nando",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "up",
+       "anim": "shake"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9,
+       "anim": "shake"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "O sofá entrou inteiro. A porta fechou. Todo mundo bateu palma.",
+     "bg": "lobby",
+     "trans": "flash",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "nando",
+       "x": 0.52,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "v2",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "punch": [
+      {
+       "word": "fechou",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "E o elevador subiu. Com a Bia dentro. E parou entre o terceiro e o quarto andar.",
+     "bg": "lobbystuck",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PAROU",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "parou",
+       "sfx": "boom"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Meio-dia em ponto.",
+     "bg": "lobbystuck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "12:00",
+       "color": "#ff5a5a",
+       "size": 180,
+       "word": "ponto"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "E lá no canto, uma caixa abriu sozinha.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.45,
+       "y": 0.84,
+       "s": 1.1,
+       "text": "DIVERSOS"
+      },
+      {
+       "type": "cat",
+       "x": 0.76,
+       "y": 0.91,
+       "s": 1.1,
+       "word": "abriu"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Fubá?",
+     "bg": "frontdesk",
+     "trans": "flash",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "speed": 0.95,
+     "pause": 0.6
+    },
+    {
+     "text": "A síndica sabe o nome do gato. Por que ela sabe o nome do gato? Amanhã, na parte três.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "marlene",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "cat",
+       "x": 0.53,
+       "y": 0.86,
+       "s": 0.8
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 3 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "três"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "E pra sua mudança não ter quarenta caixas de diversos, comenta quero. Vai no direct o guia com as etiquetas prontas pra imprimir.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "O segredo da síndica sai amanhã. Me segue pra ver a parte três.",
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.8,
+       "y": 0.84,
+       "s": 1.0,
+       "text": "DIVERSOS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "A síndica mais brava do bairro tá no meio da minha portaria, abraçada num gato, chorando.",
+     "bg": "frontdesk",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "marlene",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "cat"
+      }
+     ],
+     "card": {
+      "title": "A SÍNDICA TINHA\nUM SEGREDO",
+      "sub": "...de quatro patas"
+     },
+     "pause": 0.22
+    },
+    {
+     "text": "Ele fugiu hoje de manhã. Eu revirei o prédio inteiro.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "cat"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Ela não tava vigiando a mudança. Tava procurando o gato. E ele, dormindo numa caixa aberta.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.78,
+       "y": 0.84,
+       "s": 1.0,
+       "text": "DIVERSOS"
+      }
+     ],
+     "punch": [
+      {
+       "word": "gato",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "E não pediu ajuda, porque existe uma regra: bicho sem cadastro, multa de quatrocentos reais.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PÁGINA 32",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "regra"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "A regra é dela.",
+     "bg": "frontdesk",
+     "trans": "zoom",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "cat"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "text": "Valdir, você não viu gato nenhum.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "cat"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Dona Marlene, eu carrego a ração dele faz seis anos.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "me",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6 ANOS",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "seis"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Oi! Eu ainda tô aqui no elevador!",
+     "bg": "carstuck",
+     "trans": "flash",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "angry",
+       "pose": "up"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "O técnico desceu o elevador em vinte minutos. A Bia saiu. O sofá, não.",
+     "bg": "lobbyopen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.18,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "sofá",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Empurra de novo?",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Ninguém empurra mais nada.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Antes de ser síndica, a dona Marlene trabalhou onze anos com mudança. No caminhão do pai.",
+     "bg": "garage",
+     "trans": "zoom",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "11 ANOS",
+       "color": "#7CFC8A",
+       "size": 140,
+       "word": "onze",
+       "sfx": "boom"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Sofá não se empurra. Sofá se desmonta. Quatro pés, dois parafusos, e ele entra em pé.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.42,
+       "y": 0.84,
+       "s": 0.9,
+       "rot": 90
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Nove minutos. O sofá tava no sétimo andar.",
+     "bg": "newapt",
+     "trans": "whip",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "nando",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.52,
+       "y": 0.84,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "9 MINUTOS",
+       "color": "#7CFC8A",
+       "size": 140,
+       "word": "Nove"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "E a chave? Tava no bolso do Nando. Desde as dez da manhã.",
+     "bg": "newapt",
+     "trans": "cut",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "face"
+      }
+     ],
+     "punch": [
+      {
+       "word": "bolso",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Agora toda caixa leva três coisas: o cômodo, o número e o que tem dentro.",
+     "bg": "newapt",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.34,
+       "y": 0.88,
+       "s": 0.95,
+       "text": "COZINHA 1/9"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CÔMODO",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "cômodo",
+       "y": 340
+      },
+      {
+       "type": "label",
+       "text": "NÚMERO",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "número",
+       "y": 460
+      },
+      {
+       "type": "label",
+       "text": "CONTEÚDO",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "dentro",
+       "y": 580
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "E a palavra diversos tá proibida nesse prédio.",
+     "bg": "newapt",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PROIBIDO",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "proibida"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "As multas? Quatrocentos do sofá, quatrocentos do gato. Ela rasgou as duas.",
+     "bg": "frontdesk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "marlene",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "cat",
+       "x": 0.53,
+       "y": 0.89,
+       "s": 0.8
+      }
+     ],
+     "punch": [
+      {
+       "word": "rasgou",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Ela tinha um caderno com tudo anotado: o que medir, o que embalar primeiro, o que levar na primeira noite. Virou guia.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Isso faz três semanas. A Bia tá ótima. O gato tem cadastro. E a Kombi continua na minha garagem.",
+     "bg": "garage",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      },
+      {
+       "id": "nando",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 SEMANAS",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "três"
+      }
+     ],
+     "punch": [
+      {
+       "word": "garagem",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Vai mudar? Comenta quero, que o guia Mudança Sem Caos chega no seu direct.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.38,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "tiktok_text": "Gostou da portaria? Me segue, que sempre tem alguém chegando com história.",
+     "props": [
+      {
+       "type": "cat",
+       "x": 0.75,
+       "y": 0.89,
+       "s": 0.9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

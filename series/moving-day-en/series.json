@@ -1,0 +1,3001 @@
+{
+ "title": "It was just moving day",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "characters": {
+  "me": {
+   "name": "WALTER",
+   "role": "me, the doorman",
+   "shirt": "#90a4ae",
+   "stripe": "#37474f",
+   "hair": "short",
+   "hair_color": "#5d4037",
+   "beard": "#6d4c41",
+   "skin": "#a86b3c",
+   "pants": "#263238"
+  },
+  "bia": {
+   "name": "BEA",
+   "role": "7th floor",
+   "shirt": "#ab6fd6",
+   "stripe": "#fff3e0",
+   "hair": "bun",
+   "hair_color": "#a01f55",
+   "skin": "#e8b98f",
+   "pants": "#455a8f",
+   "voice": "af_heart"
+  },
+  "nando": {
+   "name": "NATE",
+   "role": "the friend with a van",
+   "shirt": "#9ccc3c",
+   "belt": "#5d4037",
+   "hair": "spiky",
+   "hair_color": "#4e342e",
+   "beard": "#4e342e",
+   "skin": "#f1c9a0",
+   "pants": "#8d6e63",
+   "voice": "am_puck"
+  },
+  "marlene": {
+   "name": "MRS. MARLOW",
+   "role": "building president",
+   "shirt": "#8e244d",
+   "belt": "#d4af37",
+   "hair": "long",
+   "hair_color": "#eceff1",
+   "glasses": "round",
+   "skin": "#d9a27a",
+   "pants": "#3a2230",
+   "voice": "bf_emma"
+  },
+  "v1": {
+   "shirt": "#ffcc80",
+   "hair": "none",
+   "glasses": "round",
+   "skin": "#8d5524",
+   "pants": "#546e7a"
+  },
+  "v2": {
+   "shirt": "#4fc3f7",
+   "stripe": "#e1f5fe",
+   "hair": "long",
+   "hair_color": "#d7a84a",
+   "skin": "#ffdbac",
+   "pants": "#6a1b9a"
+  },
+  "v3": {
+   "shirt": "#a1887f",
+   "hair": "bowl",
+   "hair_color": "#37474f",
+   "beard": "#546e7a",
+   "skin": "#c68642",
+   "pants": "#212121"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "I have twelve minutes to get a couch out of this elevator. And there's a girl stuck behind it.",
+     "bg": "lobbyopen",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.17,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "stuck",
+       "z": 0.1
+      }
+     ],
+     "card": {
+      "title": "12 MINUTES\n1 STUCK COUCH",
+      "sub": "...and a girl behind it"
+     },
+     "pause": 0.22
+    },
+    {
+     "text": "I'm Walter. Doorman in this building for twenty-two years. And today was just a moving day.",
+     "bg": "lobby",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "JUST A MOVING DAY",
+       "color": "#ffd23f",
+       "size": 100,
+       "word": "just"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Two hours earlier. Bea was moving into the seventh floor. Elevator booked, ten to noon.",
+     "bg": "lobby",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "bia",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "10:00 → 12:00",
+       "color": "#5ee0ff",
+       "size": 120,
+       "word": "ten"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Twelve oh one, it's a fine. Two hundred dollars. Page thirty-one of the rulebook.",
+     "bg": "frontdesk",
+     "trans": "whip",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "FINE: $200",
+       "color": "#ff5a5a",
+       "size": 120,
+       "word": "Two"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Ten o'clock, nothing. Ten thirty, nothing. Ten forty, a very old van.",
+     "bg": "garage",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "10:40",
+       "color": "#ffd23f",
+       "size": 150,
+       "word": "forty"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Who needs a truck? It all fits in the van.",
+     "bg": "garage",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Nate is the friend with a van. Everybody has one. And everybody regrets it.",
+     "bg": "garage",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      },
+      {
+       "id": "nando",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "punch": [
+      {
+       "word": "regrets",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "It's only twelve boxes, Walter. Super quick.",
+     "bg": "garage",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "12 BOXES",
+       "color": "#7CFC8A",
+       "size": 130,
+       "word": "twelve"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "I counted fifty-three.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.66,
+       "y": 0.84,
+       "s": 1.25,
+       "text": "MISC"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "53",
+       "color": "#ff5a5a",
+       "size": 190,
+       "word": "fifty-three"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "And forty of them had the same label: miscellaneous.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.62,
+       "y": 0.84,
+       "s": 1.25,
+       "text": "MISC"
+      }
+     ],
+     "punch": [
+      {
+       "word": "miscellaneous",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Relax. This one's light.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "carton"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "It was the books.",
+     "bg": "frontdesk",
+     "trans": "flash",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "carton",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Eleven thirty, the couch. It seats three. The elevator seats one and a half.",
+     "bg": "lobbyopen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.17,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "nando",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.87,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "SEATS 3",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "three"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "I measured it, okay? Six foot three.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "She measured the couch. Not the elevator.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "down"
+      }
+     ],
+     "punch": [
+      {
+       "word": "elevator",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Tilt it. Turn it. Now push!",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "nando",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point",
+       "anim": "shake"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9,
+       "anim": "shake"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "He pushed. With Bea on the inside.",
+     "bg": "lobbyopen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CRUNCH",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "pushed",
+       "sfx": "boom"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Eleven forty-eight. The couch won't go in, won't come out, and Mrs. Marlow is coming with her clipboard.",
+     "bg": "lobbyopen",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "sad",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.17,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "marlene",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard",
+       "enter": "right"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "11:48",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "Eleven"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "And that's when one of the boxes meowed.",
+     "bg": "frontdesk",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.66,
+       "y": 0.84,
+       "s": 1.25,
+       "text": "MISC",
+       "anim": "shake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "MEOW",
+       "color": "#ffd23f",
+       "size": 170,
+       "word": "meowed"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Walter... I don't have a cat.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "cat",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Forty identical boxes, and one of them meows. In part two, I start opening. Follow, so you're here for it.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.68,
+       "y": 0.84,
+       "s": 1.25,
+       "text": "MISC"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 2 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "part"
+      }
+     ],
+     "pause": 0.22
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Forty boxes labeled miscellaneous. One of them is meowing. And the building president is ten steps away.",
+     "bg": "frontdesk",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "marlene",
+       "x": 0.87,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.53,
+       "y": 0.84,
+       "s": 0.95,
+       "text": "MISC",
+       "anim": "shake"
+      }
+     ],
+     "card": {
+      "title": "ONE BOX\nIS MEOWING",
+      "sub": "...and she heard it"
+     },
+     "pause": 0.22
+    },
+    {
+     "text": "Walter. What was that noise?",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "I looked at Nate. Nate looked at me.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "nando",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Meow.",
+     "bg": "frontdesk",
+     "trans": "zoom",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "open"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "...MEOW?",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "Meow"
+      }
+     ],
+     "pause": 0.6
+    },
+    {
+     "text": "Twenty-two years at this door. I have never been so embarrassed.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Eleven fifty-two. You have eight minutes.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "8 MINUTES",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "eight"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "The plan was simple. Find the cat, free the couch, save Bea.",
+     "bg": "lobbyopen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "sad",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.17,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      },
+      {
+       "id": "nando",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "1. CAT",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "cat",
+       "y": 340
+      },
+      {
+       "type": "label",
+       "text": "2. COUCH",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "couch",
+       "y": 460
+      },
+      {
+       "type": "label",
+       "text": "3. BEA",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "Bea",
+       "y": 580
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "First box: a fan, an open shampoo, and half a jigsaw puzzle.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "carton"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.8,
+       "y": 0.84,
+       "s": 1.1,
+       "text": "MISC"
+      }
+     ],
+     "punch": [
+      {
+       "word": "shampoo",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Second box: thirty-seven plastic containers. Zero lids.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "carton"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "37 TUBS, 0 LIDS",
+       "color": "#ffd23f",
+       "size": 85,
+       "word": "Zero"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Guys! The apartment key is in one of those boxes too!",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "key",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "I asked which one. I should not have asked.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "The miscellaneous one.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Then the neighbors showed up. Each one with an opinion.",
+     "bg": "lobbyopen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "v1",
+       "x": 0.12,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      },
+      {
+       "id": "v2",
+       "x": 0.88,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips",
+       "enter": "right"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Fifth floor brought cooking oil. Ninth floor brought a crowbar. Third floor brought a chair, and sat down to watch.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold"
+      },
+      {
+       "id": "v2",
+       "x": 0.52,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "up"
+      },
+      {
+       "id": "v3",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "OIL",
+       "color": "#ffd23f",
+       "size": 95,
+       "word": "oil",
+       "y": 340
+      },
+      {
+       "type": "label",
+       "text": "CROWBAR",
+       "color": "#ffd23f",
+       "size": 95,
+       "word": "crowbar",
+       "y": 460
+      },
+      {
+       "type": "label",
+       "text": "CHAIR",
+       "color": "#7CFC8A",
+       "size": 95,
+       "word": "chair",
+       "y": 580
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Nineteen people in my lobby. Someone made coffee. A lady from the street got in line without knowing what for.",
+     "bg": "frontdesk",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      },
+      {
+       "id": "v2",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "19 PEOPLE",
+       "color": "#ff5a5a",
+       "size": 130,
+       "word": "Nineteen"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "On three, everybody push! Three!",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      },
+      {
+       "id": "nando",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "up",
+       "anim": "shake"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9,
+       "anim": "shake"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "The couch went all the way in. The doors closed. Everybody clapped.",
+     "bg": "lobby",
+     "trans": "flash",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "nando",
+       "x": 0.52,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "v2",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "punch": [
+      {
+       "word": "closed",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "And the elevator went up. With Bea inside. And stopped between the third and the fourth floor.",
+     "bg": "lobbystuck",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "STUCK",
+       "color": "#ff5a5a",
+       "size": 150,
+       "word": "stopped",
+       "sfx": "boom"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Twelve o'clock sharp.",
+     "bg": "lobbystuck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "12:00",
+       "color": "#ff5a5a",
+       "size": 180,
+       "word": "sharp"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "And over in the corner, one box opened by itself.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.45,
+       "y": 0.84,
+       "s": 1.1,
+       "text": "MISC"
+      },
+      {
+       "type": "cat",
+       "x": 0.76,
+       "y": 0.91,
+       "s": 1.1,
+       "word": "opened"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Biscuit?",
+     "bg": "frontdesk",
+     "trans": "flash",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "speed": 0.95,
+     "pause": 0.6
+    },
+    {
+     "text": "She knows the cat's name. Why does she know the cat's name? Tomorrow, in part three. Subscribe, I'll keep the door open.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "marlene",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "cat",
+       "x": 0.53,
+       "y": 0.86,
+       "s": 0.8
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 3 →",
+       "color": "#ffd23f",
+       "size": 140,
+       "word": "three"
+      }
+     ],
+     "pause": 0.22
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "The toughest building president in town is standing in my lobby, hugging a cat, crying.",
+     "bg": "frontdesk",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "marlene",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "cat"
+      }
+     ],
+     "card": {
+      "title": "SHE HAD\nA SECRET",
+      "sub": "...with four paws"
+     },
+     "pause": 0.22
+    },
+    {
+     "text": "He got out this morning. I searched the whole building.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "cat"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "She was never watching the move. She was looking for her cat. And he was asleep inside an open box.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.78,
+       "y": 0.84,
+       "s": 1.0,
+       "text": "MISC"
+      }
+     ],
+     "punch": [
+      {
+       "word": "cat",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "So why not ask for help? Because there's a rule: unregistered pet, two hundred dollar fine.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PAGE 32",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "rule"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "It's her rule.",
+     "bg": "frontdesk",
+     "trans": "zoom",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "cat"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "text": "Walter, you did not see a cat.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "cat"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Ma'am, I've been carrying his food upstairs for six years.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "speaker": "me",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6 YEARS",
+       "color": "#5ee0ff",
+       "size": 140,
+       "word": "six"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Hi! I'm still in the elevator!",
+     "bg": "carstuck",
+     "trans": "flash",
+     "speaker": "bia",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.5,
+       "y": 0.735,
+       "s": 0.78,
+       "face": "right",
+       "expr": "angry",
+       "pose": "up"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "The technician got it down in twenty minutes. Bea came out. The couch did not.",
+     "bg": "lobbyopen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.18,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.86,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.5,
+       "y": 0.775,
+       "s": 0.92,
+       "rot": 9
+      }
+     ],
+     "punch": [
+      {
+       "word": "couch",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Push again?",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "nando",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Nobody is pushing anything.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Before she ran this building, Mrs. Marlow spent eleven years moving furniture. In her dad's truck.",
+     "bg": "garage",
+     "trans": "zoom",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "11 YEARS",
+       "color": "#7CFC8A",
+       "size": 140,
+       "word": "eleven",
+       "sfx": "boom"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "You don't push a couch. You take it apart. Four legs, two screws, and it goes in standing up.",
+     "bg": "lobbyopen",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.42,
+       "y": 0.84,
+       "s": 0.9,
+       "rot": 90
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "Nine minutes. The couch was on the seventh floor.",
+     "bg": "newapt",
+     "trans": "whip",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "bia",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "nando",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.52,
+       "y": 0.84,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "9 MINUTES",
+       "color": "#7CFC8A",
+       "size": 140,
+       "word": "Nine"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "And the key? In Nate's pocket. Since ten in the morning.",
+     "bg": "newapt",
+     "trans": "cut",
+     "speaker": "narr",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nando",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "face"
+      }
+     ],
+     "punch": [
+      {
+       "word": "pocket",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "From now on, every box gets three things: the room, a number, and what's inside.",
+     "bg": "newapt",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "boxes",
+       "x": 0.34,
+       "y": 0.88,
+       "s": 0.95,
+       "text": "KITCHEN 1/9"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "ROOM",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "room",
+       "y": 340
+      },
+      {
+       "type": "label",
+       "text": "NUMBER",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "number",
+       "y": 460
+      },
+      {
+       "type": "label",
+       "text": "CONTENTS",
+       "color": "#5ee0ff",
+       "size": 95,
+       "word": "inside",
+       "y": 580
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "And the word miscellaneous is banned from this building.",
+     "bg": "newapt",
+     "trans": "cut",
+     "speaker": "marlene",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "marlene",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "BANNED",
+       "color": "#ff5a5a",
+       "size": 140,
+       "word": "banned"
+      }
+     ],
+     "speed": 1.0,
+     "pause": 0.22
+    },
+    {
+     "text": "The fines? Two hundred for the couch, two hundred for the cat. She tore up both.",
+     "bg": "frontdesk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "marlene",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "down"
+      }
+     ],
+     "props": [
+      {
+       "type": "cat",
+       "x": 0.53,
+       "y": 0.89,
+       "s": 0.8
+      }
+     ],
+     "punch": [
+      {
+       "word": "tore",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "She had an old notebook with all of it: what to measure, what to pack first, what to keep for the first night. Now everyone who moves in gets a copy.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "That was three weeks ago. Bea is doing great. The cat is registered. And the van is still in my garage.",
+     "bg": "garage",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      },
+      {
+       "id": "nando",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 WEEKS",
+       "color": "#ffd23f",
+       "size": 130,
+       "word": "three"
+      }
+     ],
+     "punch": [
+      {
+       "word": "garage",
+       "z": 0.1
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "That's my building. Follow for the next story. And please, label your boxes.",
+     "bg": "frontdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.38,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "type": "cat",
+       "x": 0.75,
+       "y": 0.89,
+       "s": 0.9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "LABEL YOUR BOXES",
+       "color": "#ffd23f",
+       "size": 100,
+       "word": "label"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

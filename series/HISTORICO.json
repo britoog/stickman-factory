@@ -145,6 +145,42 @@
    ],
    "produto": "janeiro-sem-aperto (QUERO)",
    "status": "produzida 28/12; TikTok PT postado à mão"
+  },
+  {
+   "slug_pt": "mudanca-elevador",
+   "slug_en": "moving-day-en",
+   "titulo": "Era só uma mudança",
+   "area": "mudança/condomínio",
+   "cenario": "portaria do prédio (elevador, balcão com caixas de correio), garagem com Kombi, apartamento vazio",
+   "gancho": "relogio (parte 1), flash-forward (partes 2 e 3)",
+   "virada": "escala-absurda (parte 2) + inimigo-salva (parte 3)",
+   "narrador": "o porteiro (observa a mudança dos outros)",
+   "ritmo": "contagem de horário, 4 personagens falando, figurantes sem nome",
+   "piadas": [
+    "12 caixas que viram 53",
+    "40 caixas escritas 'diversos'",
+    "'essa aqui é leve' era a dos livros",
+    "mediu o sofá, não mediu o elevador",
+    "o amigo da Kombi: todo mundo tem um e se arrepende",
+    "Nando finge que o miado foi ele",
+    "37 potes, nenhuma tampa",
+    "vizinhos com óleo, pé de cabra e cadeira pra assistir",
+    "senhora entra na fila sem saber do que era",
+    "'no três: três!'",
+    "síndica escondia o gato por causa da própria regra; o porteiro carregava a ração há 6 anos",
+    "ex-carregadora de mudança desmonta o sofá em 9 minutos",
+    "chave no bolso do Nando desde as dez"
+   ],
+   "fala_final": "E a Kombi continua na minha garagem.",
+   "elenco": [
+    "Seu Valdir: camisa cinza-azulada com listra escura, cabelo curto e barba castanhos",
+    "Bia: camisa lilás com listra creme, coque magenta",
+    "Nando: camisa verde-limão com cinto marrom, cabelo espetado e barba castanho-escuros",
+    "Dona Marlene: blusa vinho com cinto dourado, cabelo longo branco, óculos redondos",
+    "Fubá: gato laranja"
+   ],
+   "produto": "mudanca-sem-caos (QUERO)",
+   "status": "produzida 29/12"
   }
  ]
 }

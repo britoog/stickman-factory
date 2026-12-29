@@ -1,0 +1,27 @@
+{
+ "series": "moving-day-en",
+ "lang": "en-us",
+ "targets": [
+  "youtube"
+ ],
+ "parts": {
+  "1": {
+   "youtube": {
+    "title": "12 Minutes, 1 Stuck Couch, 1 Girl Behind It 🛋️ (Part 1)",
+    "text": "The doorman tells it: twelve boxes that were fifty-three, and one friend with a van.\nPart 2 comes out tomorrow. Subscribe to see what's in the box!\n#animation #storytime #movingday #neighbors #funny #shorts"
+   }
+  },
+  "2": {
+   "youtube": {
+    "title": "One Of These 40 Boxes Is Meowing 📦 (Part 2)",
+    "text": "Nineteen neighbors, one crowbar, and an elevator that picked the worst moment.\nPart 3 tomorrow. Subscribe!\n#animation #storytime #movingday #neighbors #funny #shorts"
+   }
+  },
+  "3": {
+   "youtube": {
+    "title": "The Building President Had A Secret 🐈 (Part 3)",
+    "text": "You don't push a couch. And you always label your boxes.\nSubscribe for the next story!\n#animation #storytime #movingday #neighbors #funny #shorts"
+   }
+  }
+ }
+}

@@ -217,7 +217,94 @@ def draw_item(d, item, hx, hy, u, t, anim):
             d.ellipse([hx + 2 * u, hy + by_ * u, hx + 12 * u, hy + (by_ + 10) * u], fill=(220, 80, 80))
             d.ellipse([hx + 16 * u, hy + by_ * u, hx + 26 * u, hy + (by_ + 10) * u], fill=(200, 200, 210))
         return (hx + 12 * u, hy - 80 * u)
+    if item == "clipboard":
+        R(-20, -120, 90, 30, 8, (165, 110, 65))
+        d.rectangle([hx - 8 * u, hy - 102 * u, hx + 78 * u, hy + 18 * u], fill=(250, 250, 245))
+        for k_ in range(5):
+            d.line([hx + 4 * u, hy + (-82 + k_ * 20) * u, hx + (66 - (k_ % 2) * 18) * u, hy + (-82 + k_ * 20) * u],
+                   fill=(120, 125, 140), width=max(1, int(5 * u)))
+        R(12, -134, 58, -108, 6, (180, 185, 195))
+        return (hx + 35 * u, hy - 120 * u)
+    if item == "carton":       # moving box carried at chest height
+        R(-90, -110, 110, 50, 6, (205, 155, 100), 5)
+        d.rectangle([hx - 4 * u, hy - 108 * u, hx + 24 * u, hy + 48 * u], fill=(232, 208, 165))
+        return (hx + 10 * u, hy - 110 * u)
+    if item == "cat":
+        draw_cat(d, hx + 10 * u, hy + 50 * u, u * 0.8)
+        return (hx + 10 * u, hy - 90 * u)
     return (hx, hy)
+
+
+def draw_cat(d, x, y, u, t=0.0):
+    """Sitting orange cat; (x, y) is the middle of its base."""
+    c, o = (240, 160, 70), (165, 95, 30)
+    w = max(1, int(5 * u))
+
+    def E(x0, y0, x1, y1, fill, out=o):
+        d.ellipse([x + x0 * u, y + y0 * u, x + x1 * u, y + y1 * u], fill=fill, outline=out, width=w)
+    tail = math.sin(t * 4) * 14
+    d.line([(x + 55 * u, y - 20 * u), (x + 105 * u, y - 40 * u), (x + (112 + tail) * u, y - 110 * u)],
+           fill=c, width=int(24 * u), joint="curve")
+    E(-65, -120, 65, 0, c)
+    E(-36, -92, 36, -6, (255, 232, 200), (255, 232, 200))
+    for sx in (-1, 1):
+        d.polygon([(x + sx * 66 * u, y - 190 * u), (x + sx * 60 * u, y - 268 * u), (x + sx * 14 * u, y - 222 * u)], fill=c, outline=o, width=w)
+        E(sx * 30 - 22, -26, sx * 30 + 22, 4, c)
+    E(-78, -236, 78, -104, c)
+    for k in (-20, 0, 20):
+        d.line([(x + k * u, y - 232 * u), (x + k * 0.8 * u, y - 206 * u)], fill=o, width=int(8 * u))
+    for sx in (-1, 1):
+        E(sx * 32 - 17, -192, sx * 32 + 17, -154, (255, 255, 255), (60, 45, 40))
+        d.ellipse([x + (sx * 32 - 8) * u, y - 186 * u, x + (sx * 32 + 8) * u, y - 160 * u], fill=(30, 25, 25))
+        for k in (-8, 6):
+            d.line([(x + sx * 44 * u, y - 138 * u), (x + sx * 98 * u, y + (-138 + k) * u)], fill=(90, 70, 60), width=max(1, int(3 * u)))
+    d.polygon([(x - 9 * u, y - 150 * u), (x + 9 * u, y - 150 * u), (x, y - 139 * u)], fill=(220, 100, 110))
+    d.arc([x - 18 * u, y - 146 * u, x, y - 128 * u], 0, 180, fill=(90, 50, 40), width=max(1, int(4 * u)))
+    d.arc([x, y - 146 * u, x + 18 * u, y - 128 * u], 0, 180, fill=(90, 50, 40), width=max(1, int(4 * u)))
+
+
+# ---------------------------------------------------------------- props (scene "props": objects layered with the characters by y)
+def render_prop(p, t, z):
+    """{"type": "sofa"|"cat"|"boxes", "x", "y", "s"}: returns (layer, base anchor) in screen px."""
+    u = p.get("s", 1.0) * z * SS
+    lw, lh = int(980 * u), int(1040 * u)
+    img = Image.new("RGBA", (lw, lh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    ox, oy = lw / 2, lh - 260 * u
+
+    def R(x0, y0, x1, y1, r, fill, ow=6):
+        d.rounded_rectangle([ox + x0 * u, oy + y0 * u, ox + x1 * u, oy + y1 * u], r * u, fill=fill,
+                            outline=shade(fill, 0.65), width=max(1, int(ow * u)))
+    typ = p["type"]
+    if typ == "sofa":
+        c = rgb(p.get("color", "#e8a628"))
+        for x in (-250, 230):
+            R(x, -30, x + 24, 14, 6, (110, 75, 50))
+        R(-270, -300, 270, -90, 44, c)
+        for x in (-215, -70, 75):
+            R(x, -170, x + 140, -80, 26, shade(c, 1.18))
+        R(-250, -100, 250, -20, 24, shade(c, 0.92))
+        for x in (-310, 230):
+            R(x, -210, x + 80, -16, 36, shade(c, 1.06))
+    elif typ == "cat":
+        draw_cat(d, ox, oy, u, t)
+    elif typ == "boxes":
+        c = (205, 155, 100)
+        for bx, by, bw, bh in p.get("layout", [(-230, 0, 220, 170), (0, 0, 240, 190), (-130, -180, 230, 170)]):
+            R(bx, by - bh, bx + bw, by, 6, shade(c, 0.94 + 0.05 * ((bx // 10) % 3)))
+            d.rectangle([ox + (bx + bw / 2 - 14) * u, oy + (by - bh + 4) * u, ox + (bx + bw / 2 + 14) * u, oy + (by - bh + 46) * u],
+                        fill=(232, 208, 165))
+            txt = p.get("text", "")
+            if txt:
+                size = 60
+                while size > 14 and d.textlength(txt, font=font(FONT, size * u)) > (bw - 30) * u:
+                    size -= 2
+                f = font(FONT, size * u)
+                d.text((ox + (bx + bw / 2) * u - d.textlength(txt, font=f) / 2, oy + (by - bh * 0.52) * u), txt, font=f, fill=(60, 40, 30))
+    if p.get("rot"):
+        img = img.rotate(p["rot"], resample=Image.BICUBIC, center=(ox, oy - 150 * u))
+    img = img.reduce(SS)
+    return img, (ox / SS, oy / SS)
 
 
 # ---------------------------------------------------------------- characters
@@ -1074,6 +1161,139 @@ class BG:
                                  ((fx_ + math.cos(r) * 95) * K, (fy_ + math.sin(r) * 95) * K)], fill=c, width=int(6 * K))
                 self.ell(fx_ - 12, fy_ - 12, fx_ + 12, fy_ + 12, (255, 255, 255))
 
+    def lobby_base(self):
+        wall = (222, 214, 200)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        self.d.rectangle(self.B(0, 980, W, 1400), fill=(120, 150, 140))      # wainscot
+        for x in range(0, W, 135):
+            self.rr(x + 10, 1010, x + 125, 1370, 6, (132, 163, 152), (100, 128, 118), 3)
+        self.d.rectangle(self.B(0, 966, W, 986), fill=(95, 120, 112))
+        for x in (170, 910):                                                 # wall lamps
+            self.ell(x - 110, 330, x + 110, 550, mix(wall, (255, 240, 190), 0.6))
+            self.poly([(x - 40, 480), (x + 40, 480), (x + 26, 400), (x - 26, 400)], (255, 240, 180), (170, 130, 70), 4)
+        for y in range(1400, H, 104):                                        # floor
+            for x in range(0, W, 108):
+                c = (238, 234, 226) if (x // 108 + (y - 1400) // 104) % 2 else (176, 120, 96)
+                self.d.rectangle(self.B(x, y, x + 108, y + 104), fill=c)
+        self.d.rectangle(self.B(0, 1388, W, 1408), fill=(90, 80, 74))
+
+    def elevator(self, opened, level):
+        steel = (176, 184, 194)
+        self.rr(270, 560, 810, 1404, 8, (110, 116, 128), (70, 74, 84), 6)
+        if opened:
+            self.d.rectangle(self.B(310, 600, 770, 1404), fill=(196, 170, 130))
+            self.d.rectangle(self.B(310, 600, 770, 660), fill=(255, 246, 210))
+            self.rr(350, 720, 730, 1080, 6, (214, 230, 236), (150, 130, 100), 5)
+            self.poly([(310, 1404), (770, 1404), (730, 1340), (350, 1340)], (110, 90, 76))
+            self.rr(296, 600, 326, 1404, 2, steel, shade(steel, 0.7), 3)
+            self.rr(754, 600, 784, 1404, 2, steel, shade(steel, 0.7), 3)
+        else:
+            for x0, x1 in ((310, 538), (542, 770)):
+                self.rr(x0, 600, x1, 1404, 2, steel, shade(steel, 0.65), 4)
+                self.d.line([((x0 + 40) * K, 660 * K), ((x0 + 40) * K, 1340 * K)], fill=shade(steel, 1.3), width=int(14 * K))
+        self.rr(450, 440, 630, 540, 12, (36, 32, 40), (15, 14, 18), 5)
+        f = font(MONO, int(74 * K))
+        self.d.text((540 * K - self.d.textlength(level, font=f) / 2, 444 * K), level, font=f, fill=(255, 80, 60))
+        self.rr(840, 960, 890, 1060, 8, (200, 204, 210), (120, 124, 130), 3)
+        self.ell(852, 974, 878, 1000, (255, 190, 60))
+        self.ell(852, 1018, 878, 1044, (240, 240, 240))
+
+    def bg_lobby(self):            # building lobby, elevator closed
+        self.lobby_base()
+        self.elevator(False, "0")
+
+    def bg_lobbyopen(self):        # elevator open (put the sofa prop at x=.5 y=.75)
+        self.lobby_base()
+        self.elevator(True, "0")
+
+    def bg_lobbystuck(self):       # elevator gone, stuck between two floors
+        self.lobby_base()
+        self.elevator(False, "3-4")
+
+    def bg_carstuck(self):         # inside view while stuck between floors
+        self.lobby_base()
+        self.elevator(True, "3-4")
+
+    def bg_frontdesk(self):        # other side of the lobby: glass entrance, mailboxes, desk
+        self.lobby_base()
+        top, bot, _ = SKIES[self.mood]
+        for y in range(560, 1390):
+            self.d.line([(90 * K, y * K), (520 * K, y * K)], fill=mix(top, bot, (y - 560) / 830))
+        self.ell(60, 1010, 330, 1330, (95, 165, 90))
+        self.ell(260, 1060, 560, 1360, (120, 185, 100))
+        self.d.rectangle(self.B(520, 990, 640, 1388), fill=(120, 150, 140))
+        self.d.rectangle(self.B(90, 1290, 520, 1390), fill=(205, 205, 210))
+        self.d.rectangle(self.B(90, 560, 520, 1396), outline=(110, 84, 64), width=int(22 * K))
+        self.d.line([(305 * K, 560 * K), (305 * K, 1396 * K)], fill=(110, 84, 64), width=int(18 * K))
+        for x in (278, 320):
+            self.rr(x, 930, x + 14, 1090, 6, (215, 180, 90))
+        self.rr(600, 560, 1000, 900, 10, (150, 112, 78), (105, 76, 50), 6)     # mailboxes
+        for r in range(4):
+            for c in range(5):
+                x, y = 616 + c * 75, 576 + r * 80
+                self.rr(x, y, x + 66, y + 68, 5, (214, 190, 140), (150, 120, 80), 3)
+                self.rr(x + 14, y + 16, x + 52, y + 24, 3, (70, 55, 45))
+        self.rr(640, 1080, 1100, 1110, 8, (150, 100, 65), (105, 70, 45), 4)     # desk
+        self.rr(660, 1110, 1100, 1400, 8, (176, 122, 80), (120, 80, 50), 4)
+        self.rr(880, 960, 1010, 1080, 10, (50, 52, 62), (30, 30, 36), 4)
+        self.rr(700, 1040, 790, 1080, 8, (225, 225, 230), (150, 150, 160), 3)   # intercom
+
+    def bg_garage(self):           # building garage with an old van
+        self.d.rectangle(self.B(0, 0, W, H), fill=(178, 180, 186))
+        for y in (120, 300):
+            self.d.rectangle(self.B(0, y, W, y + 50), fill=(150, 152, 160))
+        for x in (120, 620):
+            self.rr(x, 210, x + 340, 240, 8, (255, 252, 225))
+        self.d.rectangle(self.B(0, 1200, W, 1400), fill=(158, 160, 168))
+        for i, x in enumerate(range(-40, W + 80, 80)):
+            self.poly([(x, 1200), (x + 40, 1200), (x + 20, 1240), (x - 20, 1240)], (250, 205, 60) if i % 2 else (50, 50, 58))
+        self.d.rectangle(self.B(0, 1400, W, H), fill=(112, 114, 124))
+        for x in (40, 980):
+            self.poly([(x, 1420), (x + 24, 1420), (x + (60 if x > 500 else -20), H), (x + (20 if x > 500 else -70), H)], (240, 240, 235))
+        for x in (0, 960):                                                   # pillars
+            self.rr(x, 0, x + 120, 1420, 4, (200, 202, 208), (140, 142, 150), 5)
+            self.d.rectangle(self.B(x, 1080, x + 120, 1260), fill=(230, 90, 70))
+        body, top = (70, 165, 160), (248, 244, 230)
+        self.rr(170, 800, 910, 1330, 90, top, shade(top, 0.7), 6)
+        self.rr(160, 1040, 920, 1350, 50, body, shade(body, 0.65), 6)
+        self.rr(160, 1030, 920, 1056, 6, top, shade(top, 0.7), 3)
+        for x0, x1 in ((215, 385), (415, 625), (655, 865)):
+            self.rr(x0, 870, x1, 1010, 24, (178, 220, 236), (90, 100, 110), 6)
+        self.d.line([(400 * K, 1060 * K), (400 * K, 1340 * K)], fill=shade(body, 0.65), width=int(5 * K))
+        self.d.line([(640 * K, 1060 * K), (640 * K, 1340 * K)], fill=shade(body, 0.65), width=int(5 * K))
+        self.rr(585, 1130, 625, 1146, 6, (230, 230, 235))
+        self.ell(180, 1110, 230, 1170, (255, 240, 170), (120, 120, 120), 4)
+        for x in (310, 770):
+            self.ell(x - 80, 1270, x + 80, 1430, (45, 45, 52), (25, 25, 30), 5)
+            self.ell(x - 38, 1312, x + 38, 1388, (215, 218, 224), (130, 130, 140), 4)
+        for bx, bw, bh in ((250, 170, 110), (430, 200, 150), (650, 160, 100)):  # load on the roof
+            self.rr(bx, 800 - bh, bx + bw, 802, 6, (205, 155, 100), (140, 100, 60), 4)
+        self.d.line([(230 * K, 810 * K), (420 * K, 640 * K), (640 * K, 640 * K), (850 * K, 810 * K)], fill=(230, 80, 80), width=int(7 * K))
+
+    def bg_newapt(self):           # empty new apartment
+        wall = (240, 226, 206)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        top, bot, sun = SKIES[self.mood]
+        for y in range(320, 900):
+            self.d.line([(330 * K, y * K), (900 * K, y * K)], fill=mix(top, bot, (y - 320) / 580))
+        for i, (x, h) in enumerate(((340, 240), (430, 330), (540, 200), (640, 290), (760, 370), (840, 220))):
+            c = [(150, 160, 190), (175, 150, 170), (130, 150, 170)][i % 3]
+            if self.mood == "night":
+                c = shade(c, 0.4)
+            self.d.rectangle(self.B(x, 900 - h, min(900, x + 95), 900), fill=c)
+            for wy in range(int(900 - h + 24), 880, 44):
+                for wx in (x + 16, x + 56):
+                    if wx + 20 < 900:
+                        self.d.rectangle(self.B(wx, wy, wx + 20, wy + 22), fill=(255, 230, 150) if self.rnd.random() < 0.5 else shade(c, 0.8))
+        self.d.rectangle(self.B(330, 320, 900, 900), outline=(255, 255, 255), width=int(20 * K))
+        self.d.line([(615 * K, 320 * K), (615 * K, 900 * K)], fill=(255, 255, 255), width=int(14 * K))
+        self.d.line([(540 * K, 0), (540 * K, 170 * K)], fill=(70, 66, 66), width=int(5 * K))   # bare bulb
+        self.ell(505, 165, 575, 245, (255, 238, 160), (190, 150, 70), 4)
+        for x, y in ((90, 480), (190, 480), (90, 620)):                      # marks of old frames
+            self.rr(x, y, x + 80, y + 110, 4, shade(wall, 0.94))
+        self.d.rectangle(self.B(0, 1370, W, 1400), fill=(255, 255, 255))
+        self.floor_boards(1400, (196, 142, 96))
+
 
 _bg_cache = {}
 
@@ -1532,7 +1752,23 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
     speaker = sc.get("speaker", "me" if any(c["id"] == "me" for c in sc.get("chars", [])) else None)
     fi = min(len(env) - 1, int(t * fps))
     tips, heads, tags, faces = {}, {}, [], []
-    for c0 in sorted(sc.get("chars", []), key=lambda c: (c.get("y", 0.86), c.get("s", 1))):
+    layered = sc.get("chars", []) + [{"_prop": p, "y": p.get("y", 0.86), "s": p.get("s", 1)} for p in sc.get("props", [])]
+    for c0 in sorted(layered, key=lambda c: (c.get("y", 0.86), c.get("s", 1))):
+        if "_prop" in c0:
+            p = c0["_prop"]
+            if st < resolve_at(p, seg):
+                continue
+            layer, anc = render_prop(p, t, z)
+            layer = styles.char(layer, p["type"], t)
+            gx, gy = to_screen(p["x"] * W, p.get("y", 0.86) * H)
+            if p.get("anim") == "shake":
+                gx += math.sin(t * 50) * 8
+            if p["type"] == "cat":   # keep captions off its face
+                faces.append((gy - 240 * p.get("s", 1) * z, gy - 95 * p.get("s", 1) * z))
+            ox, oy = int(gx - anc[0]), int(gy - anc[1])
+            if ox < W and oy < H and ox + layer.width > 0 and oy + layer.height > 0:
+                frame.alpha_composite(layer, (max(0, ox), max(0, oy)), (max(0, -ox), max(0, -oy)))
+            continue
         c, since = apply_keys(c0, seg, st)
         spec = series["characters"][c["id"]]
         entering = c.get("enter")

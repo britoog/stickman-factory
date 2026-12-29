@@ -1,0 +1,20 @@
+{
+ "produto": {
+  "code": "PPPBG1EF",
+  "formato": "Produto Digital (Ebook, Vídeo, Webinário, Curso online, Site Membros ...)",
+  "categoria": "Casa e Jardinagem"
+ },
+ "imagem": "capa_produto.png",
+ "plano": {
+  "code": "PPLQQRD6Q",
+  "preco": 27.0
+ },
+ "arquivo": {
+  "code": "PPFBBRMT",
+  "nome": "ebook.pdf",
+  "bytes": 655093
+ },
+ "status": "em configuração (falta enviar para análise no painel)",
+ "links_bloqueados": false,
+ "checkout": "https://go.perfectpay.com.br/PPU38CQIPLM"
+}

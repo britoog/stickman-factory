@@ -1,0 +1,21 @@
+{
+ "nome": "Mudança Sem Caos: o guia pra planejar, embalar e mudar de casa sem perder nada (nem a paciência)",
+ "nome_curto": "Mudança Sem Caos",
+ "descricao": "E-book em PDF (32 páginas) pra organizar a sua mudança de casa ou apartamento: calendário de 4 semanas, planilha de custos, o que perguntar antes de contratar o transporte, contrato de aluguel e condomínio, tabela de medidas de móveis, portas e elevador, o que fazer quando o móvel não passa, sistema de etiquetas pra caixas, como embalar cada cômodo, frágeis e aparelhos, a caixa da primeira noite, roteiro do dia hora a hora, crianças e bichos, contas e endereço, e a ordem de abrir as caixas. Inclui inventário, etiquetas e checklist pra imprimir.",
+ "chamada": "O guia pra sua mudança não ter quarenta caixas escritas \"diversos\" (como a da Bia).",
+ "serie": "Era só uma mudança",
+ "palavras": ["QUERO"],
+ "preco": 27.0,
+ "garantia_dias": 7,
+ "formato_busca": ["e-book", "ebook", "livro digital", "digital"],
+ "categoria_busca": ["casa", "educacional", "geral", "outros"],
+ "imagem": "capa_produto.png",
+ "imagem_site": "mockup_3d.png",
+ "arquivo": "ebook.pdf",
+ "arquivo_titulo": "Mudança Sem Caos (PDF)",
+ "arquivo_descricao": "Guia completo: calendário, medidas, embalagem, dia da mudança, inventário e etiquetas pra imprimir.",
+ "mensagem_email": "Oi! Obrigado pela compra 📦 O seu guia Mudança Sem Caos está no link de acesso deste e-mail. Sugestão: comece pelo calendário de 4 semanas (página 7) e pela tabela de medidas (página 12). Se a mudança já é nesta semana, vá direto pra página 5. Qualquer dúvida, é só responder este e-mail.",
+ "url_venda": "https://britoog.github.io/stickman-factory/produtos/mudanca-sem-caos/",
+ "pagina": "pagina.md",
+ "criado_em": "2026-12-29"
+}
