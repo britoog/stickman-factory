@@ -1,0 +1,20 @@
+{
+ "produto": {
+  "code": "PPPBG1M7",
+  "formato": "Produto Digital (Ebook, Vídeo, Webinário, Curso online, Site Membros ...)",
+  "categoria": "Esportes e Fitness"
+ },
+ "imagem": "capa_produto.png",
+ "plano": {
+  "code": "PPLQQRDL8",
+  "preco": 27.0
+ },
+ "arquivo": {
+  "code": "PPFBBS1A",
+  "nome": "ebook.pdf",
+  "bytes": 691651
+ },
+ "status": "em configuração (falta enviar para análise no painel)",
+ "links_bloqueados": false,
+ "checkout": "https://go.perfectpay.com.br/PPU38CQIQU1"
+}

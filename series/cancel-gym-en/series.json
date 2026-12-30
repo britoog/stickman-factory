@@ -1,0 +1,2868 @@
+{
+ "title": "I just wanted to cancel the gym",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "characters": {
+  "me": {
+   "name": "BEN",
+   "role": "me",
+   "shirt": "#ff7f6e",
+   "stripe": "#283593",
+   "hair": "bowl",
+   "hair_color": "#4a2f20",
+   "glasses": "round",
+   "skin": "#e0a878",
+   "pants": "#3f6fb5"
+  },
+  "kelly": {
+   "name": "KELSEY",
+   "role": "front desk",
+   "shirt": "#fafafa",
+   "stripe": "#ff7a3c",
+   "hair": "bun",
+   "hair_color": "#e6b84a",
+   "skin": "#c98a5b",
+   "pants": "#37303f",
+   "voice": "af_heart"
+  },
+  "wallace": {
+   "name": "BROCK",
+   "role": "the manager",
+   "shirt": "#2b2d38",
+   "stripe": "#c6ff00",
+   "hair": "short",
+   "hair_color": "#1c1512",
+   "skin": "#8d5a36",
+   "pants": "#54586a",
+   "voice": "am_puck"
+  },
+  "ademir": {
+   "name": "MR. ADLER",
+   "role": "74 years old",
+   "shirt": "#80cbc4",
+   "belt": "#ec407a",
+   "hair": "cap",
+   "cap": "#ec407a",
+   "beard": "#f5f5f5",
+   "skin": "#f0c8a0",
+   "pants": "#5d6b78",
+   "voice": "am_santa"
+  },
+  "v1": {
+   "shirt": "#ffca5f",
+   "stripe": "#7b5ea7",
+   "hair": "spiky",
+   "hair_color": "#c0562b",
+   "skin": "#ffdbac",
+   "pants": "#3f6fb5"
+  },
+  "v2": {
+   "shirt": "#9575cd",
+   "belt": "#ffd54f",
+   "hair": "long",
+   "hair_color": "#6d3b22",
+   "skin": "#a86b3c",
+   "pants": "#3f6fb5",
+   "voice": "bf_emma"
+  },
+  "v3": {
+   "shirt": "#66bb6a",
+   "stripe": "#f1f8e9",
+   "hair": "none",
+   "beard": "#3e2723",
+   "skin": "#7a4a2a",
+   "pants": "#3f6fb5"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "I've never told anyone this. I've paid for a gym for three years. And I've been there twice.",
+     "bg": "den",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "card": {
+      "title": "3 YEARS OF\nGYM FEES",
+      "sub": "...and I went twice"
+     },
+     "punch": [
+      {
+       "word": "twice",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Once to sign up. And once because I left my umbrella there when I signed up.",
+     "bg": "gymdesk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "punch": [
+      {
+       "word": "umbrella",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "I did the math. Each visit cost me eight hundred and ten dollars.",
+     "bg": "den",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "$810",
+       "word": "eight",
+       "color": "#ff5a5a",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "So this year I decided. I was going to cancel. Just cancel.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "JUST CANCEL",
+       "word": "Just",
+       "color": "#ffd23f",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "On the app, joining takes one button. Leaving? In person only.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "JOIN: 1 BUTTON",
+       "word": "button",
+       "color": "#7CFC8A",
+       "size": 95,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "LEAVE: COME HERE",
+       "word": "person",
+       "color": "#ff5a5a",
+       "size": 95,
+       "y": 560
+      }
+     ]
+    },
+    {
+     "text": "Ben! You came back! We missed you!",
+     "bg": "gymdesk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "kelly",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "kelly"
+    },
+    {
+     "text": "She had never seen me in her life.",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "down"
+      },
+      {
+       "id": "kelly",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Cancel? Of course! Just talk to Brock. He is right past the turnstile.",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "kelly",
+       "x": 0.62,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "kelly"
+    },
+    {
+     "text": "Cancel? Give me ten little minutes on the treadmill, and then we talk.",
+     "bg": "gym",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "wallace",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "wallace",
+     "fx": [
+      {
+       "type": "label",
+       "text": "10 LITTLE MINUTES",
+       "word": "ten",
+       "color": "#ffd23f",
+       "size": 90
+      }
+     ]
+    },
+    {
+     "text": "Ten minutes later, I could not talk.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.47,
+       "y": 0.862,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "open",
+       "anim": "walk",
+       "sweat": true
+      }
+     ],
+     "pause": 0.4,
+     "props": [
+      {
+       "type": "treadmill",
+       "x": 0.5,
+       "y": 0.89,
+       "s": 1.0
+      }
+     ],
+     "punch": [
+      {
+       "word": "talk",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Day two, I needed a fitness test first. Day three, the system was down. Day four, the system was up, but Brock was down.",
+     "bg": "gymdesk",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      },
+      {
+       "id": "kelly",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "DAY 2: FITNESS TEST",
+       "word": "fitness",
+       "color": "#5ee0ff",
+       "size": 82,
+       "y": 410
+      },
+      {
+       "type": "label",
+       "text": "DAY 3: SYSTEM",
+       "word": "system",
+       "color": "#5ee0ff",
+       "size": 82,
+       "y": 530
+      },
+      {
+       "type": "label",
+       "text": "DAY 4: BROCK",
+       "word": "Brock",
+       "color": "#5ee0ff",
+       "size": 82,
+       "y": 650
+      }
+     ]
+    },
+    {
+     "text": "That is when I met Mr. Adler. Seventy-four years old, lifting more than I weigh.",
+     "bg": "gym",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "ademir",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "dumbbell"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Here to cancel, son?",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ademir",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "dumbbell"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "ademir"
+    },
+    {
+     "text": "Yeah. You too?",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Yep. Since two thousand nine.",
+     "bg": "gym",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ademir",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "dumbbell"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "ademir",
+     "fx": [
+      {
+       "type": "label",
+       "text": "2009",
+       "word": "two",
+       "color": "#ff5a5a",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "text": "I laughed. He did not.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "ademir",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "dumbbell"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "But I kept going back. Day five. Day six. Day nineteen.",
+     "bg": "gymdesk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.35,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips",
+       "enter": "left"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "DAY 19",
+       "word": "nineteen",
+       "color": "#ffd23f",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "And on day nineteen, there was a new picture on the wall.",
+     "bg": "gymdesk",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "poster",
+       "x": 0.64,
+       "y": 0.6,
+       "s": 1.0,
+       "face": {
+        "skin": "#e0a878",
+        "shirt": "#ff7f6e",
+        "hair": "#4a2f20"
+       },
+       "text": "MEMBER OF THE MONTH",
+       "name": "BEN"
+      }
+     ],
+     "punch": [
+      {
+       "word": "picture",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "It was me.",
+     "bg": "gymdesk",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.6,
+       1.68
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.5,
+     "props": [
+      {
+       "type": "poster",
+       "x": 0.6,
+       "y": 0.67,
+       "s": 1.0,
+       "face": {
+        "skin": "#e0a878",
+        "shirt": "#ff7f6e",
+        "hair": "#4a2f20"
+       },
+       "text": "MEMBER OF THE MONTH",
+       "name": "BEN"
+      }
+     ],
+     "speaker": "narr"
+    },
+    {
+     "text": "Why was I on that wall? The answer is worse than you think. Part two, tomorrow.",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "poster",
+       "x": 0.7,
+       "y": 0.6,
+       "s": 0.9,
+       "face": {
+        "skin": "#e0a878",
+        "shirt": "#ff7f6e",
+        "hair": "#4a2f20"
+       },
+       "text": "MEMBER OF THE MONTH",
+       "name": "BEN"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 2 →",
+       "word": "Part",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Subscribe to see it. I promise you, that one is easy to cancel.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Member of the month. My face, sweating, on the wall of the gym I was trying to quit.",
+     "bg": "gymdesk",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "poster",
+       "x": 0.68,
+       "y": 0.7,
+       "s": 0.95,
+       "face": {
+        "skin": "#e0a878",
+        "shirt": "#ff7f6e",
+        "hair": "#4a2f20"
+       },
+       "text": "MEMBER OF THE MONTH",
+       "name": "BEN"
+      }
+     ],
+     "card": {
+      "title": "I TRIED TO QUIT.\nI WON AN AWARD",
+      "sub": "...there is a picture"
+     }
+    },
+    {
+     "text": "Nineteen visits in one month, Ben! Nobody comes that much!",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "kelly",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "kelly",
+     "fx": [
+      {
+       "type": "label",
+       "text": "19 VISITS",
+       "word": "Nineteen",
+       "color": "#7CFC8A",
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "Nineteen visits. All of them trying to leave.",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "And the member of the month cannot cancel. It makes the picture awkward.",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "kelly",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "kelly",
+     "punch": [
+      {
+       "word": "picture",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "So I changed the plan. If they would not let me leave, they would have to kick me out.",
+     "bg": "gym",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "GET KICKED OUT",
+       "word": "kick",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "I worked out in jeans. I ate a pastry on the treadmill. And I put every weight back in the wrong place.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.47,
+       "y": 0.862,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "pastel",
+       "anim": "walk"
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "treadmill",
+       "x": 0.5,
+       "y": 0.89,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "JEANS",
+       "word": "jeans",
+       "color": "#ffd23f",
+       "size": 95,
+       "y": 410
+      },
+      {
+       "type": "label",
+       "text": "PASTRY",
+       "word": "pastry",
+       "color": "#ffd23f",
+       "size": 95,
+       "y": 530
+      },
+      {
+       "type": "label",
+       "text": "CHAOS",
+       "word": "wrong",
+       "color": "#ff5a5a",
+       "size": 95,
+       "y": 650
+      }
+     ]
+    },
+    {
+     "text": "Ben. That is... authentic! That is what people want!",
+     "bg": "gym",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "wallace",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "wallace",
+     "punch": [
+      {
+       "word": "authentic",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "On Monday, there were nine people in jeans.",
+     "bg": "gym",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "v2",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "v3",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "9 IN JEANS",
+       "word": "nine",
+       "color": "#ffd23f",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "A pastry, huh? I tried it with fried chicken. In two thousand eleven.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ademir",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "dumbbell"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "ademir",
+     "punch": [
+      {
+       "word": "chicken",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "On Thursday, a miracle. Kelsey gave me a clipboard. The cancellation form.",
+     "bg": "gymdesk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "clipboard"
+      },
+      {
+       "id": "kelly",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "punch": [
+      {
+       "word": "cancellation",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "I only stopped by the mirror to look for a pen.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Good morning, coach! What is the first exercise?",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v2",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "v2",
+     "punch": [
+      {
+       "word": "coach",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Coach. Clipboard, mirror, tired face. I turned around. Thirty-four people were in position.",
+     "bg": "gym",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.16,
+       "y": 0.84,
+       "s": 0.8,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "v3",
+       "x": 0.84,
+       "y": 0.84,
+       "s": 0.8,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "clipboard",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "34 PEOPLE",
+       "word": "Thirty-four",
+       "color": "#ff5a5a",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "I only know how to do one thing. So I did it. I sat down. And I stood up.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "open",
+       "anim": "jump"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "SIT",
+       "word": "sat",
+       "color": "#5ee0ff",
+       "size": 120,
+       "y": 420
+      },
+      {
+       "type": "label",
+       "text": "STAND",
+       "word": "stood",
+       "color": "#5ee0ff",
+       "size": 120,
+       "y": 560
+      }
+     ]
+    },
+    {
+     "text": "Just like on the couch, people! Sit! Stand! If you get tired, stop!",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.18,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up",
+       "anim": "jump"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "v2",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up",
+       "anim": "jump"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me"
+    },
+    {
+     "text": "Fifteen minutes later, everybody was sweaty, laughing, clapping. The best class of the year.",
+     "bg": "gym",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v3",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "v1",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "v2",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "stars",
+       "on": "v1",
+       "word": "clapping"
+      }
+     ]
+    },
+    {
+     "text": "Ben! Here is the paper. Just sign it.",
+     "bg": "gym",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "wallace",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "wallace"
+    },
+    {
+     "text": "Finally. I signed so fast, I did not even read it.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.22,
+     "punch": [
+      {
+       "word": "read",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "It was not the cancellation.",
+     "bg": "gym",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Welcome to the team, coach!",
+     "bg": "gym",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "wallace",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "wallace",
+     "fx": [
+      {
+       "type": "label",
+       "text": "HIRED",
+       "word": "team",
+       "color": "#7CFC8A",
+       "size": 125,
+       "sfx": "boom"
+      }
+     ]
+    },
+    {
+     "text": "I went to cancel the gym. Now I work there. And my first class is tomorrow, at six.",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "poster",
+       "x": 0.7,
+       "y": 0.6,
+       "s": 0.9,
+       "face": {
+        "skin": "#e0a878",
+        "shirt": "#ff7f6e",
+        "hair": "#4a2f20"
+       },
+       "text": "MEMBER OF THE MONTH",
+       "name": "BEN"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 3 →",
+       "word": "tomorrow",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Subscribe, so you do not miss my first day. Or my last one.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "Have you ever tried to quit a job you never asked for?",
+     "bg": "gym",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "clipboard",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "card": {
+      "title": "MY FIRST DAY\nAS A COACH",
+      "sub": "...I just wanted to cancel"
+     }
+    },
+    {
+     "text": "Five fifty in the morning. Sixty people waiting for me. All of them in jeans.",
+     "bg": "gym",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "v3",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "v2",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "60 PEOPLE",
+       "word": "Sixty",
+       "color": "#ff5a5a",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "But a real coach studies for years, and gets certified. I had a clipboard.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "pause": 0.22,
+     "punch": [
+      {
+       "word": "clipboard",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "So I took a deep breath, and told the truth.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Everyone, I am not a coach. I just came here to cancel.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "me",
+     "punch": [
+      {
+       "word": "cancel",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Silence. Then, way in the back, a hand went up.",
+     "bg": "gym",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v2",
+       "x": 0.55,
+       "y": 0.86,
+       "s": 0.85,
+       "face": "left",
+       "expr": "wide",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Me too.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v2",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "v2"
+    },
+    {
+     "text": "Then another hand. And another. Out of sixty people, fifty-two had come to cancel.",
+     "bg": "gym",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "up"
+      },
+      {
+       "id": "v3",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "ademir",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "52 OUT OF 60",
+       "word": "fifty-two",
+       "color": "#ff5a5a",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "Everybody, calm down! The system is down!",
+     "bg": "gym",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "wallace",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "wallace"
+    },
+    {
+     "text": "Brock. The system was never down.",
+     "bg": "gymdesk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.6,
+       0.6
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "kelly",
+       "x": 0.6,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "kelly",
+     "punch": [
+      {
+       "word": "never",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Kelsey pressed a button. One button. Ding. Cancelled.",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      },
+      {
+       "id": "kelly",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "CANCELLED",
+       "word": "Cancelled",
+       "color": "#7CFC8A",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "There was a button. The whole time.",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "text": "Even Mr. Adler got out. After almost twenty years.",
+     "bg": "gymdesk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ademir",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "So what do I do in the mornings now?",
+     "bg": "gymdesk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ademir",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "ademir"
+    },
+    {
+     "text": "I went home. Free. Couch, coffee, peace. Then the doorbell rang.",
+     "bg": "den",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "DING DONG",
+       "word": "doorbell",
+       "color": "#ffd23f",
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "Fifty-two people on my sidewalk. Every one of them with a chair.",
+     "bg": "street",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.16,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "ademir",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      },
+      {
+       "id": "v2",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "52. AGAIN.",
+       "word": "Fifty-two",
+       "color": "#ff5a5a",
+       "size": 125
+      }
+     ]
+    },
+    {
+     "text": "We cancelled the gym. Not the class.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ademir",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "ademir"
+    },
+    {
+     "text": "And he was the one who taught it. Thirty years as a P E teacher. Retired, and still certified.",
+     "bg": "street",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v3",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "ademir",
+       "x": 0.66,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "clipboard"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "AN ACTUAL COACH",
+       "word": "teacher",
+       "color": "#7CFC8A",
+       "size": 78
+      }
+     ]
+    },
+    {
+     "text": "Fifteen minutes. One chair, one wall, and zero monthly fees.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.18,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open",
+       "anim": "jump"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open",
+       "anim": "jump"
+      },
+      {
+       "id": "v2",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open",
+       "anim": "jump"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "ademir",
+     "fx": [
+      {
+       "type": "label",
+       "text": "15 MINUTES",
+       "word": "Fifteen",
+       "color": "#5ee0ff",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "In three years of gym, I went twice. On that sidewalk, I have not missed a day.",
+     "bg": "den",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Last week, one more guy showed up. Can I join?",
+     "bg": "street",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.22,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "wallace",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down",
+       "enter": "right"
+      }
+     ],
+     "pause": 0.22,
+     "punch": [
+      {
+       "word": "more",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Sure, Brock. But to leave, you have to come in person.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ademir",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "ademir"
+    },
+    {
+     "text": "Subscribe for the next story. No contract, no turnstile, no Brock.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22
+    }
+   ]
+  }
+ ]
+}

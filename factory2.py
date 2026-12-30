@@ -229,6 +229,26 @@ def draw_item(d, item, hx, hy, u, t, anim):
         R(-90, -110, 110, 50, 6, (205, 155, 100), 5)
         d.rectangle([hx - 4 * u, hy - 108 * u, hx + 24 * u, hy + 48 * u], fill=(232, 208, 165))
         return (hx + 10 * u, hy - 110 * u)
+    if item == "dumbbell":
+        d.line([hx - 60 * u, hy, hx + 60 * u, hy], fill=(170, 175, 185), width=int(16 * u))
+        for sx in (-1, 1):
+            R(sx * 62 - 14, -44, sx * 62 + 14, 44, 8, (60, 62, 74))
+            R(sx * 88 - 11, -30, sx * 88 + 11, 30, 6, (235, 80, 70))
+        return (hx, hy - 44 * u)
+    if item == "pastel":       # fried pastry / slice in a paper napkin
+        d.pieslice([hx - 60 * u, hy - 100 * u, hx + 90 * u, hy + 40 * u], 180, 360, fill=(232, 178, 92), outline=(165, 110, 45), width=int(6 * u))
+        for k_ in range(6):
+            E(-54 + k_ * 24, -38, -38 + k_ * 24, -22, (205, 145, 65), 2)
+        d.polygon([(hx - 62 * u, hy - 24 * u), (hx + 92 * u, hy - 24 * u), (hx + 60 * u, hy + 40 * u), (hx - 30 * u, hy + 40 * u)],
+                  fill=(250, 250, 245), outline=(200, 200, 200), width=int(3 * u))
+        return (hx + 15 * u, hy - 100 * u)
+    if item == "paper":
+        R(-16, -120, 84, 14, 4, (252, 252, 246))
+        for k_ in range(4):
+            d.line([hx + 0 * u, hy + (-98 + k_ * 20) * u, hx + (66 - (k_ % 2) * 20) * u, hy + (-98 + k_ * 20) * u],
+                   fill=(130, 135, 150), width=max(1, int(5 * u)))
+        d.line([hx + 6 * u, hy - 10 * u, hx + 60 * u, hy - 10 * u], fill=(220, 60, 60), width=max(1, int(4 * u)))
+        return (hx + 34 * u, hy - 120 * u)
     if item == "cat":
         draw_cat(d, hx + 10 * u, hy + 50 * u, u * 0.8)
         return (hx + 10 * u, hy - 90 * u)
@@ -301,6 +321,38 @@ def render_prop(p, t, z):
                     size -= 2
                 f = font(FONT, size * u)
                 d.text((ox + (bx + bw / 2) * u - d.textlength(txt, font=f) / 2, oy + (by - bh * 0.52) * u), txt, font=f, fill=(60, 40, 30))
+    elif typ == "treadmill":
+        R(-300, -56, 250, -8, 16, (62, 64, 76))
+        R(-280, -70, 210, -46, 8, (35, 36, 44))
+        for k in range(8):
+            bx = -270 + ((k * 60 - t * 220) % 470)
+            d.line([ox + bx * u, oy - 66 * u, ox + (bx - 12) * u, oy - 50 * u], fill=(110, 112, 125), width=int(6 * u))
+        d.line([ox + 225 * u, oy - 50 * u, ox + 270 * u, oy - 400 * u], fill=(170, 175, 186), width=int(26 * u))
+        R(205, -455, 325, -385, 14, (45, 47, 58))
+        R(220, -444, 300, -408, 6, (110, 235, 150), 2)
+        d.line([ox + 262 * u, oy - 350 * u, ox + 130 * u, oy - 330 * u], fill=(235, 80, 70), width=int(20 * u))
+    elif typ == "poster":        # framed portrait ("member of the month"); "face": character colors
+        R(-170, -440, 170, 0, 10, (214, 165, 60), 8)
+        R(-146, -416, 146, -24, 4, (250, 244, 226), 3)
+        fc = p.get("face", {})
+        sk, sh, hr = rgb(fc.get("skin", "#e0a878")), rgb(fc.get("shirt", "#ff7f6e")), rgb(fc.get("hair", "#4a2f20"))
+        d.chord([ox - 105 * u, oy - 185 * u, ox + 105 * u, oy - 5 * u], 180, 360, fill=sh, outline=shade(sh, 0.6), width=int(4 * u))
+        d.ellipse([ox - 78 * u, oy - 330 * u, ox + 78 * u, oy - 170 * u], fill=sk, outline=shade(sk, 0.7), width=int(4 * u))
+        d.chord([ox - 84 * u, oy - 342 * u, ox + 84 * u, oy - 200 * u], 180, 360, fill=hr)
+        for sx in (-1, 1):
+            d.ellipse([ox + (sx * 30 - 21) * u, oy - 268 * u, ox + (sx * 30 + 21) * u, oy - 226 * u], fill="white", outline=(60, 45, 40), width=int(5 * u))
+            d.ellipse([ox + (sx * 30 - 7) * u, oy - 252 * u, ox + (sx * 30 + 7) * u, oy - 238 * u], fill=(40, 26, 20))
+            d.ellipse([ox + (sx * 62 - 8) * u, oy - 300 * u, ox + (sx * 62 + 8) * u, oy - 278 * u], fill=(140, 210, 255))
+        d.ellipse([ox - 14 * u, oy - 212 * u, ox + 14 * u, oy - 186 * u], fill=(95, 30, 40))
+        txt, size = p.get("text", ""), 46
+        while size > 14 and d.textlength(txt, font=font(FONT, size * u)) > 270 * u:
+            size -= 2
+        f = font(FONT, size * u)
+        d.text((ox - d.textlength(txt, font=f) / 2, oy - (356 + size) * u), txt, font=f, fill=(200, 50, 50))
+        R(-146, -76, 146, -24, 4, (214, 165, 60), 2)
+        nm = p.get("name", "")
+        f = font(FONT, 38 * u)
+        d.text((ox - d.textlength(nm, font=f) / 2, oy - 72 * u), nm, font=f, fill=(60, 40, 20))
     if p.get("rot"):
         img = img.rotate(p["rot"], resample=Image.BICUBIC, center=(ox, oy - 150 * u))
     img = img.reduce(SS)
@@ -1293,6 +1345,102 @@ class BG:
             self.rr(x, y, x + 80, y + 110, 4, shade(wall, 0.94))
         self.d.rectangle(self.B(0, 1370, W, 1400), fill=(255, 255, 255))
         self.floor_boards(1400, (196, 142, 96))
+
+    def bg_gym(self):              # gym floor: mirror wall, dumbbell rack, wall bars
+        wall = (226, 228, 236)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        self.d.rectangle(self.B(0, 0, W, 170), fill=(58, 60, 74))
+        for x in (90, 430, 770):
+            self.rr(x, 110, x + 220, 138, 10, (255, 250, 220))
+        self.poly([(0, 250), (W, 330), (W, 420), (0, 340)], (255, 122, 60))
+        self.poly([(0, 360), (W, 440), (W, 470), (0, 390)], (90, 70, 190))
+        for x in (60, 400, 740):                                             # mirrors
+            self.rr(x, 520, x + 300, 1120, 6, (190, 216, 228), (140, 148, 162), 8)
+            self.poly([(x + 40, 1110), (x + 110, 1110), (x + 250, 530), (x + 180, 530)], (212, 232, 240))
+            self.poly([(x + 140, 1110), (x + 160, 1110), (x + 290, 570), (x + 290, 530), (x + 280, 530)], (212, 232, 240))
+        self.rr(40, 1180, 1040, 1206, 6, (80, 84, 98), (50, 52, 64), 4)       # rack
+        self.rr(40, 1290, 1040, 1316, 6, (80, 84, 98), (50, 52, 64), 4)
+        for x in (60, 520, 990):
+            self.rr(x, 1160, x + 28, 1400, 4, (62, 64, 78))
+        cols = [(235, 80, 70), (250, 190, 60), (70, 165, 215), (110, 190, 100)]
+        for r, y in enumerate((1180, 1290)):
+            for i in range(9):
+                x = 100 + i * 100 + (r * 14)
+                c = cols[(i + r) % 4]
+                self.rr(x, y - 40, x + 66, y - 26, 5, (150, 154, 166))
+                for dx in (0, 48):
+                    self.rr(x + dx - 4, y - 62, x + dx + 20, y - 2, 6, c, shade(c, 0.6), 3)
+        self.d.rectangle(self.B(0, 1390, W, H), fill=(72, 76, 92))
+        for y in (1500, 1640, 1800):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=(60, 63, 78), width=int(5 * K))
+        for x in range(-300, W + 400, 200):
+            self.d.line([((x * 0.6 + 216) * K, 1390 * K), (x * K, H * K)], fill=(60, 63, 78), width=int(5 * K))
+
+    def bg_gymdesk(self):          # gym reception: counter, turnstile, dumbbell sign
+        wall = (74, 60, 128)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        for x in range(0, W, 180):
+            self.d.rectangle(self.B(x, 0, x + 90, 1390), fill=shade(wall, 1.06))
+        self.rr(290, 210, 790, 420, 40, (255, 122, 60), (200, 80, 30), 8)     # sign
+        self.rr(420, 300, 660, 330, 8, (255, 255, 255))
+        for x in (372, 402, 652, 682):
+            h = 52 if x in (402, 652) else 34
+            self.rr(x, 315 - h, x + 26, 315 + h, 8, (255, 255, 255))
+        self.rr(40, 560, 330, 1390, 8, (188, 216, 230), (240, 240, 245), 14)  # way in
+        self.d.rectangle(self.B(54, 1200, 316, 1386), fill=(72, 76, 92))
+        self.rr(90, 1060, 280, 1200, 8, (110, 115, 132))
+        self.rr(700, 600, 1040, 640, 6, (250, 244, 230))                     # shelf with bottles and towels
+        for i, x in enumerate((720, 780, 840)):
+            c = [(110, 190, 100), (70, 165, 215), (250, 190, 60)][i]
+            self.rr(x, 510, x + 42, 600, 12, c, shade(c, 0.6), 3)
+            self.rr(x + 10, 490, x + 32, 512, 4, (60, 60, 70))
+        for i in range(3):
+            self.rr(910, 570 - i * 28, 1020, 598 - i * 28, 12, (250, 250, 250), (200, 200, 210), 3)
+        self.rr(560, 1090, 1100, 1130, 10, (250, 244, 230), (190, 180, 165), 4)  # counter
+        self.rr(585, 1130, 1100, 1400, 6, (255, 122, 60), (200, 80, 30), 4)
+        self.d.rectangle(self.B(590, 1220, 1100, 1250), fill=(250, 244, 230))
+        self.rr(860, 950, 1020, 1070, 10, (50, 52, 62), (30, 30, 36), 4)
+        self.rr(925, 1070, 955, 1092, 4, (50, 52, 62))
+        self.d.rectangle(self.B(0, 1390, W, H), fill=(205, 208, 218))
+        for y in (1490, 1630, 1800):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=(182, 186, 198), width=int(4 * K))
+        self.rr(350, 1130, 450, 1430, 16, (170, 175, 186), (110, 115, 128), 5)   # turnstile
+        self.ell(376, 1150, 424, 1198, (235, 80, 70), (150, 40, 40), 4)
+        for x1, y1 in ((230, 1270), (270, 1370)):
+            self.d.line([(372 * K, 1260 * K), (x1 * K, y1 * K)], fill=(120, 125, 140), width=int(18 * K))
+
+    def bg_den(self):              # small living room: TV rack, armchair, lamp
+        wall = (92, 98, 140) if self.mood == "night" else (246, 214, 176)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        self.d.rectangle(self.B(0, 1010, W, 1390), fill=shade(wall, 0.9))
+        self.d.rectangle(self.B(0, 1000, W, 1022), fill=(255, 250, 240))
+        top, bot, _ = SKIES[self.mood]
+        for y in range(300, 820):
+            self.d.line([(90 * K, y * K), (430 * K, y * K)], fill=mix(top, bot, (y - 300) / 520))
+        if self.mood != "night":
+            self.d.rectangle(self.B(90, 300, 430, 820), fill=(140, 206, 246))
+            for x, y in ((150, 420), (300, 640)):
+                for dx, r in ((0, 26), (34, 36), (74, 28)):
+                    self.ell(x + dx - r, y - r, x + dx + r, y + r, (255, 255, 255))
+        self.ell(60, 700, 300, 900, (110, 175, 100))
+        self.d.rectangle(self.B(60, 820, 460, 1000), fill=wall)
+        self.d.rectangle(self.B(90, 300, 430, 820), outline=(255, 250, 240), width=int(20 * K))
+        self.d.line([(90 * K, 560 * K), (430 * K, 560 * K)], fill=(255, 250, 240), width=int(12 * K))
+        self.rr(640, 420, 830, 640, 6, (90, 150, 140), (255, 250, 240), 12)
+        self.ell(690, 480, 780, 580, (250, 200, 90))
+        self.rr(870, 480, 1000, 600, 6, (214, 110, 90), (255, 250, 240), 10)
+        self.floor_boards(1390, (150, 104, 76))
+        self.ell(60, 1530, 1020, 1840, (70, 130, 140), (48, 98, 108), 6)
+        c = (112, 142, 84)                                                   # big couch
+        self.rr(330, 960, 1010, 1250, 50, c, shade(c, 0.65), 6)
+        self.rr(350, 1160, 990, 1370, 34, shade(c, 1.12), shade(c, 0.65), 6)
+        self.d.line([(670 * K, 990 * K), (670 * K, 1350 * K)], fill=shade(c, 0.65), width=int(5 * K))
+        for x in (290, 950):
+            self.rr(x, 1080, x + 95, 1385, 36, shade(c, 0.92), shade(c, 0.65), 6)
+        self.rr(410, 1050, 540, 1170, 24, (250, 190, 60), (190, 135, 30), 4)
+        self.d.line([(190 * K, 760 * K), (190 * K, 1400 * K)], fill=(80, 60, 50), width=int(12 * K))
+        self.poly([(120, 1000), (260, 1000), (232, 870), (148, 870)], (255, 226, 150), (190, 150, 80), 4)
+        self.rr(130, 1390, 250, 1412, 8, (80, 60, 50))
 
 
 _bg_cache = {}

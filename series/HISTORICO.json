@@ -181,6 +181,44 @@
    ],
    "produto": "mudanca-sem-caos (QUERO)",
    "status": "agendada 29/12"
+  },
+  {
+   "slug_pt": "cancelar-academia",
+   "slug_en": "cancel-gym-en",
+   "titulo": "Era só cancelar a academia",
+   "area": "academia",
+   "cenario": "recepção da academia (balcão, catraca), salão com espelhos e halteres, sala de casa com sofá verde, calçada",
+   "gancho": "confissao (parte 1), frase/situação absurda (parte 2), pergunta-direta (parte 3)",
+   "virada": "erro-de-identidade (parte 2) + efeito-colateral (parte 3)",
+   "narrador": "eu (o Beto, 3 anos pagando e 2 visitas)",
+   "ritmo": "dias numerados na parte 1, tentativas de ser expulso na 2, efeito dominó na 3",
+   "piadas": [
+    "segunda visita foi pra buscar o guarda-chuva",
+    "cada visita custou R$ 1.620",
+    "entrar: um botão; sair: só presencialmente",
+    "recepcionista com saudade de quem nunca viu",
+    "dez minutinhos de esteira 'e a gente conversa'",
+    "'o sistema voltou, mas caiu o Wallace'",
+    "idoso tenta cancelar desde 2009",
+    "aluno do mês por ir 19 vezes tentar cancelar",
+    "treinar de jeans e comer pastel na esteira vira moda",
+    "prancheta + espelho + cara de cansado = professor",
+    "aula de sentar e levantar do sofá",
+    "assina sem ler: era contrato de trabalho",
+    "'eu também': 52 de 60 tinham vindo cancelar",
+    "o sistema nunca caiu, tinha um botão",
+    "52 pessoas com cadeira na calçada"
+   ],
+   "fala_final": "Pode, Wallace. Mas pra sair, é só presencialmente.",
+   "elenco": [
+    "Beto: camisa coral com listra azul-marinho, cabelo tigela castanho, óculos redondos, calça jeans",
+    "Kelly: camisa branca com listra laranja, coque loiro",
+    "Wallace: camisa preta com listra verde-neon, cabelo curto preto",
+    "Seu Ademir: camisa verde-água com cinto rosa, boné rosa, barba branca",
+    "figurantes: ruivo espetado de amarelo; cabelo longo castanho de roxo; careca de barba e verde"
+   ],
+   "produto": "quinze-minutos (QUERO)",
+   "status": "agendada 30/12"
   }
  ]
 }

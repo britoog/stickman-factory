@@ -1,0 +1,21 @@
+{
+ "nome": "15 Minutos em Casa: o plano de 4 semanas pra sair do sofá com uma cadeira e uma parede",
+ "nome_curto": "15 Minutos em Casa",
+ "descricao": "E-book em PDF (34 páginas) pra quem está parado e quer começar a se mexer em casa, sem equipamento: plano de 4 semanas com três sessões de 15 minutos por semana, aquecimento e volta à calma, 8 movimentos ilustrados e explicados passo a passo, com cadeira e parede (cada um em versão leve, normal e com desafio), o dia de 2 minutos pra quando nada dá certo, medição sem balança, o que fazer depois da semana 4 e um bônus com mensagem pronta pra cancelar academia. Inclui calendário e cola dos movimentos pra imprimir. Conteúdo informativo, não substitui orientação profissional.",
+ "chamada": "Pra quem paga academia e só foi duas vezes (como o Beto).",
+ "serie": "Era só cancelar a academia",
+ "palavras": ["QUERO"],
+ "preco": 27.0,
+ "garantia_dias": 7,
+ "formato_busca": ["e-book", "ebook", "livro digital", "digital"],
+ "categoria_busca": ["esporte", "fitness", "saúde", "educacional", "geral", "outros"],
+ "imagem": "capa_produto.png",
+ "imagem_site": "mockup_3d.png",
+ "arquivo": "ebook.pdf",
+ "arquivo_titulo": "15 Minutos em Casa (PDF)",
+ "arquivo_descricao": "Plano de 4 semanas, 8 movimentos em três versões, calendário e cola pra imprimir.",
+ "mensagem_email": "Oi! Obrigado pela compra 🪑 O seu plano 15 Minutos em Casa está no link de acesso deste e-mail. Antes de começar, leia a página 4 (É seguro pra mim?). Depois, separe uma cadeira firme, veja o aquecimento na página 9 e vá pra semana 1, na página 21. Qualquer dúvida, é só responder este e-mail.",
+ "url_venda": "https://britoog.github.io/stickman-factory/produtos/quinze-minutos/",
+ "pagina": "pagina.md",
+ "criado_em": "2026-12-30"
+}

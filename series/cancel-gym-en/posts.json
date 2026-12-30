@@ -1,0 +1,27 @@
+{
+ "series": "cancel-gym-en",
+ "lang": "en-us",
+ "targets": [
+  "youtube"
+ ],
+ "parts": {
+  "1": {
+   "youtube": {
+    "title": "3 Years Of Gym Fees. I Went Twice. ☂️ (Part 1)",
+    "text": "All I had to do was cancel. The old man by the weights has been trying since 2009.\nPart 2 comes out tomorrow. Subscribe to see who was on that wall!\n#animation #storytime #gym #newyear #funny #shorts"
+   }
+  },
+  "2": {
+   "youtube": {
+    "title": "I Tried To Get Kicked Out Of My Gym 🏆 (Part 2)",
+    "text": "Jeans, a pastry on the treadmill, and thirty-four people who think I am the coach.\nPart 3 tomorrow. Subscribe!\n#animation #storytime #gym #newyear #funny #shorts"
+   }
+  },
+  "3": {
+   "youtube": {
+    "title": "My First Day At A Job I Never Asked For 📋 (Part 3)",
+    "text": "Sixty people showed up. Then one of them raised a hand.\nSubscribe for the next story!\n#animation #storytime #gym #newyear #funny #shorts"
+   }
+  }
+ }
+}
