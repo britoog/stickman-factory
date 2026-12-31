@@ -348,6 +348,23 @@
    "variante": "tiktok"
   },
   {
+   "serie": "uma-parede",
+   "parte": 1,
+   "plataforma": "instagram",
+   "due_at": "2027-01-01T15:00:00Z",
+   "buffer_id": "6b3607ed066df54c82f183e7",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/uma-parede-parte1.mp4"
+  },
+  {
+   "serie": "uma-parede",
+   "parte": 1,
+   "plataforma": "tiktok",
+   "due_at": "2027-01-01T15:30:00Z",
+   "buffer_id": "6b3607ee2d966fc1e30ee50a",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/uma-parede-parte1-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
    "serie": "moving-day-en",
    "parte": 1,
    "plataforma": "youtube",
@@ -373,6 +390,23 @@
    "variante": "tiktok"
   },
   {
+   "serie": "uma-parede",
+   "parte": 2,
+   "plataforma": "instagram",
+   "due_at": "2027-01-02T15:00:00Z",
+   "buffer_id": "6b3607ef6fcef7f14c694996",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/uma-parede-parte2.mp4"
+  },
+  {
+   "serie": "uma-parede",
+   "parte": 2,
+   "plataforma": "tiktok",
+   "due_at": "2027-01-02T15:30:00Z",
+   "buffer_id": "6b3607ef5871fb99d5bc72f3",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/uma-parede-parte2-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
    "serie": "moving-day-en",
    "parte": 2,
    "plataforma": "youtube",
@@ -387,6 +421,23 @@
    "due_at": "2027-01-02T22:00:00Z",
    "buffer_id": "6b34b7c5929979eff7aa7954",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cancelar-academia-parte3.mp4"
+  },
+  {
+   "serie": "uma-parede",
+   "parte": 3,
+   "plataforma": "instagram",
+   "due_at": "2027-01-03T15:00:00Z",
+   "buffer_id": "6b3607f0066df54c82f184ce",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/uma-parede-parte3.mp4"
+  },
+  {
+   "serie": "uma-parede",
+   "parte": 3,
+   "plataforma": "tiktok",
+   "due_at": "2027-01-03T15:30:00Z",
+   "buffer_id": "6b3607f1bb0f54f22dbce18b",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/uma-parede-parte3-tiktok.mp4",
+   "variante": "tiktok"
   },
   {
    "serie": "moving-day-en",

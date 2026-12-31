@@ -262,8 +262,8 @@ def draw_item(d, item, hx, hy, u, t, anim):
         c_ = rgb(anim_color or "#8fdcb8")
         d.line([hx, hy + 30 * u, hx, hy - 90 * u, hx + 70 * u, hy - 110 * u, hx + 70 * u, hy - 150 * u], fill=(130, 135, 146), width=int(9 * u), joint="curve")
         R(-11, -40, 11, 46, 8, (235, 90, 70))
-        R(-20, -206, 160, -146, 22, c_)
-        d.rounded_rectangle([hx - 6 * u, hy - 196 * u, hx + 140 * u, hy - 184 * u], 6 * u, fill=shade(c_, 1.2))
+        R(-20, -206, 130, -146, 22, c_)
+        d.rounded_rectangle([hx - 6 * u, hy - 196 * u, hx + 112 * u, hy - 184 * u], 6 * u, fill=shade(c_, 1.2))
         return (hx + 70 * u, hy - 206 * u)
     if item == "sledge":       # sledgehammer held upright
         d.line([hx, hy + 90 * u, hx, hy - 190 * u], fill=(186, 132, 80), width=int(18 * u))

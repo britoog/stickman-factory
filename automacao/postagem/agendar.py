@@ -162,7 +162,10 @@ def enviar(plano):
     import hospedagem
     disp = hospedar(plano)
     fila = carregar_fila()
+    fora = set()  # canais que o plano do Buffer não publica sozinho: ficam pendentes, os outros seguem
     for item in plano:
+        if item["plataforma"] in fora:
+            continue
         plat, c = item["plataforma"], CFG["canais"][item["plataforma"]]
         if not c["channel_id"]:
             print(f"! {plat}: channel_id vazio em config.json (rode `python3 buffer.py canais`)")
@@ -174,7 +177,14 @@ def enviar(plano):
         leg = item["legenda"]
         texto, titulo = (leg["text"], leg["title"]) if isinstance(leg, dict) else (leg, None)
         inp = buffer.montar_input(plat, c, texto, url, item["due_at"], titulo)
-        post = criar_com_espera(buffer, inp)
+        try:
+            post = criar_com_espera(buffer, inp)
+        except buffer.BufferError as e:
+            if "Automatic publishing" not in str(e):
+                raise
+            print(f"! {plat}: não agendado, continua pendente. {e}")
+            fora.add(plat)
+            continue
         fila["posts"].append({k: item[k] for k in ("serie", "parte", "plataforma", "due_at")}
                              | {"buffer_id": post["id"], "video": url} | ({"variante": var} if var else {}))
         salvar_fila(fila)  # salva a cada post: se cair no meio, não duplica
