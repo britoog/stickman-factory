@@ -603,7 +603,7 @@ def render_char(spec, c, t, st, mouth_open, z, pop):
             d.polygon([P(outer + side * 4, ey - 4), P(ex - side * ew, ey - eh - 6), P(outer + side * 4, ey - eh - 8)], fill=skin)
     if glasses == "sun":
         for ex in exs:
-            d.rounded_rectangle(box(ex - 40, ey - 26, ex + 40, ey + 26), 16 * u, fill=(25, 25, 32))
+            d.rounded_rectangle(box(ex - 42, ey - 35, ex + 42, ey + 34), 18 * u, fill=(25, 25, 32))
             d.line([P(ex - 22, ey - 14), P(ex - 6, ey - 20)], fill=(120, 120, 140), width=ow(5))
         d.line([P(exs[0] + 36, ey - 10), P(exs[1] - 36, ey - 10)], fill=(25, 25, 32), width=ow(8))
     elif glasses == "round":
