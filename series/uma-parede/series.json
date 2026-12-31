@@ -1,0 +1,2976 @@
+{
+ "title": "Era só pintar uma parede",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.08,
+ "pspeed": 1.08,
+ "product": {
+  "name": "Parede Nova: o guia pra pintar a sua casa sem ser pintor",
+  "keyword": "QUERO",
+  "dir": "produtos/parede-nova"
+ },
+ "characters": {
+  "me": {
+   "name": "IVAN",
+   "role": "vende tinta",
+   "shirt": "#8d3b72",
+   "belt": "#ffcc80",
+   "hair": "short",
+   "hair_color": "#d2691e",
+   "beard": "#d2691e",
+   "skin": "#ffdbac",
+   "pants": "#4a5a70"
+  },
+  "livia": {
+   "name": "LÍVIA",
+   "role": "\"é só uma parede\"",
+   "shirt": "#4fc3f7",
+   "belt": "#ffffff",
+   "hair": "long",
+   "hair_color": "#e6c36a",
+   "glasses": "round",
+   "skin": "#f1c27d",
+   "pants": "#5c6bc0",
+   "voice": "pf_dora"
+  },
+  "renato": {
+   "name": "RENATO",
+   "role": "o marido",
+   "shirt": "#a1887f",
+   "stripe": "#ffab91",
+   "hair": "bowl",
+   "hair_color": "#1c1512",
+   "skin": "#a86b3c",
+   "pants": "#37474f",
+   "voice": "pm_alex",
+   "pvoice": "cadu"
+  },
+  "amadeu": {
+   "name": "SEU AMADEU",
+   "role": "o dono do apê",
+   "shirt": "#dce775",
+   "stripe": "#33691e",
+   "hair": "none",
+   "glasses": "sun",
+   "skin": "#e0a878",
+   "pants": "#6d4c41",
+   "voice": "pm_santa"
+  },
+  "i1": {
+   "shirt": "#ef9a9a",
+   "stripe": "#6a1b9a",
+   "hair": "spiky",
+   "hair_color": "#7b4a2b",
+   "skin": "#8d5a36",
+   "pants": "#3f6fb5",
+   "voice": "pm_alex",
+   "pvoice": "cadu"
+  },
+  "i2": {
+   "shirt": "#b2dfdb",
+   "belt": "#d84315",
+   "hair": "bun",
+   "hair_color": "#5d2e1f",
+   "skin": "#f0c8a0",
+   "pants": "#3f4f6f"
+  },
+  "i3": {
+   "shirt": "#90a4ae",
+   "stripe": "#fff176",
+   "hair": "cap",
+   "cap": "#43a047",
+   "skin": "#c98a5b",
+   "pants": "#5d4037"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Regra número um da loja de tinta: nunca deixe ninguém pintar uma parede só. Eu deixei.",
+     "bg": "paintshop",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "card": {
+      "title": "NUNCA PINTE\nUMA PAREDE SÓ",
+      "sub": "...eu trabalho com isso"
+     },
+     "props": [
+      {
+       "type": "sign",
+       "x": 0.5,
+       "y": 0.42,
+       "s": 0.95,
+       "text": "NUNCA\nUMA PAREDE SÓ"
+      }
+     ]
+    },
+    {
+     "text": "Nove dias depois, essa moça não tinha mais cozinha.",
+     "bg": "nokitchen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "sledge"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "9 DIAS",
+       "word": "Nove",
+       "color": "#ff5a5a",
+       "size": 160
+      }
+     ],
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.74,
+       "y": 0.88,
+       "s": 1.1
+      }
+     ]
+    },
+    {
+     "text": "Começou numa terça. Ela entrou, sorriu, e pediu uma latinha.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "É só uma parede. A de trás do sofá.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SÓ UMA PAREDE",
+       "word": "uma",
+       "color": "#ffd23f",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "Era só apontar pra placa. Mas ela tava tão feliz.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "sign",
+       "x": 0.5,
+       "y": 0.42,
+       "s": 0.95,
+       "text": "NUNCA\nUMA PAREDE SÓ"
+      }
+     ]
+    },
+    {
+     "text": "Vendi. Quarenta e nove reais. Verde.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "paintcan"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 49",
+       "word": "Quarenta",
+       "color": "#7CFC8A",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "E a parede ficou perfeita. Parecia revista.",
+     "bg": "flatgreen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roller"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "stars",
+       "on": "livia",
+       "word": "perfeita"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.62,
+       "y": 0.8,
+       "s": 0.85,
+       "color": "#e58a6a"
+      }
+     ]
+    },
+    {
+     "text": "Esse foi o problema.",
+     "bg": "flatgreen",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Moço, as outras três paredes ficaram encardidas.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia",
+     "fx": [
+      {
+       "type": "label",
+       "text": "QUINTA",
+       "word": "Moço",
+       "color": "#5ee0ff",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "Não ficaram. Sempre foram. Só que agora elas tinham com quem se comparar.",
+     "bg": "flatgreen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.45,
+       0.42
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "punch": [
+      {
+       "word": "comparar",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Na sexta, ela voltou pelo teto. No sábado, pelo rodapé. No domingo, pelas portas.",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "paintcan:#f4ecd8"
+      },
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "TETO",
+       "word": "teto",
+       "color": "#5ee0ff",
+       "size": 95,
+       "y": 400
+      },
+      {
+       "type": "label",
+       "text": "RODAPÉ",
+       "word": "rodapé",
+       "color": "#5ee0ff",
+       "size": 95,
+       "y": 520
+      },
+      {
+       "type": "label",
+       "text": "PORTAS",
+       "word": "portas",
+       "color": "#5ee0ff",
+       "size": 95,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "text": "Ficou lindo. Só que agora o sofá não combina.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia"
+    },
+    {
+     "text": "Senhora, isso aqui é uma loja de tinta.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.35
+    },
+    {
+     "text": "Ela pintou o sofá.",
+     "bg": "flatnew",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.46,
+       0.46
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roller"
+      }
+     ],
+     "pause": 0.6,
+     "fx": [
+      {
+       "type": "impact",
+       "x": 0.62,
+       "y": 0.68,
+       "word": "sofá"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.62,
+       "y": 0.8,
+       "s": 0.85,
+       "color": "#3f9c74"
+      }
+     ]
+    },
+    {
+     "text": "Na terça, veio o marido. Sozinho. Falando baixinho.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Amigo. Pelo amor de Deus. Para de vender pra ela.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "renato"
+    },
+    {
+     "text": "Hoje cedo ela olhou pra cozinha. E ficou quieta.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "renato",
+     "punch": [
+      {
+       "word": "quieta",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Nisso, toca o telefone da loja. Era ela.",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "TRRRIM",
+       "word": "telefone",
+       "color": "#ffd23f",
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "Moço, vocês vendem marreta?",
+     "bg": "oldkitchen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia",
+     "fx": [
+      {
+       "type": "label",
+       "text": "MARRETA",
+       "word": "marreta",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "E o marido me contou o pior. Aquele apartamento era alugado.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "ALUGADO",
+       "word": "alugado",
+       "color": "#ff5a5a",
+       "size": 120,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "O dono não sabia. Ainda. Parte dois amanhã.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 2 →",
+       "word": "dois",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Vai pintar a sua? Comenta quero, que o passo a passo vai no seu direct. Sem marreta.",
+     "bg": "flatnew",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roller"
+      }
+     ],
+     "pause": 0.22,
+     "tiktok_text": "Me segue pra ver a parte dois. E não encosta na sua parede até lá.",
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Moço, vocês vendem marreta?",
+     "bg": "oldkitchen",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia",
+     "card": {
+      "title": "ELA QUER\nUMA MARRETA",
+      "sub": "...e o apê é alugado"
+     }
+    },
+    {
+     "text": "Eu disse que não. Ela comprou em outra loja. Oitenta e nove reais.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 89",
+       "word": "Oitenta",
+       "color": "#ff5a5a",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "No contrato, é proibido furar. Marreta nem aparece, porque ninguém imaginou.",
+     "bg": "oldkitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "paper",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "renato"
+    },
+    {
+     "text": "Calma, amor. É só a prateleira.",
+     "bg": "oldkitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "sledge"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia"
+    },
+    {
+     "text": "Só que a prateleira segurava o armário. E o armário segurava os azulejos.",
+     "bg": "nokitchen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "sledge"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "shake": [
+      {
+       "word": "prateleira"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "ARMÁRIO",
+       "word": "armário",
+       "color": "#5ee0ff",
+       "size": 100,
+       "y": 410
+      },
+      {
+       "type": "label",
+       "text": "AZULEJOS",
+       "word": "azulejos",
+       "color": "#ff5a5a",
+       "size": 100,
+       "y": 540
+      }
+     ],
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.72,
+       "y": 0.88,
+       "s": 1.2
+      }
+     ]
+    },
+    {
+     "text": "E os azulejos seguravam o casamento.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "renato",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.5,
+       "y": 0.95,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "text": "Aí chegou uma mensagem do dono do apartamento.",
+     "bg": "nokitchen",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Oi! Passo aí sábado, às nove, pra ver a sala.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SÁBADO, 9H",
+       "word": "sábado",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "Isso era quinta. Correram pra loja.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "enter": "left"
+      },
+      {
+       "id": "renato",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "A gente precisa da cor de antes! Aquele branco velho!",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia"
+    },
+    {
+     "text": "Sabe quem fabrica tinta com cara de velha? Ninguém.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "punch": [
+      {
+       "word": "Ninguém",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Então eu inventei. Branco, uma xícara de café, e um pouco de tristeza.",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "paintcan:#e2d6b8"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "BRANCO",
+       "word": "Branco",
+       "color": "#ffd23f",
+       "size": 95,
+       "y": 400
+      },
+      {
+       "type": "label",
+       "text": "+ CAFÉ",
+       "word": "café",
+       "color": "#ffd23f",
+       "size": 95,
+       "y": 520
+      },
+      {
+       "type": "label",
+       "text": "+ TRISTEZA",
+       "word": "tristeza",
+       "color": "#ffd23f",
+       "size": 95,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "text": "Passamos a madrugada pintando uma sala linda de feio.",
+     "bg": "flatnew",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "roller:#e2d6b8"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "roller:#e2d6b8"
+      },
+      {
+       "id": "renato",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "roller:#e2d6b8"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Ficou idêntico. Até a mancha de umidade eu fiz à mão.",
+     "bg": "flatold",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "idêntico"
+      }
+     ]
+    },
+    {
+     "text": "E a cozinha? A gente pendurou um lençol na frente.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "PLANO B",
+       "word": "lençol",
+       "color": "#ffd23f",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Sábado. Nove em ponto. Campainha.",
+     "bg": "flatsheet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "renato",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.35,
+     "fx": [
+      {
+       "type": "label",
+       "text": "BLIM BLOM",
+       "word": "Campainha",
+       "color": "#ffd23f",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Bom dia! Eu vim ver a parede verde.",
+     "bg": "flatsheet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open",
+       "enter": "left"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "amadeu",
+     "fx": [
+      {
+       "type": "label",
+       "text": "VERDE?!",
+       "word": "verde",
+       "color": "#7CFC8A",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "A Lívia tinha postado na internet. Trezentas mil pessoas viram.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      },
+      {
+       "id": "renato",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "300 MIL",
+       "word": "Trezentas",
+       "color": "#5ee0ff",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "Eu vim fazer uma proposta. Cadê ela?",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu"
+    },
+    {
+     "text": "Tava ali. Debaixo de duas demãos de tristeza.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.35,
+       0.35
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Aí ele olhou pro lençol. E o lençol mexeu. Amanhã, parte três.",
+     "bg": "flatsheet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 3 →",
+       "word": "três",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Mora de aluguel e quer cor na parede? Comenta quero, que o guia vai no seu direct.",
+     "bg": "flatnew",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "tiktok_text": "Me segue, que a parte três começa atrás desse lençol.",
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "Esse é o antes.",
+     "bg": "flatnew",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "card": {
+      "title": "O PIOR ANTES\nE DEPOIS",
+      "sub": "...tem um lençol ali"
+     },
+     "fx": [
+      {
+       "type": "label",
+       "text": "ANTES",
+       "word": "antes",
+       "color": "#7CFC8A",
+       "size": 120,
+       "y": 720
+      }
+     ]
+    },
+    {
+     "text": "E esse é o depois. A gente só fez na ordem errada.",
+     "bg": "flatold",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "DEPOIS",
+       "word": "depois",
+       "color": "#ff5a5a",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "O dono queria a sala verde. E a gente tinha acabado de apagar a sala verde.",
+     "bg": "flatsheet",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      },
+      {
+       "id": "amadeu",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "O que é que tem atrás desse lençol?",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu"
+    },
+    {
+     "text": "Nada.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.55,
+       1.63
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "renato"
+    },
+    {
+     "text": "Nisso, o nada deixou cair um azulejo.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      },
+      {
+       "id": "amadeu",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "shake": [
+      {
+       "word": "azulejo"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PLOFT",
+       "word": "azulejo",
+       "color": "#ff5a5a",
+       "size": 150
+      }
+     ],
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.6,
+       "y": 0.76,
+       "s": 0.45,
+       "word": "azulejo"
+      }
+     ]
+    },
+    {
+     "text": "Ele puxou o lençol. E olhou pro lugar onde existia uma cozinha.",
+     "bg": "nokitchen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.76,
+       "y": 0.88,
+       "s": 1.1
+      }
+     ]
+    },
+    {
+     "text": "Eu posso explicar. Começou com uma parede.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia"
+    },
+    {
+     "text": "Uma só?",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu"
+    },
+    {
+     "text": "Uma só.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "livia"
+    },
+    {
+     "text": "A cozinha, vocês pagam. Mas eu tenho onze apartamentos vazios, e quero uma parede verde em cada um.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu",
+     "fx": [
+      {
+       "type": "label",
+       "text": "11 APÊS",
+       "word": "onze",
+       "color": "#ffd23f",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Só que o código da cor tava na lata. E a lata tava no lixo.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "CÓDIGO: ???",
+       "word": "código",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "Não existia mais verde em lugar nenhum. A não ser...",
+     "bg": "flatold",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "text": "O sofá!",
+     "bg": "flatold",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.46,
+       0.46
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up",
+       "anim": "jump"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "livia",
+     "fx": [
+      {
+       "type": "label",
+       "text": "O SOFÁ!",
+       "word": "sofá",
+       "color": "#7CFC8A",
+       "size": 150
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.62,
+       "y": 0.8,
+       "s": 0.85,
+       "color": "#3f9c74"
+      }
+     ]
+    },
+    {
+     "text": "Levaram um sofá pra loja de tinta. A máquina leu a cor. Deu certinho.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "certinho"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.6,
+       "y": 0.86,
+       "s": 0.8,
+       "color": "#3f9c74"
+      }
+     ]
+    },
+    {
+     "text": "E dessa vez eu escrevi tudo num papel. Lavar, lixar, fita, duas demãos. E a hora de parar.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "A HORA DE PARAR",
+       "word": "parar",
+       "color": "#ffd23f",
+       "size": 90
+      }
+     ]
+    },
+    {
+     "text": "Funcionou. Onze paredes lindas. Tudo alugado em um mês.",
+     "bg": "flatgreen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roller"
+      },
+      {
+       "id": "amadeu",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Aí, numa segunda-feira, entrou um rapaz na loja. Moço, as outras três paredes...",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "i1",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Ficaram encardidas?",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Como é que você sabe?",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "i1",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "i1"
+    },
+    {
+     "text": "Atrás dele, tinha mais dez.",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "i2",
+       "x": 0.18,
+       "y": 0.87,
+       "s": 0.92,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      },
+      {
+       "id": "i1",
+       "x": 0.46,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      },
+      {
+       "id": "i3",
+       "x": 0.78,
+       "y": 0.87,
+       "s": 0.92,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "+10",
+       "word": "dez",
+       "color": "#ff5a5a",
+       "size": 180
+      }
+     ]
+    },
+    {
+     "text": "O meu patrão mandou fazer uma placa nova.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "sign",
+       "x": 0.5,
+       "y": 0.42,
+       "s": 0.95,
+       "ink": "#1f7a4d",
+       "color": "#ffffff",
+       "text": "SÓ UMA?\nCLARO!"
+      }
+     ]
+    },
+    {
+     "text": "Ficou linda. Branquinha. Só que agora, a parede atrás dela...",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "props": [
+      {
+       "type": "sign",
+       "x": 0.5,
+       "y": 0.42,
+       "s": 0.95,
+       "ink": "#1f7a4d",
+       "color": "#ffffff",
+       "text": "SÓ UMA?\nCLARO!"
+      }
+     ]
+    },
+    {
+     "text": "Tudo bem. É só uma.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "roller"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "text": "Aquele papel virou um guia. Comenta quero, que ele chega no seu direct. Tem até a página da hora de parar.",
+     "bg": "flatnew",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.22,
+     "tiktok_text": "Me segue, que amanhã tem outra pessoa estragando uma coisa simples.",
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

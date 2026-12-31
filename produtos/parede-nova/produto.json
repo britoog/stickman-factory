@@ -1,0 +1,34 @@
+{
+ "nome": "Parede Nova: o guia pra pintar a sua casa sem ser pintor",
+ "nome_curto": "Parede Nova",
+ "descricao": "E-book em PDF (34 páginas) pra quem quer pintar uma parede ou um cômodo por conta própria: como escolher a cor e o tipo de tinta, a conta de quantos litros comprar, diagnóstico da parede em 4 testes, mofo, umidade, furos e trincas, lixa e fundo, roteiro de um fim de semana, recorte e rolo, teto, portas e rodapés, tempo entre demãos, a hora de parar, tabela de defeitos e consertos, como guardar a sobra de tinta, o que pedir no orçamento de um pintor e um capítulo pra quem mora de aluguel, com mensagem pronta. Inclui planilha de medidas, lista de compras e cola do dia pra imprimir.",
+ "chamada": "Pra quem disse \"é só uma parede\" (como a Lívia).",
+ "serie": "Era só pintar uma parede",
+ "palavras": [
+  "QUERO"
+ ],
+ "preco": 27.0,
+ "garantia_dias": 7,
+ "formato_busca": [
+  "e-book",
+  "ebook",
+  "livro digital",
+  "digital"
+ ],
+ "categoria_busca": [
+  "casa",
+  "decora",
+  "educacional",
+  "geral",
+  "outros"
+ ],
+ "imagem": "capa_produto.png",
+ "imagem_site": "mockup_3d.png",
+ "arquivo": "ebook.pdf",
+ "arquivo_titulo": "Parede Nova (PDF)",
+ "arquivo_descricao": "Guia completo: escolha da tinta, preparo, pintura, consertos, casa alugada, planilha e lista de compras pra imprimir.",
+ "mensagem_email": "Oi! Obrigado pela compra 🎨 O seu guia Parede Nova está no link de acesso deste e-mail. Comece pela segurança, na página 4. Antes de ir à loja, faça a conta da página 9 e leve a planilha da página 31. Mora de aluguel? Leia antes a página 10. Qualquer dúvida, é só responder este e-mail.",
+ "url_venda": "https://britoog.github.io/stickman-factory/produtos/parede-nova/",
+ "pagina": "pagina.md",
+ "criado_em": "2026-12-31"
+}

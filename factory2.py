@@ -102,6 +102,7 @@ def mouth_envelope(wav, fps, n):
 # ---------------------------------------------------------------- items
 def draw_item(d, item, hx, hy, u, t, anim):
     """Held item at hand (character facing right). Returns nozzle tip."""
+    item, _, anim_color = item.partition(":")
     def R(x0, y0, x1, y1, r, fill, ow=4):
         d.rounded_rectangle([hx + x0 * u, hy + y0 * u, hx + x1 * u, hy + y1 * u], r * u,
                             fill=fill, outline=shade(fill, 0.6), width=max(1, int(ow * u)))
@@ -249,6 +250,26 @@ def draw_item(d, item, hx, hy, u, t, anim):
                    fill=(130, 135, 150), width=max(1, int(5 * u)))
         d.line([hx + 6 * u, hy - 10 * u, hx + 60 * u, hy - 10 * u], fill=(220, 60, 60), width=max(1, int(4 * u)))
         return (hx + 34 * u, hy - 120 * u)
+    if item == "paintcan":     # open can; "paintcan:#rrggbb" picks the paint color
+        c_ = rgb(anim_color or "#3f9c74")
+        d.arc([hx - 52 * u, hy - 30 * u, hx + 72 * u, hy + 90 * u], 180, 360, fill=(120, 125, 135), width=max(1, int(6 * u)))
+        R(-50, 30, 70, 160, 10, (214, 218, 226))
+        d.rectangle([hx - 48 * u, hy + 66 * u, hx + 68 * u, hy + 126 * u], fill=c_)
+        E(-50, 14, 70, 50, c_)
+        d.rounded_rectangle([hx + 34 * u, hy + 30 * u, hx + 52 * u, hy + 100 * u], 9 * u, fill=c_, outline=shade(c_, 0.7), width=max(1, int(3 * u)))
+        return (hx + 10 * u, hy + 14 * u)
+    if item == "roller":       # paint roller
+        c_ = rgb(anim_color or "#8fdcb8")
+        d.line([hx, hy + 30 * u, hx, hy - 90 * u, hx + 70 * u, hy - 110 * u, hx + 70 * u, hy - 150 * u], fill=(130, 135, 146), width=int(9 * u), joint="curve")
+        R(-11, -40, 11, 46, 8, (235, 90, 70))
+        R(-20, -206, 160, -146, 22, c_)
+        d.rounded_rectangle([hx - 6 * u, hy - 196 * u, hx + 140 * u, hy - 184 * u], 6 * u, fill=shade(c_, 1.2))
+        return (hx + 70 * u, hy - 206 * u)
+    if item == "sledge":       # sledgehammer held upright
+        d.line([hx, hy + 90 * u, hx, hy - 190 * u], fill=(186, 132, 80), width=int(18 * u))
+        R(-70, -250, 70, -176, 10, (96, 100, 114), 5)
+        d.rectangle([hx - 62 * u, hy - 238 * u, hx + 62 * u, hy - 226 * u], fill=(150, 155, 168))
+        return (hx, hy - 250 * u)
     if item == "cat":
         draw_cat(d, hx + 10 * u, hy + 50 * u, u * 0.8)
         return (hx + 10 * u, hy - 90 * u)
@@ -353,6 +374,29 @@ def render_prop(p, t, z):
         nm = p.get("name", "")
         f = font(FONT, 38 * u)
         d.text((ox - d.textlength(nm, font=f) / 2, oy - 72 * u), nm, font=f, fill=(60, 40, 20))
+    elif typ == "sign":          # hanging shop sign; "text": lines split by \n
+        for x in (-150, 150):
+            d.line([ox + x * u, oy - 250 * u, ox + x * 0.2 * u, oy - 350 * u], fill=(120, 90, 60), width=int(7 * u))
+        d.ellipse([ox - 12 * u, oy - 362 * u, ox + 12 * u, oy - 338 * u], fill=(90, 92, 104))
+        R(-250, -260, 250, 0, 16, rgb(p.get("color", "#fff3d6")), 9)
+        lines = p.get("text", "").split("\n")
+        size = 92
+        while size > 14 and max(d.textlength(l, font=font(FONT, size * u)) for l in lines) > 440 * u:
+            size -= 2
+        f = font(FONT, size * u)
+        y = oy - (130 + len(lines) * size * 0.62) * u
+        for l in lines:
+            d.text((ox - d.textlength(l, font=f) / 2, y), l, font=f, fill=rgb(p.get("ink", "#b3261e")))
+            y += size * 1.16 * u
+    elif typ == "tiles":         # pile of broken tiles and bricks
+        rnd = random.Random(7)
+        for k in range(26):
+            px, py = rnd.gauss(0, 110), rnd.uniform(-90, 0)
+            px *= 1 + py / 160
+            w_, a_ = rnd.uniform(26, 48), rnd.uniform(0, math.pi)
+            c = [(236, 240, 242), (120, 178, 196), (196, 98, 72), (222, 226, 228)][k % 4]
+            pts = [(ox + (px + math.cos(a_ + q * math.pi / 2) * w_) * u, oy + (py + math.sin(a_ + q * math.pi / 2) * w_ * 0.7) * u) for q in range(4 if k % 3 else 3)]
+            d.polygon(pts, fill=c, outline=shade(c, 0.6), width=max(1, int(4 * u)))
     if p.get("rot"):
         img = img.rotate(p["rot"], resample=Image.BICUBIC, center=(ox, oy - 150 * u))
     img = img.reduce(SS)
@@ -1441,6 +1485,144 @@ class BG:
         self.d.line([(190 * K, 760 * K), (190 * K, 1400 * K)], fill=(80, 60, 50), width=int(12 * K))
         self.poly([(120, 1000), (260, 1000), (232, 870), (148, 870)], (255, 226, 150), (190, 150, 80), 4)
         self.rr(130, 1390, 250, 1412, 8, (80, 60, 50))
+
+
+    def bg_paintshop(self):        # paint store: shelves of cans, color chart, tinting machine, counter
+        wall = (250, 236, 214)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        self.d.rectangle(self.B(0, 0, W, 150), fill=(196, 62, 58))
+        for i, x in enumerate(range(0, W, 120)):
+            self.d.pieslice(self.B(x, 90, x + 120, 210), 0, 180, fill=(196, 62, 58) if i % 2 else (255, 250, 240))
+        cols = [(232, 92, 80), (246, 168, 60), (250, 214, 90), (120, 190, 110), (63, 156, 116), (86, 170, 210), (92, 110, 190), (170, 110, 190), (236, 130, 170)]
+        for r, y in enumerate((520, 720, 920)):                              # shelves
+            self.rr(30, y, 640, y + 26, 6, (176, 124, 82), (120, 82, 52), 4)
+            for i in range(6):
+                x, c = 50 + i * 98, cols[(i * 2 + r * 3) % 9]
+                self.rr(x, y - 112, x + 80, y, 8, (222, 226, 232), (150, 155, 166), 4)
+                self.d.rectangle(self.B(x + 3, y - 80, x + 77, y - 28), fill=c)
+                self.rr(x - 3, y - 122, x + 83, y - 106, 5, (190, 195, 205), (140, 145, 156), 3)
+        self.rr(700, 330, 1040, 820, 12, (255, 255, 255), (170, 160, 150), 6)  # color chart
+        for r in range(6):
+            for c in range(4):
+                base = cols[(r + c * 2) % 9]
+                self.rr(722 + c * 76, 352 + r * 76, 788 + c * 76, 418 + r * 76, 8, mix(base, (255, 255, 255), 0.12 * c))
+        self.d.rectangle(self.B(0, 1390, W, H), fill=(214, 206, 196))
+        for y in (1500, 1640, 1810):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=(192, 184, 174), width=int(4 * K))
+        for x in range(-300, W + 400, 220):
+            self.d.line([((x * 0.6 + 216) * K, 1390 * K), (x * K, H * K)], fill=(192, 184, 174), width=int(4 * K))
+        self.rr(800, 900, 1010, 1130, 16, (86, 100, 130), (54, 62, 84), 5)      # tinting machine
+        self.rr(824, 926, 986, 980, 8, (130, 230, 190))
+        for i in range(4):
+            self.ell(828 + i * 40, 1000, 858 + i * 40, 1030, cols[i * 2])
+        self.rr(600, 1120, 1100, 1156, 10, (255, 250, 240), (180, 165, 145), 4)  # counter
+        self.rr(622, 1156, 1100, 1410, 6, (196, 62, 58), (140, 40, 38), 4)
+        self.d.rectangle(self.B(626, 1250, 1100, 1284), fill=(255, 250, 240))
+        for i, (x, c) in enumerate(((40, cols[4]), (130, cols[1]), (85, cols[5]))):  # stacked buckets
+            y = 1400 if i < 2 else 1270
+            self.rr(x, y - 130, x + 96, y, 10, (240, 240, 244), (160, 164, 174), 4)
+            self.d.rectangle(self.B(x + 4, y - 90, x + 92, y - 36), fill=c)
+
+    def flat(self, back, side, ceil, dirty, extra=None):
+        """Rented living room in one-point perspective, so a single wall can have its own color."""
+        x0, x1, y0, y1 = 170, 910, 300, 1300
+        self.poly([(0, 0), (W, 0), (x1, y0), (x0, y0)], ceil)
+        self.poly([(0, 0), (x0, y0), (x0, y1), (0, 1500)], shade(side, 0.93))
+        self.poly([(W, 0), (x1, y0), (x1, y1), (W, 1500)], shade(side, 0.88))
+        self.d.rectangle(self.B(x0, y0, x1, y1), fill=back)
+        self.floor_boards(y1, (186, 138, 98))
+        self.poly([(0, y1), (x0, y1), (0, 1500)], shade(side, 0.93))
+        self.poly([(W, y1), (x1, y1), (W, 1500)], shade(side, 0.88))
+        trim = (212, 200, 172) if dirty else (255, 255, 255)
+        self.poly([(0, 1460), (x0, y1 - 26), (x0, y1), (0, 1500)], trim)
+        self.poly([(W, 1460), (x1, y1 - 26), (x1, y1), (W, 1500)], trim)
+        self.d.rectangle(self.B(x0, y1 - 26, x1, y1), fill=trim)
+        for a, b in (((x0, y0), (x0, y1)), ((x1, y0), (x1, y1)), ((x0, y0), (x1, y0)), ((0, 0), (x0, y0)), ((W, 0), (x1, y0))):
+            self.d.line([(a[0] * K, a[1] * K), (b[0] * K, b[1] * K)], fill=shade(side, 0.72), width=int(5 * K))
+        if dirty:                                                            # stains and cracks on the old walls
+            for x, y, r in ((40, 620, 34), (95, 980, 26), (1030, 560, 30), (985, 1010, 36), (60, 1240, 30)):
+                self.ell(x - r, y - r * 1.3, x + r, y + r * 1.3, shade(side, 0.8))
+            for pts in (((110, 330), (90, 420), (120, 480), (100, 560)), ((960, 380), (985, 460), (965, 540))):
+                self.d.line([(x * K, y * K) for x, y in pts], fill=shade(side, 0.6), width=int(4 * K))
+        self.d.line([(540 * K, 0), (540 * K, 150 * K)], fill=(90, 80, 74), width=int(6 * K))
+        self.poly([(440, 240), (640, 240), (590, 150), (490, 150)], (250, 214, 120), (190, 150, 70), 4)
+        door = (196, 178, 142) if dirty else (250, 250, 246)                 # door on the right wall
+        self.poly([(950, 700), (1040, 660), (1040, 1424), (950, 1346)], door, shade(door, 0.65), 5)
+        self.ell(964, 1030, 984, 1054, (200, 160, 60))
+
+    DINGY, GREEN = (226, 214, 184), (63, 156, 116)
+
+    def bg_flatold(self):          # everything a tired white
+        self.flat(self.DINGY, self.DINGY, (232, 224, 200), True)
+        for x, y, r in ((300, 520, 46), (760, 700, 38), (420, 1120, 40)):
+            self.ell(x - r, y - r, x + r, y + r, shade(self.DINGY, 0.9))
+
+    def bg_flatgreen(self):        # one perfect green wall, everything else dingy
+        self.flat(self.GREEN, self.DINGY, (232, 224, 200), True)
+        self.rr(290, 480, 450, 680, 6, (255, 246, 220), (214, 165, 60), 8)
+        self.rr(620, 520, 760, 660, 6, (255, 246, 220), (214, 165, 60), 8)
+        self.ell(325, 535, 415, 625, (246, 168, 60))
+
+    def bg_flatnew(self):          # whole room redone
+        self.flat(self.GREEN, (252, 246, 232), (255, 253, 246), False)
+        self.rr(290, 480, 450, 680, 6, (255, 246, 220), (214, 165, 60), 8)
+        self.rr(620, 520, 760, 660, 6, (255, 246, 220), (214, 165, 60), 8)
+        self.ell(325, 535, 415, 625, (246, 168, 60))
+
+    def bg_flatsheet(self):        # dingy again, kitchen doorway hidden by a bed sheet
+        self.bg_flatold()
+        self.rr(560, 500, 860, 1300, 4, (70, 56, 50))
+        self.d.line([(530 * K, 520 * K), (890 * K, 520 * K)], fill=(150, 110, 70), width=int(14 * K))
+        pts = [(545, 524)] + [(545 + i * 41, 1270 + (22 if i % 2 else 0)) for i in range(9)] + [(873, 524)]
+        self.poly(pts, (198, 214, 244), (140, 158, 200), 5)
+        for i in range(1, 8):
+            self.d.line([((545 + i * 41) * K, 530 * K), ((545 + i * 41) * K, 1268 * K)], fill=(178, 196, 232), width=int(6 * K))
+        for r in range(6):
+            for c in range(3):
+                x, y = 600 + c * 100 + (r % 2) * 36, 600 + r * 112
+                if x < 850:
+                    for a in range(5):
+                        dx, dy = math.cos(a * 1.257) * 15, math.sin(a * 1.257) * 15
+                        self.ell(x + dx - 11, y + dy - 11, x + dx + 11, y + dy + 11, (240, 130, 150))
+                    self.ell(x - 8, y - 8, x + 8, y + 8, (255, 220, 100))
+
+    def bg_oldkitchen(self, wreck=False):
+        wall = self.DINGY
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        tile = (150, 198, 210)
+        for r in range(8):
+            for c in range(11):
+                x, y = c * 100 - 10, 620 + r * 98
+                hole = wreck and ((x - 560) / 360) ** 2 + ((y - 900) / 330) ** 2 < 1 + self.rnd.uniform(-0.15, 0.25)
+                if hole:
+                    for k in range(2):                                       # bricks behind the tiles
+                        o = -50 if (r + k) % 2 else 0
+                        self.d.rectangle(self.B(x, y + k * 49, x + 100, y + k * 49 + 49), fill=(214, 190, 170))
+                        self.rr(x + 4 + max(0, o), y + k * 49 + 4, x + 98, y + k * 49 + 45, 4, shade((196, 98, 72), self.rnd.uniform(0.88, 1.08)))
+                else:
+                    self.rr(x + 3, y + 3, x + 97, y + 95, 6, shade(tile, self.rnd.uniform(0.96, 1.05)), (232, 238, 240), 4)
+        cab = (206, 160, 108)
+        if wreck:                                                            # cabinet hanging by one screw
+            self.poly([(90, 330), (400, 440), (330, 660), (20, 550)], cab, shade(cab, 0.6), 7)
+            self.d.line([(245 * K, 385 * K), (175 * K, 605 * K)], fill=shade(cab, 0.6), width=int(6 * K))
+            self.d.line([(700 * K, 330 * K), (760 * K, 420 * K), (720 * K, 520 * K), (780 * K, 610 * K)], fill=shade(wall, 0.55), width=int(7 * K))
+            self.d.line([(840 * K, 700 * K), (870 * K, 820 * K), (850 * K, 900 * K)], fill=(230, 80, 70), width=int(9 * K))
+        else:
+            for x in (90, 300, 510):
+                self.rr(x, 290, x + 205, 540, 8, cab, shade(cab, 0.6), 6)
+                self.ell(x + 165, 480, x + 187, 502, (110, 80, 50))
+            self.rr(700, 600, 1040, 626, 6, cab, shade(cab, 0.6), 5)           # the shelf
+            for i, c in enumerate(((236, 130, 90), (120, 190, 110), (250, 214, 90))):
+                self.rr(730 + i * 100, 520, 800 + i * 100, 600, 12, c, shade(c, 0.6), 4)
+            self.rr(-20, 1090, W + 20, 1130, 6, (240, 236, 228), (170, 160, 150), 4)
+            for x in range(0, W, 270):
+                self.rr(x + 6, 1130, x + 264, 1400, 6, cab, shade(cab, 0.6), 5)
+        self.d.rectangle(self.B(0, 1400, W, H), fill=(196, 186, 172))
+        for y in (1500, 1630, 1790):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=(172, 162, 148), width=int(4 * K))
+
+    def bg_nokitchen(self):        # after the sledgehammer
+        self.bg_oldkitchen(True)
 
 
 _bg_cache = {}

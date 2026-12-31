@@ -219,6 +219,41 @@
    ],
    "produto": "quinze-minutos (QUERO)",
    "status": "agendada 30/12"
+  },
+  {
+   "slug_pt": "uma-parede",
+   "slug_en": "one-wall-en",
+   "titulo": "Era só pintar uma parede",
+   "area": "reforma da casa",
+   "cenario": "loja de tinta (prateleiras, cartela, máquina de cor), sala alugada em perspectiva (verde / branco velho / com lençol), cozinha antes e depois da marreta",
+   "gancho": "regra-quebrada (parte 1), frase-de-alguem (parte 2), antes-e-depois (parte 3)",
+   "virada": "ironia (partes 2 e 3)",
+   "narrador": "o vendedor de tinta (Ivan), que vende e vira cúmplice",
+   "ritmo": "dias da semana como escalada, frases curtas, muito diálogo de balcão, final circular",
+   "piadas": [
+    "parede perfeita faz as outras parecerem encardidas",
+    "sofá não combina com a parede: ela pinta o sofá",
+    "'ela olhou pra cozinha e ficou quieta'",
+    "'vocês vendem marreta?' num apê alugado",
+    "prateleira segura armário, que segura azulejo, que segura o casamento",
+    "tinta que já parece velha: branco, café e tristeza",
+    "pintar uma sala linda de feio a madrugada toda",
+    "dono veio justamente ver a parede verde (300 mil visualizações)",
+    "'nada' atrás do lençol derruba um azulejo",
+    "sofá é a única amostra que sobrou da cor",
+    "onze clientes voltam porque as outras paredes ficaram encardidas",
+    "placa nova deixa a parede da loja encardida"
+   ],
+   "fala_final": "Tudo bem. É só uma.",
+   "elenco": [
+    "Ivan / Walt: camisa roxo-vinho com cinto bege, cabelo curto e barba ruivos",
+    "Lívia / Hannah: camisa azul-clara com cinto branco, cabelo longo loiro, óculos redondos",
+    "Renato / Drew: camisa marrom-acinzentada com listra salmão, cabelo tigela preto",
+    "Seu Amadeu / Mr. Pell: camisa verde-lima com listra verde, careca, óculos escuros",
+    "figurantes: espetado castanho de rosa; coque castanho de verde-água; boné verde de cinza"
+   ],
+   "produto": "parede-nova (QUERO)",
+   "status": "produzida 31/12"
   }
  ]
 }

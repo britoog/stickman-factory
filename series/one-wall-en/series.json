@@ -1,0 +1,2941 @@
+{
+ "title": "It Was Just One Wall",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "characters": {
+  "me": {
+   "name": "WALT",
+   "role": "sells paint",
+   "shirt": "#8d3b72",
+   "belt": "#ffcc80",
+   "hair": "short",
+   "hair_color": "#d2691e",
+   "beard": "#d2691e",
+   "skin": "#ffdbac",
+   "pants": "#4a5a70"
+  },
+  "livia": {
+   "name": "HANNAH",
+   "role": "\"just one wall\"",
+   "shirt": "#4fc3f7",
+   "belt": "#ffffff",
+   "hair": "long",
+   "hair_color": "#e6c36a",
+   "glasses": "round",
+   "skin": "#f1c27d",
+   "pants": "#5c6bc0",
+   "voice": "af_heart"
+  },
+  "renato": {
+   "name": "DREW",
+   "role": "the husband",
+   "shirt": "#a1887f",
+   "stripe": "#ffab91",
+   "hair": "bowl",
+   "hair_color": "#1c1512",
+   "skin": "#a86b3c",
+   "pants": "#37474f",
+   "voice": "am_puck"
+  },
+  "amadeu": {
+   "name": "MR. PELL",
+   "role": "the landlord",
+   "shirt": "#dce775",
+   "stripe": "#33691e",
+   "hair": "none",
+   "glasses": "sun",
+   "skin": "#e0a878",
+   "pants": "#6d4c41",
+   "voice": "am_santa"
+  },
+  "i1": {
+   "shirt": "#ef9a9a",
+   "stripe": "#6a1b9a",
+   "hair": "spiky",
+   "hair_color": "#7b4a2b",
+   "skin": "#8d5a36",
+   "pants": "#3f6fb5",
+   "voice": "am_puck"
+  },
+  "i2": {
+   "shirt": "#b2dfdb",
+   "belt": "#d84315",
+   "hair": "bun",
+   "hair_color": "#5d2e1f",
+   "skin": "#f0c8a0",
+   "pants": "#3f4f6f"
+  },
+  "i3": {
+   "shirt": "#90a4ae",
+   "stripe": "#fff176",
+   "hair": "cap",
+   "cap": "#43a047",
+   "skin": "#c98a5b",
+   "pants": "#5d4037"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Rule number one at the paint store: never let anybody paint just one wall. I let her.",
+     "bg": "paintshop",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "card": {
+      "title": "NEVER PAINT\nJUST ONE WALL",
+      "sub": "...I do this for a living"
+     },
+     "props": [
+      {
+       "type": "sign",
+       "x": 0.5,
+       "y": 0.42,
+       "s": 0.95,
+       "text": "NEVER JUST\nONE WALL"
+      }
+     ]
+    },
+    {
+     "text": "Nine days later, this woman no longer had a kitchen.",
+     "bg": "nokitchen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "sledge"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "9 DAYS",
+       "word": "Nine",
+       "color": "#ff5a5a",
+       "size": 160
+      }
+     ],
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.74,
+       "y": 0.88,
+       "s": 1.1
+      }
+     ]
+    },
+    {
+     "text": "It started on a Tuesday. She walked in, smiled, and asked for one little can.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "It's just one wall. The one behind the couch.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia",
+     "fx": [
+      {
+       "type": "label",
+       "text": "JUST ONE WALL",
+       "word": "one",
+       "color": "#ffd23f",
+       "size": 100
+      }
+     ]
+    },
+    {
+     "text": "That's when I should have pointed at the sign. But she looked so happy.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "sign",
+       "x": 0.5,
+       "y": 0.42,
+       "s": 0.95,
+       "text": "NEVER JUST\nONE WALL"
+      }
+     ]
+    },
+    {
+     "text": "I sold it. Thirty-eight dollars. Green.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "paintcan"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "$38",
+       "word": "dollars",
+       "color": "#7CFC8A",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "And the wall came out perfect. It looked like a magazine.",
+     "bg": "flatgreen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roller"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "stars",
+       "on": "livia",
+       "word": "perfect"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.62,
+       "y": 0.8,
+       "s": 0.85,
+       "color": "#e58a6a"
+      }
+     ]
+    },
+    {
+     "text": "That was the problem.",
+     "bg": "flatgreen",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Sir, the other three walls got dirty.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia",
+     "fx": [
+      {
+       "type": "label",
+       "text": "THURSDAY",
+       "word": "Sir",
+       "color": "#5ee0ff",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "They didn't get dirty. They always were. Now they just had competition.",
+     "bg": "flatgreen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.0,
+       1.08
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.45,
+       0.42
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "punch": [
+      {
+       "word": "competition",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Friday, she came back for the ceiling. Saturday, the baseboards. Sunday, the doors.",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "paintcan:#f4ecd8"
+      },
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "CEILING",
+       "word": "ceiling",
+       "color": "#5ee0ff",
+       "size": 95,
+       "y": 400
+      },
+      {
+       "type": "label",
+       "text": "BASEBOARDS",
+       "word": "baseboards",
+       "color": "#5ee0ff",
+       "size": 95,
+       "y": 520
+      },
+      {
+       "type": "label",
+       "text": "DOORS",
+       "word": "doors",
+       "color": "#5ee0ff",
+       "size": 95,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "text": "It's beautiful. But now the couch doesn't match.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia"
+    },
+    {
+     "text": "Ma'am, this is a paint store.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.35
+    },
+    {
+     "text": "She painted the couch.",
+     "bg": "flatnew",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.46,
+       0.46
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roller"
+      }
+     ],
+     "pause": 0.6,
+     "fx": [
+      {
+       "type": "impact",
+       "x": 0.62,
+       "y": 0.68,
+       "word": "couch"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.62,
+       "y": 0.8,
+       "s": 0.85,
+       "color": "#3f9c74"
+      }
+     ]
+    },
+    {
+     "text": "On Tuesday, the husband came. Alone. Whispering.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Buddy. I'm begging you. Stop selling to her.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "renato"
+    },
+    {
+     "text": "This morning she looked at the kitchen. And went quiet.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "renato",
+     "punch": [
+      {
+       "word": "quiet",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "I froze. Then the store phone rang. It was her.",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "RIIING",
+       "word": "phone",
+       "color": "#ffd23f",
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "Sir, do you sell sledgehammers?",
+     "bg": "oldkitchen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SLEDGEHAMMER",
+       "word": "sledgehammers",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "And the husband told me the one missing detail. That apartment was a rental.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "IT'S A RENTAL",
+       "word": "rental",
+       "color": "#ff5a5a",
+       "size": 120,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "The landlord didn't know. Yet. Part two is out tomorrow.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 2 →",
+       "word": "two",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Subscribe, and please, step away from that one wall.",
+     "bg": "flatnew",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roller"
+      }
+     ],
+     "pause": 0.22
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Sir, do you sell sledgehammers?",
+     "bg": "oldkitchen",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia",
+     "card": {
+      "title": "SHE WANTS A\nSLEDGEHAMMER",
+      "sub": "...it's a rental"
+     }
+    },
+    {
+     "text": "I said no. She bought it somewhere else. Forty-five bucks.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "$45",
+       "word": "bucks",
+       "color": "#ff5a5a",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "The lease says no drilling. Sledgehammers aren't even listed, because nobody imagined it.",
+     "bg": "oldkitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "paper",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "renato"
+    },
+    {
+     "text": "Relax, honey. It's just the shelf.",
+     "bg": "oldkitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "sledge"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia"
+    },
+    {
+     "text": "But the shelf was holding up the cabinet. And the cabinet was holding up the tiles.",
+     "bg": "nokitchen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "sledge"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "shake": [
+      {
+       "word": "shelf"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CABINET",
+       "word": "cabinet",
+       "color": "#5ee0ff",
+       "size": 100,
+       "y": 410
+      },
+      {
+       "type": "label",
+       "text": "TILES",
+       "word": "tiles",
+       "color": "#ff5a5a",
+       "size": 100,
+       "y": 540
+      }
+     ],
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.72,
+       "y": 0.88,
+       "s": 1.2
+      }
+     ]
+    },
+    {
+     "text": "And the tiles were holding up the marriage.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "renato",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.5,
+       "y": 0.95,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "text": "Then came a text from the landlord.",
+     "bg": "nokitchen",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Hi! I'm stopping by Saturday at nine, to see the living room.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SATURDAY 9 AM",
+       "word": "Saturday",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "That was Thursday. They both came running to my store.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "enter": "left"
+      },
+      {
+       "id": "renato",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "We need the old color back! That sad old white!",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia"
+    },
+    {
+     "text": "You know who makes paint that already looks old? Nobody.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "punch": [
+      {
+       "word": "Nobody",
+       "z": 0.1
+      }
+     ]
+    },
+    {
+     "text": "So I invented it. White, one cup of coffee, and a little bit of sadness.",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "paintcan:#e2d6b8"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "WHITE",
+       "word": "White",
+       "color": "#ffd23f",
+       "size": 95,
+       "y": 400
+      },
+      {
+       "type": "label",
+       "text": "+ COFFEE",
+       "word": "coffee",
+       "color": "#ffd23f",
+       "size": 95,
+       "y": 520
+      },
+      {
+       "type": "label",
+       "text": "+ SADNESS",
+       "word": "sadness",
+       "color": "#ffd23f",
+       "size": 95,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "text": "We spent all night painting a gorgeous room ugly.",
+     "bg": "flatnew",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "roller:#e2d6b8"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "roller:#e2d6b8"
+      },
+      {
+       "id": "renato",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "roller:#e2d6b8"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "It came out identical. I even did the damp stain by hand.",
+     "bg": "flatold",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "identical"
+      }
+     ]
+    },
+    {
+     "text": "And the kitchen? We hung a bed sheet in front of it.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.32,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "PLAN B",
+       "word": "sheet",
+       "color": "#ffd23f",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Saturday. Nine sharp. Doorbell.",
+     "bg": "flatsheet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      },
+      {
+       "id": "renato",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.35,
+     "fx": [
+      {
+       "type": "label",
+       "text": "DING-DONG",
+       "word": "Doorbell",
+       "color": "#ffd23f",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Good morning! I came to see the green wall.",
+     "bg": "flatsheet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open",
+       "enter": "left"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "amadeu",
+     "fx": [
+      {
+       "type": "label",
+       "text": "GREEN?!",
+       "word": "green",
+       "color": "#7CFC8A",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "Hannah had posted it online. Three hundred thousand people had seen that room.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone"
+      },
+      {
+       "id": "renato",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "300,000",
+       "word": "hundred",
+       "color": "#5ee0ff",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "I came to make you an offer. Where is it?",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu"
+    },
+    {
+     "text": "It was right there. Under two coats of sadness.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.35,
+       0.35
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.45
+    },
+    {
+     "text": "Then he looked at the sheet. And the sheet moved. Part three, tomorrow.",
+     "bg": "flatsheet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 3 →",
+       "word": "three",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Subscribe so you don't miss it. And maybe go read your lease.",
+     "bg": "flatnew",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "This is the before.",
+     "bg": "flatnew",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "card": {
+      "title": "THE DUMBEST\nBEFORE & AFTER",
+      "sub": "...and there's a sheet"
+     },
+     "fx": [
+      {
+       "type": "label",
+       "text": "BEFORE",
+       "word": "before",
+       "color": "#7CFC8A",
+       "size": 120,
+       "y": 720
+      }
+     ]
+    },
+    {
+     "text": "And this is the after. We just did them in the wrong order.",
+     "bg": "flatold",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "AFTER",
+       "word": "after",
+       "color": "#ff5a5a",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "The landlord wanted the green room. And we had just erased the green room.",
+     "bg": "flatsheet",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "face"
+      },
+      {
+       "id": "amadeu",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "What's behind that sheet?",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu"
+    },
+    {
+     "text": "Nothing.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.55,
+       1.63
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "renato"
+    },
+    {
+     "text": "Right then, the nothing dropped a tile.",
+     "bg": "flatsheet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "renato",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      },
+      {
+       "id": "amadeu",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "shake": [
+      {
+       "word": "tile"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CRASH",
+       "word": "tile",
+       "color": "#ff5a5a",
+       "size": 150
+      }
+     ],
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.6,
+       "y": 0.76,
+       "s": 0.45,
+       "word": "tile"
+      }
+     ]
+    },
+    {
+     "text": "He pulled the sheet. And stared at the place where a kitchen used to be.",
+     "bg": "nokitchen",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "tiles",
+       "x": 0.76,
+       "y": 0.88,
+       "s": 1.1
+      }
+     ]
+    },
+    {
+     "text": "I can explain. It started with one wall.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "livia"
+    },
+    {
+     "text": "Just one?",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu"
+    },
+    {
+     "text": "Just one.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "livia"
+    },
+    {
+     "text": "You're paying for the kitchen. But I have eleven empty apartments, and I want one green wall in each.",
+     "bg": "nokitchen",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "amadeu",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "amadeu",
+     "fx": [
+      {
+       "type": "label",
+       "text": "11 APARTMENTS",
+       "word": "eleven",
+       "color": "#ffd23f",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "But the color code was on the can. And the can was in the trash.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "CODE: ???",
+       "word": "code",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "There was no green left. Anywhere. Except...",
+     "bg": "flatold",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "text": "The couch!",
+     "bg": "flatold",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.46,
+       0.46
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up",
+       "anim": "jump"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "livia",
+     "fx": [
+      {
+       "type": "label",
+       "text": "THE COUCH!",
+       "word": "couch",
+       "color": "#7CFC8A",
+       "size": 150
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.62,
+       "y": 0.8,
+       "s": 0.85,
+       "color": "#3f9c74"
+      }
+     ]
+    },
+    {
+     "text": "They brought a couch to a paint store. The machine read the color. Perfect match.",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "Perfect"
+      }
+     ],
+     "props": [
+      {
+       "type": "sofa",
+       "x": 0.6,
+       "y": 0.86,
+       "s": 0.8,
+       "color": "#3f9c74"
+      }
+     ]
+    },
+    {
+     "text": "And this time I wrote it all down. Wash, sand, tape, two coats. And when to stop.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.22,
+     "fx": [
+      {
+       "type": "label",
+       "text": "WHEN TO STOP",
+       "word": "stop",
+       "color": "#ffd23f",
+       "size": 90
+      }
+     ]
+    },
+    {
+     "text": "It worked. Eleven gorgeous walls. All rented within a month.",
+     "bg": "flatgreen",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "livia",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "roller"
+      },
+      {
+       "id": "amadeu",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Then, one Monday, a guy walked into the store. Sir, the other three walls...",
+     "bg": "paintshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "i1",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "Got dirty?",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22
+    },
+    {
+     "text": "How did you know?",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "i1",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "i1"
+    },
+    {
+     "text": "There were ten more behind him.",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "i2",
+       "x": 0.18,
+       "y": 0.87,
+       "s": 0.92,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      },
+      {
+       "id": "i1",
+       "x": 0.46,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      },
+      {
+       "id": "i3",
+       "x": 0.78,
+       "y": 0.87,
+       "s": 0.92,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "+10",
+       "word": "ten",
+       "color": "#ff5a5a",
+       "size": 180
+      }
+     ]
+    },
+    {
+     "text": "My boss loved it. He ordered a new sign.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "props": [
+      {
+       "type": "sign",
+       "x": 0.5,
+       "y": 0.42,
+       "s": 0.95,
+       "ink": "#1f7a4d",
+       "color": "#ffffff",
+       "text": "JUST ONE?\nSURE!"
+      }
+     ]
+    },
+    {
+     "text": "It's beautiful. Bright white. But now, the wall behind it...",
+     "bg": "paintshop",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "props": [
+      {
+       "type": "sign",
+       "x": 0.5,
+       "y": 0.42,
+       "s": 0.95,
+       "ink": "#1f7a4d",
+       "color": "#ffffff",
+       "text": "JUST ONE?\nSURE!"
+      }
+     ]
+    },
+    {
+     "text": "It's fine. It's just one.",
+     "bg": "paintshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "roller"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "text": "Got a wall you've been staring at? Tell me the color. And subscribe, there's a new disaster on the way.",
+     "bg": "flatnew",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.22
+    }
+   ]
+  }
+ ]
+}
