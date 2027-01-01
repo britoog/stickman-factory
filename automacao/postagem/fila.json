@@ -358,6 +358,14 @@
    "variante": "tiktok"
   },
   {
+   "serie": "beach-house-en",
+   "parte": 1,
+   "plataforma": "youtube",
+   "due_at": "2027-01-02T00:00:00Z",
+   "manual": true,
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/beach-house-en-parte1.mp4"
+  },
+  {
    "serie": "uma-parede",
    "parte": 2,
    "plataforma": "instagram",
@@ -390,6 +398,14 @@
    "buffer_id": "6b375aec85d68a419c14bd57",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cachorro-tres-dias-parte1-tiktok.mp4",
    "variante": "tiktok"
+  },
+  {
+   "serie": "beach-house-en",
+   "parte": 2,
+   "plataforma": "youtube",
+   "due_at": "2027-01-03T00:00:00Z",
+   "manual": true,
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/beach-house-en-parte2.mp4"
   },
   {
    "serie": "uma-parede",
@@ -426,6 +442,14 @@
    "variante": "tiktok"
   },
   {
+   "serie": "beach-house-en",
+   "parte": 3,
+   "plataforma": "youtube",
+   "due_at": "2027-01-04T00:00:00Z",
+   "manual": true,
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/beach-house-en-parte3.mp4"
+  },
+  {
    "serie": "cachorro-tres-dias",
    "parte": 2,
    "plataforma": "instagram",
@@ -443,12 +467,44 @@
    "variante": "tiktok"
   },
   {
+   "serie": "moving-day-en",
+   "parte": 1,
+   "plataforma": "youtube",
+   "due_at": "2027-01-05T00:00:00Z",
+   "manual": true,
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/moving-day-en-parte1.mp4"
+  },
+  {
    "serie": "cachorro-tres-dias",
    "parte": 3,
    "plataforma": "instagram",
    "due_at": "2027-01-05T22:00:00Z",
    "buffer_id": "6b375aee1ce30ac4b7e7118b",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cachorro-tres-dias-parte3.mp4"
+  },
+  {
+   "serie": "moving-day-en",
+   "parte": 2,
+   "plataforma": "youtube",
+   "due_at": "2027-01-06T00:00:00Z",
+   "manual": true,
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/moving-day-en-parte2.mp4"
+  },
+  {
+   "serie": "moving-day-en",
+   "parte": 3,
+   "plataforma": "youtube",
+   "due_at": "2027-01-07T00:00:00Z",
+   "manual": true,
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/moving-day-en-parte3.mp4"
+  },
+  {
+   "serie": "cancel-gym-en",
+   "parte": 1,
+   "plataforma": "youtube",
+   "due_at": "2027-01-08T00:00:00Z",
+   "manual": true,
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cancel-gym-en-parte1.mp4"
   }
  ]
 }
