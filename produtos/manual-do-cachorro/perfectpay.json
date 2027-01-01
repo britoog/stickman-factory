@@ -1,0 +1,20 @@
+{
+ "produto": {
+  "code": "PPPBG1SE",
+  "formato": "Produto Digital (Ebook, Vídeo, Webinário, Curso online, Site Membros ...)",
+  "categoria": "Animais de Estimação"
+ },
+ "imagem": "capa_produto.png",
+ "plano": {
+  "code": "PPLQQRE08",
+  "preco": 27.0
+ },
+ "arquivo": {
+  "code": "PPFBBSFI",
+  "nome": "ebook.pdf",
+  "bytes": 720737
+ },
+ "status": "em configuração (falta enviar para análise no painel)",
+ "links_bloqueados": false,
+ "checkout": "https://go.perfectpay.com.br/PPU38CQIS7I"
+}

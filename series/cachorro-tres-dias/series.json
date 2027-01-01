@@ -1,0 +1,3044 @@
+{
+ "title": "Era só cuidar do cachorro",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.08,
+ "pspeed": 1.08,
+ "product": {
+  "name": "Manual do Cachorro: o guia de quem cuida (ou vai cuidar) de um",
+  "keyword": "QUERO",
+  "dir": "produtos/manual-do-cachorro"
+ },
+ "characters": {
+  "otavio": {
+   "name": "OTÁVIO",
+   "role": "o namorado",
+   "shirt": "#455a64",
+   "stripe": "#f48fb1",
+   "hair": "spiky",
+   "hair_color": "#241a18",
+   "glasses": "round",
+   "skin": "#f1c27d",
+   "pants": "#b08d57",
+   "voice": "pm_alex",
+   "pvoice": "cadu"
+  },
+  "camila": {
+   "name": "CAMILA",
+   "role": "a dona",
+   "shirt": "#ff8a50",
+   "belt": "#5e35b1",
+   "hair": "bun",
+   "hair_color": "#1c1512",
+   "skin": "#8d5a36",
+   "pants": "#37474f",
+   "voice": "pf_dora"
+  },
+  "dra": {
+   "name": "DRA. SÔNIA",
+   "role": "a veterinária",
+   "shirt": "#e0f7f4",
+   "stripe": "#00897b",
+   "hair": "long",
+   "hair_color": "#7b2d43",
+   "skin": "#ffdbac",
+   "pants": "#00796b",
+   "voice": "pf_dora"
+  },
+  "ivone": {
+   "name": "DONA IVONE",
+   "role": "muito educada",
+   "shirt": "#ba68c8",
+   "belt": "#dce775",
+   "hair": "short",
+   "hair_color": "#f2f2f2",
+   "glasses": "round",
+   "skin": "#e0a878",
+   "pants": "#6d4c41",
+   "voice": "pf_dora"
+  },
+  "nilson": {
+   "name": "NILSON",
+   "role": "o gari",
+   "shirt": "#ff6f00",
+   "stripe": "#f4ff81",
+   "hair": "cap",
+   "cap": "#2e7d32",
+   "beard": "#2b1d16",
+   "skin": "#5d3a22",
+   "pants": "#ff6f00",
+   "voice": "pm_santa"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Essa meia vale quatro mil e duzentos reais.",
+     "bg": "petroom",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "card": {
+      "title": "A MEIA DE\nR$ 4.200",
+      "sub": "...e onde ela foi parar"
+     },
+     "props": [
+      {
+       "type": "sock",
+       "x": 0.5,
+       "y": 0.72,
+       "s": 1.5
+      }
+     ]
+    },
+    {
+     "text": "E agora ela tá dentro de mim.",
+     "bg": "vet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.68,
+       0.68
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [],
+     "pause": 0.4,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.685,
+       "s": 0.95,
+       "expr": "guilty",
+       "look": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Prazer. Pudim. Eu sou o cachorro.",
+     "bg": "petroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.72,
+       0.7
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.05,
+       "expr": "happy",
+       "look": 0.5,
+       "tag": [
+        "PUDIM",
+        "o cachorro"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Tudo começou na quinta. A minha dona ia viajar. Três dias.",
+     "bg": "petroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.34,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.75,
+       "expr": "guilty",
+       "look": -0.6
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 DIAS",
+       "word": "três",
+       "color": "#5ee0ff",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "Amor, é só cuidar do cachorro. Tá tudo anotado aqui.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "manual"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "camila"
+    },
+    {
+     "text": "Tudo, eram quarenta e duas regras.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "manual"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "42 REGRAS",
+       "word": "quarenta",
+       "color": "#ff5a5a",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Quarenta e duas? Amor, é um cachorro.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio"
+    },
+    {
+     "text": "O Otávio é o namorado. Nunca teve cachorro. Teve um peixe. Uma vez.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "smug",
+       "look": 0.2
+      }
+     ]
+    },
+    {
+     "text": "Regra sete: nada de sofá. Durou nove minutos.",
+     "bg": "petroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.71,
+       "y": 0.655,
+       "s": 0.72,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "9 MINUTOS",
+       "word": "nove",
+       "color": "#7CFC8A",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Regra dezenove: nunca diga a palavra passear.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "manual"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Que bobagem. O que acontece se eu falar passear?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "otavio"
+    },
+    {
+     "text": "Aconteceu.",
+     "bg": "petroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.66,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "happy",
+       "look": 0.5,
+       "anim": "jump"
+      }
+     ],
+     "fx": [
+      {
+       "type": "impact",
+       "x": 0.66,
+       "y": 0.7,
+       "word": "Aconteceu"
+      },
+      {
+       "type": "speedlines",
+       "at": 0
+      },
+      {
+       "type": "label",
+       "text": "AU! AU! AU!",
+       "word": "Aconteceu",
+       "color": "#ffd23f",
+       "size": 130,
+       "sfx": "bark"
+      }
+     ]
+    },
+    {
+     "text": "De noite, ele tirou uma coisinha da mala, e escondeu dentro de uma meia.",
+     "bg": "petroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "sock"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 0.72,
+       "expr": "normal",
+       "look": -0.9
+      }
+     ]
+    },
+    {
+     "text": "Pronto. Ninguém mexe em meia.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.48,
+       0.48
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "sock"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio",
+     "mood": "night"
+    },
+    {
+     "text": "Ninguém? Prazer. Alguém.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.35,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "smug",
+       "look": 0
+      }
+     ]
+    },
+    {
+     "text": "Meia hora depois, faltava uma meia. Ele olhou pra mim. Eu olhei pra parede.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.9,
+       "expr": "away",
+       "look": 1
+      }
+     ]
+    },
+    {
+     "text": "Ele correu pro manual. Regra quarenta e dois. Última página.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "manual",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "fx": [
+      {
+       "type": "label",
+       "text": "REGRA 42",
+       "word": "Regra",
+       "color": "#ff5a5a",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Se sumir uma meia, corre pro veterinário. Ele vai fingir que não foi ele.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "camila",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": -1
+      }
+     ]
+    },
+    {
+     "text": "Achei a meia. E tem uma argolinha junto.",
+     "bg": "vet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "dra",
+       "x": 0.16,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "dra",
+     "props": [
+      {
+       "type": "xray",
+       "x": 0.42,
+       "y": 0.44,
+       "s": 0.85
+      },
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.685,
+       "s": 0.8,
+       "expr": "guilty",
+       "look": -0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "?!",
+       "word": "argolinha",
+       "color": "#ffd23f",
+       "size": 170,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "O Otávio ficou branco. Era a aliança. Domingo, ele ia pedir a minha dona em casamento.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "A ALIANÇA",
+       "word": "aliança",
+       "color": "#ff5a5a",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Nisso, o celular tocou. Chamada de vídeo. Era ela.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "TRRRIM",
+       "word": "celular",
+       "color": "#ffd23f",
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "E ele atendeu. Com o meu raio-x aceso bem atrás dele. Parte dois amanhã.",
+     "bg": "vet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "xray",
+       "x": 0.36,
+       "y": 0.46,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 2 →",
+       "word": "dois",
+       "color": "#ffd23f",
+       "size": 120,
+       "y": 340
+      }
+     ]
+    },
+    {
+     "text": "Vai cuidar de um cachorro? Comenta quero, que o manual chega no seu direct. Tem até a página da meia.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "tiktok_text": "Me segue pra ver a parte dois. Ou eu como a sua meia.",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Esse homem tá há dois dias esperando eu fazer cocô.",
+     "bg": "park",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "flashlight"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "card": {
+      "title": "2 DIAS\nESPERANDO",
+      "sub": "...e só depende de mim"
+     },
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.9,
+       "expr": "smug",
+       "look": -0.3
+      }
+     ]
+    },
+    {
+     "text": "Porque aqui dentro, tá o pedido de casamento dele.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.35,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "smug",
+       "look": 0.1
+      }
+     ]
+    },
+    {
+     "text": "Mas calma. Primeiro, a chamada de vídeo.",
+     "bg": "vet",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "xray",
+       "x": 0.36,
+       "y": 0.46,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "text": "Oi, amor! Que quadro é esse aí atrás?",
+     "bg": "window",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "camila"
+    },
+    {
+     "text": "É... arte moderna.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "otavio"
+    },
+    {
+     "text": "Que lindo. Parece um intestino.",
+     "bg": "window",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "camila"
+    },
+    {
+     "text": "A meia, a doutora tirou na hora. Oitocentos e quarenta reais. A argolinha, não.",
+     "bg": "vet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "dra",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "sock"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.685,
+       "s": 0.8,
+       "expr": "guilty",
+       "look": -0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 840",
+       "word": "Oitocentos",
+       "color": "#ff5a5a",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "Essa desce sozinha. Até sábado, ele faz. Aí é só conferir.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "dra",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "dra"
+    },
+    {
+     "text": "Conferir? Conferir como?",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio"
+    },
+    {
+     "text": "Ela deu uma luva pra ele.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "dra",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "glove"
+      },
+      {
+       "id": "otavio",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "narr"
+    },
+    {
+     "text": "Na sexta, a gente passeou onze vezes. Onze. Ele levou lanterna.",
+     "bg": "park",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "flashlight"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.85,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "11 PASSEIOS",
+       "word": "onze",
+       "color": "#5ee0ff",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "Vai, campeão. Por favor. Faz pelo papai.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio",
+     "mood": "night"
+    },
+    {
+     "text": "Eu não trabalho sob pressão.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.4,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": 1
+      }
+     ]
+    },
+    {
+     "text": "Sábado, sete da manhã. Ele já não piscava. Aí apareceu a dona Ivone.",
+     "bg": "park",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "ivone",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open",
+       "enter": "right"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.7,
+       "expr": "normal",
+       "look": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Meu filho, você tá horrível. Vai tomar um café, que eu olho ele.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.52,
+       0.52
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ivone",
+       "x": 0.52,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "ivone"
+    },
+    {
+     "text": "Ele foi. Dois minutos. E eu, finalmente, relaxei.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.45,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "AAAH...",
+       "word": "relaxei",
+       "color": "#7CFC8A",
+       "size": 140,
+       "sfx": "ding"
+      }
+     ]
+    },
+    {
+     "text": "Só que a dona Ivone é muito educada. Recolheu. Deu um nozinho. E jogou no lixo.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ivone",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "poopbag"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 0.8,
+       "expr": "shock",
+       "look": -0.8
+      }
+     ]
+    },
+    {
+     "text": "E o caminhão do lixo passa no sábado. Às sete e cinco.",
+     "bg": "trashtruck",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.35,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "7H05",
+       "word": "sete",
+       "color": "#ff5a5a",
+       "size": 180
+      }
+     ]
+    },
+    {
+     "text": "Para esse caminhão! O meu casamento tá aí dentro!",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio",
+     "fx": [
+      {
+       "type": "speedlines",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "text": "Quatro quarteirões. De chinelo. E eu na frente.",
+     "bg": "street",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "open",
+       "anim": "walk",
+       "to": 0.4,
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.8,
+       "y": 0.92,
+       "s": 0.75,
+       "expr": "happy",
+       "look": 0.5,
+       "anim": "jump"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "4 QUARTEIRÕES",
+       "word": "Quatro",
+       "color": "#5ee0ff",
+       "size": 105
+      },
+      {
+       "type": "speedlines",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "text": "O caminhão parou. Lá dentro, tinha trezentas sacolas. Todas iguais.",
+     "bg": "trashtruck",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "bags",
+       "x": 0.66,
+       "y": 0.93,
+       "s": 0.72
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "300 SACOLAS",
+       "word": "trezentas",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "E aí chegou uma mensagem da minha dona.",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Surpresa! Voltei um dia antes! Cadê vocês?",
+     "bg": "petroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "camila",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SURPRESA!",
+       "word": "Surpresa",
+       "color": "#ffd23f",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Ferrou. Amanhã, parte três. Traz um pregador de nariz.",
+     "bg": "trashtruck",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "expr": "shock",
+       "look": 0.2
+      },
+      {
+       "type": "bags",
+       "x": 0.74,
+       "y": 0.88,
+       "s": 0.6
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 3 →",
+       "word": "três",
+       "color": "#ffd23f",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Vai ficar com o cachorro de alguém? Comenta quero. O manual vai no seu direct, com a lista do que ele não pode comer.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "tiktok_text": "Me segue pra ver a parte três. Ela não cheira bem, mas acaba bem.",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "expr": "guilty",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "Trezentas sacolas. Uma aliança. E um nariz.",
+     "bg": "trashtruck",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "card": {
+      "title": "300 SACOLAS\n1 NARIZ",
+      "sub": "...o meu"
+     },
+     "props": [
+      {
+       "type": "bags",
+       "x": 0.68,
+       "y": 0.84,
+       "s": 0.68
+      },
+      {
+       "type": "dog",
+       "x": 0.36,
+       "y": 0.93,
+       "s": 0.95,
+       "expr": "smug",
+       "look": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Moço, isso aí leva o dia inteiro.",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nilson",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "nilson"
+    },
+    {
+     "text": "Levei quatro segundos. Eu reconheço o meu trabalho.",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.74,
+       0.72
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "smug",
+       "look": 0.1
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "4 SEGUNDOS",
+       "word": "quatro",
+       "color": "#7CFC8A",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "O Otávio beijou a sacola. O gari pediu pra gente ir embora.",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "poopbag"
+      },
+      {
+       "id": "nilson",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "narr"
+    },
+    {
+     "text": "Em casa, ela tava esperando na sala.",
+     "bg": "petroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      },
+      {
+       "id": "otavio",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "poopbag",
+       "enter": "left",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Que cheiro é esse? E por que você tá abraçando uma sacola?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "camila"
+    },
+    {
+     "text": "Ele tinha um discurso de três páginas. Mas a perna falhou. E ele caiu de joelhos.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "otavio",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "poopbag",
+       "kneel": true,
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "impact",
+       "x": 0.3,
+       "y": 0.88,
+       "word": "caiu"
+      }
+     ]
+    },
+    {
+     "text": "Otávio... você tá ajoelhado?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.35,
+     "speaker": "camila"
+    },
+    {
+     "text": "Tô! Calma. Tá aqui dentro.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "poopbag",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio"
+    },
+    {
+     "text": "Ele abriu. Era redondo. Era de metal. E era da cortina.",
+     "bg": "petroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "ring",
+       "gem": false,
+       "x": 0.5,
+       "y": 0.64,
+       "s": 2.2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "DA CORTINA",
+       "word": "cortina",
+       "color": "#ff5a5a",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Eu como argola também. Regra trinta e um.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.4,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": -1
+      }
+     ]
+    },
+    {
+     "text": "Então, cadê a aliança? Bom. Agora eu preciso confessar uma coisa.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.65,
+       1.73
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.77,
+       0.75
+      ]
+     },
+     "chars": [],
+     "pause": 0.4,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "guilty",
+       "look": 0.2
+      }
+     ]
+    },
+    {
+     "text": "Na quinta, assim que ela saiu, ele ajoelhou na minha frente. E disse:",
+     "bg": "petroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "ring",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.9,
+       "expr": "shock",
+       "look": -0.6
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "QUINTA",
+       "word": "quinta",
+       "color": "#5ee0ff",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "Quer casar comigo?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "ring",
+       "kneel": true
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "otavio"
+    },
+    {
+     "text": "Ele chama de ensaio. Eu chamo de pedido. Lambi a cara dele. Isso é sim.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.75,
+       0.73
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "at": 0.6
+      },
+      {
+       "type": "label",
+       "text": "SIM!",
+       "word": "sim",
+       "color": "#7CFC8A",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "Aí eu guardei a minha aliança na minha cama. E comi a meia, de nervoso.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.25,
+       0.25
+      ],
+      "y": [
+       0.7,
+       0.68
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.2,
+       "y": 0.74,
+       "s": 0.7,
+       "expr": "smug",
+       "look": 0.2,
+       "item": "ring"
+      }
+     ]
+    },
+    {
+     "text": "Só que eu olhei pros dois. Ele, fedendo. Ela, rindo. E eu entendi.",
+     "bg": "petroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down",
+       "kneel": true
+      },
+      {
+       "id": "camila",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.35,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.68,
+       "expr": "guilty",
+       "look": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Fui até a minha cama. E larguei a aliança no pé dela.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.72,
+       0.7
+      ]
+     },
+     "chars": [],
+     "pause": 0.45,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "guilty",
+       "look": 0.3,
+       "item": "ring"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "word": "aliança"
+      }
+     ]
+    },
+    {
+     "text": "É claro que eu quero!",
+     "bg": "petroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.66,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "ring"
+      },
+      {
+       "id": "otavio",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "camila",
+     "fx": [
+      {
+       "type": "stars",
+       "on": "camila",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "text": "Espera. Tava com ele, esse tempo todo?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio"
+    },
+    {
+     "text": "Eu olhei pra parede.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": 1
+      }
+     ]
+    },
+    {
+     "text": "Seis meses depois, teve casamento. E adivinha quem foi levar as alianças.",
+     "bg": "wedding",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "camila",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "flowers"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.75,
+       "expr": "happy",
+       "look": 0.5,
+       "bow": true
+      }
+     ]
+    },
+    {
+     "text": "Na hora das alianças, todo mundo olhou pra mim.",
+     "bg": "wedding",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.22,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "open"
+      },
+      {
+       "id": "camila",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.8,
+       "expr": "shock",
+       "look": 0,
+       "bow": true
+      }
+     ]
+    },
+    {
+     "text": "Não tinha parede. Olhei pra uma árvore.",
+     "bg": "wedding",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.6,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": -1,
+       "bow": true
+      }
+     ]
+    },
+    {
+     "text": "As regras da minha dona viraram um manual de verdade. Comenta quero, que ele vai no seu direct. A da meia continua lá.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "tiktok_text": "Me segue, que amanhã tem outra história. E conta as suas meias.",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

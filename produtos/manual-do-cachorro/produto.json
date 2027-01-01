@@ -1,0 +1,21 @@
+{
+ "nome": "Manual do Cachorro: o guia de quem cuida (ou vai cuidar) de um",
+ "nome_curto": "Manual do Cachorro",
+ "descricao": "E-book em PDF (37 páginas) pra quem quer ter um cachorro, acabou de levar um pra casa ou vai ficar com o cachorro de alguém: perguntas antes de adotar, conta do mês pra preencher, casa segura, primeiro dia, rotina, xixi no lugar certo, alimentação, lista do que ele não pode comer, passeio, mordida, ficar sozinho, latido e fogos, banho, mapa de vacinas, sinais de emergência, objeto engolido, calor, fuga e um capítulo pra quem cuida do cachorro dos outros. Inclui ficha do cachorro, quadro da semana, autorização de emergência e cola da geladeira pra imprimir. Não substitui o veterinário.",
+ "chamada": "Pra quem ouviu \"é só cuidar do cachorro\" (como o Otávio).",
+ "serie": "Era só cuidar do cachorro",
+ "palavras": ["QUERO"],
+ "preco": 27.0,
+ "garantia_dias": 7,
+ "formato_busca": ["e-book", "ebook", "livro digital", "digital"],
+ "categoria_busca": ["animais", "pet", "casa", "educacional", "geral", "outros"],
+ "imagem": "capa_produto.png",
+ "imagem_site": "mockup_3d.png",
+ "arquivo": "ebook.pdf",
+ "arquivo_titulo": "Manual do Cachorro (PDF)",
+ "arquivo_descricao": "Guia completo: chegada, rotina, alimentação, passeio, emergência, cachorro de visita e fichas pra imprimir.",
+ "mensagem_email": "Oi! Obrigado pela compra 🐶 O seu Manual do Cachorro está no link de acesso deste e-mail. Comece pela página 4 e anote os três telefones. Depois, imprima a lista do que ele não pode comer e a cola da geladeira, no fim do guia. Vai ficar com o cachorro de alguém? Vá direto pra Parte 5. Em emergência, ligue pro veterinário. Qualquer dúvida sobre o guia, é só responder este e-mail.",
+ "url_venda": "https://britoog.github.io/stickman-factory/produtos/manual-do-cachorro/",
+ "pagina": "pagina.md",
+ "criado_em": "2027-01-01"
+}

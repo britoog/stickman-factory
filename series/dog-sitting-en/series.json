@@ -1,0 +1,3010 @@
+{
+ "title": "He Just Had To Watch The Dog",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "characters": {
+  "otavio": {
+   "name": "OWEN",
+   "role": "the boyfriend",
+   "shirt": "#455a64",
+   "stripe": "#f48fb1",
+   "hair": "spiky",
+   "hair_color": "#241a18",
+   "glasses": "round",
+   "skin": "#f1c27d",
+   "pants": "#b08d57",
+   "voice": "am_puck"
+  },
+  "camila": {
+   "name": "CLAIRE",
+   "role": "my human",
+   "shirt": "#ff8a50",
+   "belt": "#5e35b1",
+   "hair": "bun",
+   "hair_color": "#1c1512",
+   "skin": "#8d5a36",
+   "pants": "#37474f",
+   "voice": "af_heart"
+  },
+  "dra": {
+   "name": "DR. MOSS",
+   "role": "the vet",
+   "shirt": "#e0f7f4",
+   "stripe": "#00897b",
+   "hair": "long",
+   "hair_color": "#7b2d43",
+   "skin": "#ffdbac",
+   "pants": "#00796b",
+   "voice": "bf_emma"
+  },
+  "ivone": {
+   "name": "MRS. FINCH",
+   "role": "very good manners",
+   "shirt": "#ba68c8",
+   "belt": "#dce775",
+   "hair": "short",
+   "hair_color": "#f2f2f2",
+   "glasses": "round",
+   "skin": "#e0a878",
+   "pants": "#6d4c41",
+   "voice": "bf_isabella"
+  },
+  "nilson": {
+   "name": "RAY",
+   "role": "garbage man",
+   "shirt": "#ff6f00",
+   "stripe": "#f4ff81",
+   "hair": "cap",
+   "cap": "#2e7d32",
+   "beard": "#2b1d16",
+   "skin": "#5d3a22",
+   "pants": "#ff6f00",
+   "voice": "am_santa"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "This sock is worth four thousand two hundred dollars.",
+     "bg": "petroom",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "card": {
+      "title": "THE $4,200\nSOCK",
+      "sub": "...and where it ended up"
+     },
+     "props": [
+      {
+       "type": "sock",
+       "x": 0.5,
+       "y": 0.72,
+       "s": 1.5
+      }
+     ]
+    },
+    {
+     "text": "And right now, it's inside me.",
+     "bg": "vet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.68,
+       0.68
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [],
+     "pause": 0.4,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.685,
+       "s": 0.95,
+       "expr": "guilty",
+       "look": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Hi. I'm Biscuit. I'm the dog.",
+     "bg": "petroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.72,
+       0.7
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.05,
+       "expr": "happy",
+       "look": 0.5,
+       "tag": [
+        "BISCUIT",
+        "the dog"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "It started on a Thursday. My human was leaving town. Three days.",
+     "bg": "petroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.34,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.75,
+       "expr": "guilty",
+       "look": -0.6
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3 DAYS",
+       "word": "three",
+       "color": "#5ee0ff",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "Babe, you just have to watch the dog. It's all written down.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "manual"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "camila"
+    },
+    {
+     "text": "It was forty-two rules.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "manual"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "42 RULES",
+       "word": "forty-two",
+       "color": "#ff5a5a",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Forty-two? Babe, it's a dog.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio"
+    },
+    {
+     "text": "Owen is the boyfriend. He never had a dog. He had a fish. Once.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "smug",
+       "look": 0.2
+      }
+     ]
+    },
+    {
+     "text": "Rule seven: no couch. That lasted nine minutes.",
+     "bg": "petroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.6,
+       0.58
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.71,
+       "y": 0.655,
+       "s": 0.72,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "9 MINUTES",
+       "word": "nine",
+       "color": "#7CFC8A",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Rule nineteen: never say the word walk.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "manual"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "That's silly. What happens if I say walk?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "otavio"
+    },
+    {
+     "text": "It happened.",
+     "bg": "petroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.66,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "happy",
+       "look": 0.5,
+       "anim": "jump"
+      }
+     ],
+     "fx": [
+      {
+       "type": "impact",
+       "x": 0.66,
+       "y": 0.7,
+       "word": "happened"
+      },
+      {
+       "type": "speedlines",
+       "at": 0
+      },
+      {
+       "type": "label",
+       "text": "WOOF! WOOF!",
+       "word": "happened",
+       "color": "#ffd23f",
+       "size": 130,
+       "sfx": "bark"
+      }
+     ]
+    },
+    {
+     "text": "That night, he took something tiny from his bag, and hid it inside a sock.",
+     "bg": "petroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "sock"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 0.72,
+       "expr": "normal",
+       "look": -0.9
+      }
+     ]
+    },
+    {
+     "text": "Perfect. Nobody ever touches a sock.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.48,
+       0.48
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "sock"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio",
+     "mood": "night"
+    },
+    {
+     "text": "Nobody? Hi. Somebody.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.35,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "smug",
+       "look": 0
+      }
+     ]
+    },
+    {
+     "text": "Half an hour later, one sock was missing. He looked at me. I looked at the wall.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.7,
+       "y": 0.9,
+       "s": 0.9,
+       "expr": "away",
+       "look": 1
+      }
+     ]
+    },
+    {
+     "text": "He ran to the manual. Rule forty-two. Last page.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "manual",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "fx": [
+      {
+       "type": "label",
+       "text": "RULE 42",
+       "word": "Rule",
+       "color": "#ff5a5a",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "If a sock goes missing, run to the vet. He will act innocent.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "camila",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": -1
+      }
+     ]
+    },
+    {
+     "text": "Found the sock. And there's a little ring in there.",
+     "bg": "vet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "dra",
+       "x": 0.16,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "dra",
+     "props": [
+      {
+       "type": "xray",
+       "x": 0.42,
+       "y": 0.44,
+       "s": 0.85
+      },
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.685,
+       "s": 0.8,
+       "expr": "guilty",
+       "look": -0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "?!",
+       "word": "ring",
+       "color": "#ffd23f",
+       "size": 170,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Owen went pale. It was the engagement ring. On Sunday, he was going to propose to my human.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "THE RING",
+       "word": "ring",
+       "color": "#ff5a5a",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Then his phone rang. Video call. It was her.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "RIIING",
+       "word": "phone",
+       "color": "#ffd23f",
+       "size": 140
+      }
+     ]
+    },
+    {
+     "text": "And he answered. With my x-ray glowing right behind him. Part two tomorrow.",
+     "bg": "vet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "xray",
+       "x": 0.36,
+       "y": 0.46,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 2 →",
+       "word": "two",
+       "color": "#ffd23f",
+       "size": 120,
+       "y": 340
+      }
+     ]
+    },
+    {
+     "text": "Subscribe, or I'll look at the wall.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "This man has been waiting two days for me to poop.",
+     "bg": "park",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "flashlight"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "card": {
+      "title": "2 DAYS\nWAITING",
+      "sub": "...and it's all up to me"
+     },
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.9,
+       "expr": "smug",
+       "look": -0.3
+      }
+     ]
+    },
+    {
+     "text": "Because in here, is his marriage proposal.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.35,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "smug",
+       "look": 0.1
+      }
+     ]
+    },
+    {
+     "text": "But wait. First, the video call.",
+     "bg": "vet",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "xray",
+       "x": 0.36,
+       "y": 0.46,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "text": "Hi, babe! What's that picture behind you?",
+     "bg": "window",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "camila"
+    },
+    {
+     "text": "It's... modern art.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "otavio"
+    },
+    {
+     "text": "It's beautiful. It looks like a bowel.",
+     "bg": "window",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "camila"
+    },
+    {
+     "text": "The vet got the sock out right away. Eight hundred and forty dollars. The ring, no.",
+     "bg": "vet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "dra",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "sock"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.685,
+       "s": 0.8,
+       "expr": "guilty",
+       "look": -0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "$840",
+       "word": "Eight",
+       "color": "#ff5a5a",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "That one comes out on its own. By Saturday. Then you just have to check.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "dra",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "dra"
+    },
+    {
+     "text": "Check? Check how?",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio"
+    },
+    {
+     "text": "She handed him a glove.",
+     "bg": "vet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "dra",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "glove"
+      },
+      {
+       "id": "otavio",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "narr"
+    },
+    {
+     "text": "On Friday, we went on eleven walks. Eleven. He brought a flashlight.",
+     "bg": "park",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "flashlight"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.85,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "11 WALKS",
+       "word": "eleven",
+       "color": "#5ee0ff",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "Come on, buddy. Please. Do it for daddy.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio",
+     "mood": "night"
+    },
+    {
+     "text": "I don't work under pressure.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.4,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": 1
+      }
+     ]
+    },
+    {
+     "text": "Saturday, seven a.m. He had stopped blinking. Then Mrs. Finch showed up.",
+     "bg": "park",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "ivone",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open",
+       "enter": "right"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.7,
+       "expr": "normal",
+       "look": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Honey, you look terrible. Go get a coffee. I'll watch him.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.52,
+       0.52
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ivone",
+       "x": 0.52,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "ivone"
+    },
+    {
+     "text": "He went. Two minutes. And I, finally, relaxed.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.45,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "AAAH...",
+       "word": "relaxed",
+       "color": "#7CFC8A",
+       "size": 140,
+       "sfx": "ding"
+      }
+     ]
+    },
+    {
+     "text": "But Mrs. Finch has very good manners. She picked it up. Tied a little knot. And threw it away.",
+     "bg": "park",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "ivone",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "poopbag"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 0.8,
+       "expr": "shock",
+       "look": -0.8
+      }
+     ]
+    },
+    {
+     "text": "And garbage day is Saturday. Seven oh five.",
+     "bg": "trashtruck",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.35,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "7:05",
+       "word": "Seven",
+       "color": "#ff5a5a",
+       "size": 180
+      }
+     ]
+    },
+    {
+     "text": "Stop that truck! My wedding is in there!",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.4,
+       0.4
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "anim": "shake",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio",
+     "fx": [
+      {
+       "type": "speedlines",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "text": "Four blocks. In flip-flops. I was winning.",
+     "bg": "street",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.25,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "open",
+       "anim": "walk",
+       "to": 0.4,
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.8,
+       "y": 0.92,
+       "s": 0.75,
+       "expr": "happy",
+       "look": 0.5,
+       "anim": "jump"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "4 BLOCKS",
+       "word": "Four",
+       "color": "#5ee0ff",
+       "size": 105
+      },
+      {
+       "type": "speedlines",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "text": "The truck stopped. Inside, there were three hundred bags. All the same.",
+     "bg": "trashtruck",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "bags",
+       "x": 0.66,
+       "y": 0.93,
+       "s": 0.72
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "300 BAGS",
+       "word": "three",
+       "color": "#ff5a5a",
+       "size": 115
+      }
+     ]
+    },
+    {
+     "text": "And then, a text from my human.",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Surprise! I'm home a day early! Where are you guys?",
+     "bg": "petroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "camila",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SURPRISE!",
+       "word": "Surprise",
+       "color": "#ffd23f",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Oh no. Part three, tomorrow. Bring a clothespin for your nose.",
+     "bg": "trashtruck",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 0.95,
+       "expr": "shock",
+       "look": 0.2
+      },
+      {
+       "type": "bags",
+       "x": 0.74,
+       "y": 0.88,
+       "s": 0.6
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 3 →",
+       "word": "three",
+       "color": "#ffd23f",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Subscribe. I'm begging you. That's my sit face.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "expr": "guilty",
+       "look": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "Three hundred bags. One ring. And one nose.",
+     "bg": "trashtruck",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "card": {
+      "title": "300 BAGS\n1 NOSE",
+      "sub": "...mine"
+     },
+     "props": [
+      {
+       "type": "bags",
+       "x": 0.68,
+       "y": 0.84,
+       "s": 0.68
+      },
+      {
+       "type": "dog",
+       "x": 0.36,
+       "y": 0.93,
+       "s": 0.95,
+       "expr": "smug",
+       "look": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Sir, this is gonna take all day.",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "nilson",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "nilson"
+    },
+    {
+     "text": "It took me four seconds. I know my own work.",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.74,
+       0.72
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "smug",
+       "look": 0.1
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "4 SECONDS",
+       "word": "four",
+       "color": "#7CFC8A",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "Owen kissed the bag. The garbage man asked us to leave.",
+     "bg": "trashtruck",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "poopbag"
+      },
+      {
+       "id": "nilson",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "narr"
+    },
+    {
+     "text": "At home, she was waiting in the living room.",
+     "bg": "petroom",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      },
+      {
+       "id": "otavio",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "hold",
+       "item": "poopbag",
+       "enter": "left",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "What is that smell? And why are you hugging a bag?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "camila"
+    },
+    {
+     "text": "He had a three page speech. But his legs gave out. And he dropped to his knees.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "otavio",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "poopbag",
+       "kneel": true,
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "impact",
+       "x": 0.3,
+       "y": 0.88,
+       "word": "dropped"
+      }
+     ]
+    },
+    {
+     "text": "Owen... are you kneeling?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.35,
+     "speaker": "camila"
+    },
+    {
+     "text": "Yes! Hold on. It's in here.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.4,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "poopbag",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio"
+    },
+    {
+     "text": "He opened it. It was round. It was metal. It was from the curtain.",
+     "bg": "petroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "ring",
+       "gem": false,
+       "x": 0.5,
+       "y": 0.64,
+       "s": 2.2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "THE CURTAIN",
+       "word": "curtain",
+       "color": "#ff5a5a",
+       "size": 120
+      }
+     ]
+    },
+    {
+     "text": "I eat those too. Rule thirty-one.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.4,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": -1
+      }
+     ]
+    },
+    {
+     "text": "So, where's the real ring? Well. I have a confession to make.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.65,
+       1.73
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.77,
+       0.75
+      ]
+     },
+     "chars": [],
+     "pause": 0.4,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "guilty",
+       "look": 0.2
+      }
+     ]
+    },
+    {
+     "text": "On Thursday, as soon as she left, he got down on one knee. In front of me. And he said:",
+     "bg": "petroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "ring",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 0.9,
+       "expr": "shock",
+       "look": -0.6
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "THURSDAY",
+       "word": "Thursday",
+       "color": "#5ee0ff",
+       "size": 110
+      }
+     ]
+    },
+    {
+     "text": "Will you marry me?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "ring",
+       "kneel": true
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "otavio"
+    },
+    {
+     "text": "He calls it a rehearsal. I call it a proposal. I licked his face. That means yes.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.75,
+       0.73
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "at": 0.6
+      },
+      {
+       "type": "label",
+       "text": "YES!",
+       "word": "yes",
+       "color": "#7CFC8A",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "text": "So I put my ring in my bed. And I ate the sock. Nerves.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.25,
+       0.25
+      ],
+      "y": [
+       0.7,
+       0.68
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.2,
+       "y": 0.74,
+       "s": 0.7,
+       "expr": "smug",
+       "look": 0.2,
+       "item": "ring"
+      }
+     ]
+    },
+    {
+     "text": "But then I looked at them. Him, stinking. Her, laughing. And I got it.",
+     "bg": "petroom",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down",
+       "kneel": true
+      },
+      {
+       "id": "camila",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.35,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.68,
+       "expr": "guilty",
+       "look": 0.5
+      }
+     ]
+    },
+    {
+     "text": "I walked to my bed. And I dropped the ring at her feet.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.72,
+       0.7
+      ]
+     },
+     "chars": [],
+     "pause": 0.45,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "guilty",
+       "look": 0.3,
+       "item": "ring"
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "word": "ring"
+      }
+     ]
+    },
+    {
+     "text": "Of course I will!",
+     "bg": "petroom",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "camila",
+       "x": 0.66,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "ring"
+      },
+      {
+       "id": "otavio",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up",
+       "kneel": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "camila",
+     "fx": [
+      {
+       "type": "stars",
+       "on": "camila",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "text": "Wait. He had it, this whole time?",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "otavio"
+    },
+    {
+     "text": "I looked at the wall.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": 1
+      }
+     ]
+    },
+    {
+     "text": "Six months later, there was a wedding. Guess who was the ring bearer.",
+     "bg": "wedding",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "camila",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "flowers"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.75,
+       "expr": "happy",
+       "look": 0.5,
+       "bow": true
+      }
+     ]
+    },
+    {
+     "text": "When it was time for the rings, everybody looked at me.",
+     "bg": "wedding",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [
+      {
+       "id": "otavio",
+       "x": 0.22,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "open"
+      },
+      {
+       "id": "camila",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.8,
+       "expr": "shock",
+       "look": 0,
+       "bow": true
+      }
+     ]
+    },
+    {
+     "text": "There was no wall. So I looked at a tree.",
+     "bg": "wedding",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.76,
+       0.74
+      ]
+     },
+     "chars": [],
+     "pause": 0.6,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "expr": "away",
+       "look": -1,
+       "bow": true
+      }
+     ]
+    },
+    {
+     "text": "Subscribe for the next story. And count your socks.",
+     "bg": "petroom",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.56
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dog",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "expr": "happy",
+       "look": 0.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

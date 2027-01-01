@@ -87,7 +87,7 @@ def botao(p, texto):
 def rodape():
     em = suporte_email()
     sup = f' · Suporte: <a href="mailto:{em}">{em}</a>' if em else ""
-    return (f'<p class="foot">© 2026 {CANAL}{sup}<br>Pagamento processado pela PerfectPay. '
+    return (f'<p class="foot">© 2027 {CANAL}{sup}<br>Pagamento processado pela PerfectPay. '
             'Os personagens e as histórias da série são ficção animada.</p>')
 
 

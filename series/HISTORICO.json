@@ -254,6 +254,45 @@
    ],
    "produto": "parede-nova (QUERO)",
    "status": "produzida 31/12"
+  },
+  {
+   "slug_pt": "cachorro-tres-dias",
+   "slug_en": "dog-sitting-en",
+   "titulo": "Era só cuidar do cachorro",
+   "area": "bichos de estimação/namoro",
+   "cenario": "sala com sofá azul-petróleo e cortina sem uma argola, consultório veterinário com raio-x, praça, traseira do caminhão de lixo, casamento no jardim",
+   "gancho": "objeto-misterioso (parte 1), numero-absurdo (partes 2 e 3)",
+   "virada": "efeito da vizinha educada (parte 2) + revelacao: o narrador escondia a aliança (parte 3)",
+   "narrador": "o cachorro (Pudim / Biscuit), narrador que mente por omissão",
+   "ritmo": "frases curtas e secas do cachorro, falas humanas curtas, confissão com flashback no final",
+   "piadas": [
+    "meia de R$ 4.200 dentro do cachorro",
+    "manual de 42 regras",
+    "'teve um peixe. Uma vez.'",
+    "falar a palavra passear",
+    "'ninguém mexe em meia' / 'Prazer. Alguém.'",
+    "olhar pra parede pra fingir inocência",
+    "raio-x vira arte moderna: 'parece um intestino'",
+    "esperar o cachorro fazer cocô por causa da aliança; a luva",
+    "'eu não trabalho sob pressão'",
+    "senhora educada joga a sacola fora",
+    "correr atrás do caminhão: 'o meu casamento tá aí dentro'",
+    "achou em 4 segundos: 'reconheço o meu trabalho'",
+    "era argola de cortina",
+    "ensaio do pedido na frente do cachorro: ele aceitou",
+    "sem parede no casamento, olhou pra árvore"
+   ],
+   "fala_final": "Não tinha parede. Olhei pra uma árvore.",
+   "elenco": [
+    "Pudim / Biscuit: vira-lata caramelo, uma orelha em pé, coleira azul-petróleo",
+    "Otávio / Owen: camisa cinza-chumbo com listra rosa, cabelo espetado preto, óculos redondos",
+    "Camila / Claire: camisa laranja com cinto roxo, coque preto",
+    "Dra. Sônia / Dr. Moss: jaleco menta com listra verde, cabelo longo vinho",
+    "Dona Ivone / Mrs. Finch: blusa lilás com cinto lima, cabelo curto branco, óculos redondos",
+    "Nilson / Ray: uniforme laranja com listra amarela, boné verde, barba"
+   ],
+   "produto": "manual-do-cachorro (QUERO)",
+   "status": "produzida 01/01"
   }
  ]
 }

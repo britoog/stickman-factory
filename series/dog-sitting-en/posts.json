@@ -1,0 +1,27 @@
+{
+ "series": "dog-sitting-en",
+ "lang": "en-us",
+ "targets": [
+  "youtube"
+ ],
+ "parts": {
+  "1": {
+   "youtube": {
+    "title": "This Sock Is Worth $4,200. I'm The Dog. 🧦 (Part 1)",
+    "text": "Forty-two rules. He read none of them.\nPart 2 comes out tomorrow. Subscribe!\n#animation #storytime #dog #funny #shorts"
+   }
+  },
+  "2": {
+   "youtube": {
+    "title": "He's Been Waiting 2 Days For Me To Poop 💍 (Part 2)",
+    "text": "His whole wedding depends on it. No pressure.\nPart 3 tomorrow. Subscribe!\n#animation #storytime #dog #funny #shorts"
+   }
+  },
+  "3": {
+   "youtube": {
+    "title": "300 Trash Bags, 1 Nose, 1 Confession 🐶 (Part 3)",
+    "text": "I may have left out one small detail.\nWhat's the worst thing your dog ever ate? Subscribe for the next story!\n#animation #storytime #dog #funny #shorts"
+   }
+  }
+ }
+}

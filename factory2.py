@@ -270,6 +270,37 @@ def draw_item(d, item, hx, hy, u, t, anim):
         R(-70, -250, 70, -176, 10, (96, 100, 114), 5)
         d.rectangle([hx - 62 * u, hy - 238 * u, hx + 62 * u, hy - 226 * u], fill=(150, 155, 168))
         return (hx, hy - 250 * u)
+    if item == "sock":         # striped sock hanging from the hand
+        draw_sock(d, hx + 6 * u, hy + 6 * u, u * 0.62)
+        return (hx, hy)
+    if item == "ring":         # engagement ring
+        draw_ring(d, hx + 14 * u, hy - 46 * u, u * 0.5)
+        return (hx + 14 * u, hy - 100 * u)
+    if item == "glove":        # rubber glove, held up
+        c_ = (120, 205, 235)
+        for k_ in range(4):
+            R(-30 + k_ * 20, -128 + abs(k_ - 1.4) * 9, -12 + k_ * 20, -50, 9, c_)
+        R(-32, -76, 50, 20, 18, c_)
+        R(40, -72, 72, -52, 9, c_)
+        return (hx + 10 * u, hy - 128 * u)
+    if item == "flashlight":
+        d.polygon([(hx + 84 * u, hy - 22 * u), (hx + 380 * u, hy - 60 * u), (hx + 380 * u, hy + 210 * u), (hx + 84 * u, hy + 16 * u)], fill=(255, 244, 170, 120))
+        R(-20, -18, 60, 12, 8, (70, 74, 90))
+        R(56, -30, 88, 24, 8, (235, 180, 60))
+        return (hx + 88 * u, hy)
+    if item == "poopbag":      # knotted little green bag
+        c_ = (110, 200, 120)
+        d.polygon([(hx - 20 * u, hy - 4 * u), (hx + 22 * u, hy - 4 * u), (hx + 4 * u, hy + 30 * u)], fill=c_, outline=shade(c_, 0.6), width=max(1, int(4 * u)))
+        E(-38, 20, 46, 108, c_)
+        d.arc([hx - 22 * u, hy + 36 * u, hx + 10 * u, hy + 76 * u], 150, 260, fill=shade(c_, 1.3), width=max(1, int(6 * u)))
+        return (hx, hy + 20 * u)
+    if item == "manual":       # thick binder with a paw on the cover
+        R(-46, -130, 96, 40, 8, (250, 250, 245))
+        R(-56, -138, 84, 34, 8, (226, 84, 110))
+        d.rectangle([hx - 50 * u, hy - 134 * u, hx - 34 * u, hy + 30 * u], fill=(170, 50, 78))
+        for px_, py_, r_ in ((22, -38, 24), (-8, -70, 10), (12, -84, 11), (34, -84, 11), (54, -68, 10)):
+            d.ellipse([hx + (px_ - r_) * u, hy + (py_ - r_) * u, hx + (px_ + r_) * u, hy + (py_ + r_) * u], fill=(255, 244, 226))
+        return (hx + 20 * u, hy - 138 * u)
     if item == "cat":
         draw_cat(d, hx + 10 * u, hy + 50 * u, u * 0.8)
         return (hx + 10 * u, hy - 90 * u)
@@ -302,6 +333,116 @@ def draw_cat(d, x, y, u, t=0.0):
     d.polygon([(x - 9 * u, y - 150 * u), (x + 9 * u, y - 150 * u), (x, y - 139 * u)], fill=(220, 100, 110))
     d.arc([x - 18 * u, y - 146 * u, x, y - 128 * u], 0, 180, fill=(90, 50, 40), width=max(1, int(4 * u)))
     d.arc([x, y - 146 * u, x + 18 * u, y - 128 * u], 0, 180, fill=(90, 50, 40), width=max(1, int(4 * u)))
+
+
+def draw_sock(d, x, y, u):
+    """Striped sock hanging from (x, y) (top of the cuff)."""
+    c, w = (250, 246, 236), max(1, int(6 * u))
+    o = (120, 110, 130)
+    d.line([(x, y + 20 * u), (x, y + 150 * u), (x + 80 * u, y + 190 * u)], fill=o, width=int(88 * u), joint="curve")
+    d.ellipse([x + 36 * u, y + 146 * u, x + 124 * u, y + 234 * u], fill=o)
+    d.ellipse([x - 44 * u, y + 106 * u, x + 44 * u, y + 194 * u], fill=o)
+    d.line([(x, y + 20 * u), (x, y + 150 * u), (x + 80 * u, y + 190 * u)], fill=c, width=int(76 * u), joint="curve")
+    d.ellipse([x - 38 * u, y + 112 * u, x + 38 * u, y + 188 * u], fill=c)
+    d.ellipse([x + 42 * u, y + 152 * u, x + 118 * u, y + 228 * u], fill=(226, 84, 110))
+    for k in range(3):
+        d.rectangle([x - 38 * u, y + (44 + k * 30) * u, x + 38 * u, y + (58 + k * 30) * u], fill=(92, 110, 210) if k % 2 else (226, 84, 110))
+    d.rounded_rectangle([x - 46 * u, y, x + 46 * u, y + 32 * u], 8 * u, fill=(226, 84, 110), outline=(150, 46, 70), width=w)
+
+
+def draw_ring(d, x, y, u, gem=True):
+    """Ring centered at (x, y); gem=False is a plain curtain ring."""
+    c = (246, 200, 70) if gem else (176, 182, 194)
+    for col, ww in ((shade(c, 0.6), 30), (c, 18)):
+        d.ellipse([x - 62 * u, y - 62 * u, x + 62 * u, y + 62 * u], outline=col, width=max(2, int(ww * u)))
+    if gem:
+        d.polygon([(x - 44 * u, y - 96 * u), (x - 22 * u, y - 122 * u), (x + 22 * u, y - 122 * u), (x + 44 * u, y - 96 * u), (x, y - 48 * u)],
+                  fill=(170, 236, 255), outline=(70, 150, 190), width=max(1, int(6 * u)))
+        d.line([(x - 44 * u, y - 96 * u), (x + 44 * u, y - 96 * u)], fill=(70, 150, 190), width=max(1, int(4 * u)))
+    else:
+        d.ellipse([x - 13 * u, y - 92 * u, x + 13 * u, y - 62 * u], outline=shade(c, 0.6), width=max(2, int(8 * u)))
+
+
+def draw_dog(d, x, y, u, t=0.0, expr="normal", look=0.5, item=None, collar=(40, 150, 170), bow=False):
+    """Sitting caramel mutt; (x, y) is the middle of its base. look: -1..1 (where head and eyes point)."""
+    c, dark, cream = (206, 152, 92), (112, 72, 46), (250, 234, 206)
+    o, w = (104, 66, 40), max(1, int(6 * u))
+
+    def E(x0, y0, x1, y1, fill, out=o):
+        d.ellipse([x + x0 * u, y + y0 * u, x + x1 * u, y + y1 * u], fill=fill, outline=out, width=w)
+    wag = math.sin(t * (16 if expr == "happy" else 5)) * (34 if expr == "happy" else 10)
+    if expr in ("guilty", "away"):
+        wag = 0
+    d.line([(x + 78 * u, y - 40 * u), (x + 138 * u, y - 70 * u), (x + (160 + wag) * u, y - 150 * u)], fill=o, width=int(38 * u), joint="curve")
+    d.line([(x + 78 * u, y - 40 * u), (x + 138 * u, y - 70 * u), (x + (160 + wag) * u, y - 148 * u)], fill=c, width=int(28 * u), joint="curve")
+    E(-112, -126, 112, 2, c)                                             # haunches
+    E(-88, -250, 88, -14, c)
+    E(-50, -214, 50, -22, cream, cream)
+    for sx in (-1, 1):
+        d.rounded_rectangle([x + (sx * 40 - 24) * u, y - 130 * u, x + (sx * 40 + 24) * u, y - 6 * u], 22 * u, fill=c, outline=o, width=w)
+        E(sx * 42 - 34, -32, sx * 42 + 34, 6, cream)
+        for k in (-10, 8):
+            d.line([(x + (sx * 42 + k) * u, y - 16 * u), (x + (sx * 42 + k) * u, y - 2 * u)], fill=o, width=max(1, int(4 * u)))
+    hx, hy = x + look * 22 * u, y - 330 * u + math.sin(t * 3) * 3 * u + (14 * u if expr == "guilty" else 0)
+    d.rounded_rectangle([x - 74 * u, y - 244 * u, x + 74 * u, y - 212 * u], 16 * u, fill=collar, outline=shade(collar, 0.6), width=w)
+    if bow:
+        by = y - 212 * u
+        for sx in (-1, 1):
+            d.polygon([(x, by), (x + sx * 66 * u, by - 34 * u), (x + sx * 66 * u, by + 34 * u)], fill=(190, 40, 60), outline=(110, 20, 36), width=w)
+        d.ellipse([x - 16 * u, by - 16 * u, x + 16 * u, by + 16 * u], fill=(190, 40, 60), outline=(110, 20, 36), width=w)
+    else:
+        E(-20, -222, 20, -182, (250, 206, 80), (170, 125, 30))
+
+    def H(x0, y0, x1, y1, fill, out=o):
+        d.ellipse([hx + x0 * u, hy + y0 * u, hx + x1 * u, hy + y1 * u], fill=fill, outline=out, width=w)
+    up = expr in ("shock", "happy")
+    H(-112, -106, 112, 92, c)
+    for sx in (-1, 1):                                                   # one floppy ear, one that never learned
+        if sx > 0 and up:
+            pts = [(46, -88), (112, -176), (122, -46)]
+        elif sx > 0:
+            pts = [(50, -92), (120, -128), (160, -30), (112, -30)]
+        else:
+            pts = [(-50, -92), (-116, -104), (-158, 30), (-112, 44), (-94, -24)]
+        d.polygon([(hx + a * u, hy + b * u) for a, b in pts], fill=dark, outline=shade(dark, 0.6), width=w)
+    lx = look * 20
+    H(-62 + lx, -4, 62 + lx, 88, cream, cream)                            # muzzle
+    for sx in (-1, 1):                                                   # eyes
+        ex, ey = sx * 46 + lx * 0.7, -26
+        if expr == "happy":
+            d.arc([hx + (ex - 24) * u, hy + (ey - 16) * u, hx + (ex + 24) * u, hy + (ey + 26) * u], 200, 340, fill=(40, 28, 24), width=int(9 * u))
+        elif expr != "away" and (t % 3.3) < 0.13:
+            d.arc([hx + (ex - 22) * u, hy + (ey - 20) * u, hx + (ex + 22) * u, hy + (ey + 14) * u], 20, 160, fill=(40, 28, 24), width=int(8 * u))
+        else:
+            r = 30 if expr == "shock" else 25
+            H(ex - r, ey - r, ex + r, ey + r, (255, 255, 255), (70, 48, 40))
+            pr = 11 if expr == "shock" else 15
+            px = ex + look * (r - pr) * (1.0 if expr == "away" else 0.5)
+            py = ey + (-9 if expr == "guilty" else 0)
+            d.ellipse([hx + (px - pr) * u, hy + (py - pr) * u, hx + (px + pr) * u, hy + (py + pr) * u], fill=(36, 24, 20))
+            d.ellipse([hx + (px - 7) * u, hy + (py - 9) * u, hx + (px - 1) * u, hy + (py - 3) * u], fill=(255, 255, 255))
+            if expr == "smug":
+                d.chord([hx + (ex - r - 3) * u, hy + (ey - r - 3) * u, hx + (ex + r + 3) * u, hy + (ey + r + 3) * u], 180, 360, fill=c)
+                d.line([(hx + (ex - r) * u, hy + ey * u), (hx + (ex + r) * u, hy + ey * u)], fill=(70, 48, 40), width=w)
+        lift = {"shock": -26, "guilty": -12}.get(expr, -6)
+        tilt = 12 if expr == "guilty" else 0
+        d.line([(hx + (ex - 20) * u, hy + (ey - 32 + lift + (tilt if sx < 0 else -tilt)) * u),
+                (hx + (ex + 20) * u, hy + (ey - 32 + lift + (-tilt if sx < 0 else tilt)) * u)], fill=dark, width=int(10 * u))
+    mx, my = lx * 1.3, 42
+    if expr == "happy":
+        d.chord([hx + (mx - 34) * u, hy + (my - 20) * u, hx + (mx + 34) * u, hy + (my + 40) * u], 0, 180, fill=(96, 32, 40), outline=(70, 36, 30), width=w)
+        d.rounded_rectangle([hx + (mx - 4) * u, hy + (my + 14) * u, hx + (mx + 26) * u, hy + (my + 62 + math.sin(t * 12) * 5) * u], 15 * u, fill=(242, 122, 136), outline=(190, 76, 92), width=max(1, int(4 * u)))
+    elif expr == "shock":
+        d.ellipse([hx + (mx - 15) * u, hy + (my - 2) * u, hx + (mx + 15) * u, hy + (my + 32) * u], fill=(96, 32, 40), outline=(70, 36, 30), width=w)
+    else:
+        for sx in (-1, 1):
+            d.arc([hx + (mx + sx * 15 - 15) * u, hy + (my - 14) * u, hx + (mx + sx * 15 + 15) * u, hy + (my + 14) * u], 10, 170, fill=(70, 36, 30), width=int(6 * u))
+    d.ellipse([hx + (mx - 22) * u, hy - 2 * u, hx + (mx + 22) * u, hy + 30 * u], fill=(44, 32, 34))
+    d.ellipse([hx + (mx - 11) * u, hy + 3 * u, hx + (mx + 1) * u, hy + 11 * u], fill=(150, 140, 146))
+    if item == "ring":
+        draw_ring(d, hx + mx * u, hy + 132 * u, u * 0.62)
+    elif item == "sock":
+        draw_sock(d, hx + mx * u, hy + 52 * u, u * 0.7)
 
 
 # ---------------------------------------------------------------- props (scene "props": objects layered with the characters by y)
@@ -397,6 +538,37 @@ def render_prop(p, t, z):
             c = [(236, 240, 242), (120, 178, 196), (196, 98, 72), (222, 226, 228)][k % 4]
             pts = [(ox + (px + math.cos(a_ + q * math.pi / 2) * w_) * u, oy + (py + math.sin(a_ + q * math.pi / 2) * w_ * 0.7) * u) for q in range(4 if k % 3 else 3)]
             d.polygon(pts, fill=c, outline=shade(c, 0.6), width=max(1, int(4 * u)))
+    elif typ == "dog":           # keys: expr normal|happy|smug|guilty|away|shock, look -1..1, item ring|sock, bow
+        hop = abs(math.sin(t * 9)) * 60 * u if p.get("anim") == "jump" else 0
+        draw_dog(d, ox, oy - hop, u, t, p.get("expr", "normal"), p.get("look", 0.5), p.get("item"), rgb(p.get("collar", "#2896aa")), p.get("bow", False))
+    elif typ == "sock":
+        draw_sock(d, ox, oy - 250 * u, u)
+    elif typ == "ring":
+        draw_ring(d, ox, oy - 70 * u, u, p.get("gem", True))
+    elif typ == "bags":          # mountain of identical garbage bags
+        rnd = random.Random(5)
+        for row, n in enumerate((7, 6, 5, 3)):
+            for k in range(n):
+                bx, by = (k - (n - 1) / 2) * 112 + rnd.uniform(-14, 14), -row * 84
+                c = (110, 200, 120) if (k * 3 + row) % 7 == 2 else shade((70, 74, 92), rnd.uniform(0.85, 1.2))
+                d.polygon([(ox + (bx - 22) * u, oy + (by - 138) * u), (ox + (bx + 22) * u, oy + (by - 138) * u), (ox + bx * u, oy + (by - 96) * u)], fill=c, outline=shade(c, 0.6), width=int(4 * u))
+                d.ellipse([ox + (bx - 72) * u, oy + (by - 116) * u, ox + (bx + 72) * u, oy + by * u], fill=c, outline=shade(c, 0.6), width=int(5 * u))
+    elif typ == "xray":          # lit x-ray of the dog's belly: a sock and something round
+        R(-330, -440, 330, 0, 14, (222, 228, 236), 8)
+        R(-306, -416, 306, -24, 6, (22, 44, 74), 3)
+        bone = (196, 224, 240)
+        d.line([(ox - 290 * u, oy - 330 * u), (ox - 60 * u, oy - 360 * u), (ox + 290 * u, oy - 320 * u)], fill=bone, width=int(20 * u), joint="curve")
+        for k in range(11):
+            bx = -280 + k * 56
+            d.ellipse([ox + (bx - 15) * u, oy + (-362 + abs(k - 5) * 4) * u, ox + (bx + 15) * u, oy + (-322 + abs(k - 5) * 4) * u], fill=bone)
+        for k in range(5):
+            d.arc([ox + (-290 + k * 44) * u, oy - 350 * u, ox + (-200 + k * 44) * u, oy - 90 * u], 80, 270, fill=(150, 186, 210), width=int(9 * u))
+        gut = [(-40, -250), (60, -280), (190, -260), (230, -190), (130, -170), (20, -180), (-20, -110), (90, -80), (220, -90)]
+        d.line([(ox + a * u, oy + b * u) for a, b in gut], fill=(74, 112, 150), width=int(56 * u), joint="curve")
+        d.line([(ox + a * u, oy + b * u) for a, b in gut], fill=(50, 84, 120), width=int(36 * u), joint="curve")
+        if p.get("sock", True):
+            d.line([(ox + 20 * u, oy - 270 * u), (ox + 20 * u, oy - 200 * u), (ox + 66 * u, oy - 180 * u)], fill=(226, 240, 250), width=int(40 * u), joint="curve")
+        d.ellipse([ox + 128 * u, oy - 250 * u, ox + 196 * u, oy - 182 * u], outline=(255, 255, 255), width=int(13 * u))
     if p.get("rot"):
         img = img.rotate(p["rot"], resample=Image.BICUBIC, center=(ox, oy - 150 * u))
     img = img.reduce(SS)
@@ -439,6 +611,8 @@ def render_char(spec, c, t, st, mouth_open, z, pop):
         bob = -abs(step) * 10
     if anim == "jump":
         bob = -abs(math.sin(t * 2 * math.pi * 1.6)) * 60
+    if c.get("kneel"):           # down on the knees: same body, almost no legs
+        bob = 84
     talk_nod = -mouth_open * 5
 
     # ---- legs + shoes
@@ -1625,6 +1799,141 @@ class BG:
         self.bg_oldkitchen(True)
 
 
+    def bg_petroom(self):          # apartment living room: curtain missing one ring, teal sofa, dog bed
+        wall = (214, 226, 206)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        for y in range(60, 1360, 110):
+            for x in range(-20 + (y // 110 % 2) * 60, W, 120):
+                self.ell(x - 7, y - 7, x + 7, y + 7, shade(wall, 0.93))
+        top, bot, sun = SKIES[self.mood]
+        for y in range(330, 900):
+            self.d.line([(90 * K, y * K), (560 * K, y * K)], fill=mix(top, bot, (y - 330) / 570))
+        self.ell(420, 380, 510, 470, sun)
+        for x, h in ((100, 190), (200, 280), (310, 150), (410, 240)):
+            self.d.rectangle(self.B(x, 900 - h, x + 96, 900), fill=shade((150, 166, 190), 0.45 if self.mood == "night" else 1))
+        self.d.rectangle(self.B(90, 330, 560, 900), outline=(255, 255, 255), width=int(18 * K))
+        self.d.line([(40 * K, 280 * K), (620 * K, 280 * K)], fill=(140, 96, 62), width=int(16 * K))
+        cur = (240, 176, 84)
+        self.poly([(50, 300), (190, 300), (150, 620), (176, 960), (40, 960)], cur, shade(cur, 0.7), 5)
+        self.poly([(470, 300), (560, 300), (612, 372), (624, 960), (496, 960), (512, 620)], cur, shade(cur, 0.7), 5)  # drooping corner
+        for x in (62, 104, 146, 184, 480, 520, 556):
+            self.ell(x - 15, 264, x + 15, 306, None, (120, 124, 136), 6)
+        for x in (84, 126, 540, 578):
+            self.d.line([(x * K, 400 * K), ((x - 4) * K, 950 * K)], fill=shade(cur, 0.85), width=int(6 * K))
+        self.rr(700, 400, 1000, 620, 8, (255, 252, 240), (150, 104, 66), 12)   # framed bone
+        self.d.line([(790 * K, 510 * K), (910 * K, 510 * K)], fill=(226, 84, 110), width=int(30 * K))
+        for x in (785, 915):
+            for y in (494, 526):
+                self.ell(x - 22, y - 22, x + 22, y + 22, (226, 84, 110))
+        self.d.rectangle(self.B(0, 1350, W, 1380), fill=(255, 255, 255))
+        self.floor_boards(1380, (198, 156, 116))
+        self.ell(120, 1560, 960, 1850, (236, 222, 200), (206, 184, 156), 8)
+        sofa = (58, 128, 140)
+        self.rr(470, 960, 1060, 1260, 44, sofa, shade(sofa, 0.65), 6)
+        for x in (500, 770):
+            self.rr(x, 1130, x + 262, 1250, 26, shade(sofa, 1.18), shade(sofa, 0.7), 5)
+        self.rr(440, 1080, 530, 1400, 36, shade(sofa, 1.08), shade(sofa, 0.65), 6)
+        self.rr(1000, 1080, 1100, 1400, 36, shade(sofa, 1.08), shade(sofa, 0.65), 6)
+        self.rr(500, 1240, 1030, 1380, 22, shade(sofa, 0.92), shade(sofa, 0.65), 6)
+        bed = (226, 84, 110)                                                  # dog bed
+        self.ell(20, 1330, 400, 1470, bed, shade(bed, 0.65), 6)
+        self.ell(60, 1340, 360, 1430, (255, 236, 214), shade(bed, 0.75), 4)
+
+    def bg_vet(self):              # exam room: table, scale poster, shelves
+        wall = (208, 236, 238)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        self.d.rectangle(self.B(0, 1000, W, 1380), fill=(150, 206, 210))
+        self.d.rectangle(self.B(0, 984, W, 1006), fill=(255, 255, 255))
+        for x in (200, 700):
+            self.rr(x, 90, x + 240, 126, 10, (255, 255, 240), (190, 206, 210), 4)
+        self.rr(790, 360, 1030, 700, 10, (255, 255, 255), (90, 160, 170), 7)    # poster: bones per day
+        for r in range(4):
+            y = 430 + r * 66
+            self.d.line([(840 * K, y * K), ((900 + r * 24) * K, y * K)], fill=(240, 150, 90), width=int(16 * K))
+            for bx in (838, 902 + r * 24):
+                self.ell(bx - 13, y - 16, bx + 13, y + 16, (240, 150, 90))
+        self.rr(780, 800, 1060, 824, 6, (255, 255, 255), (150, 180, 190), 4)    # shelf
+        for i, c in enumerate(((240, 130, 120), (120, 180, 240), (250, 214, 90), (140, 200, 130))):
+            self.rr(796 + i * 64, 724 - i % 2 * 20, 846 + i * 64, 800, 8, c, shade(c, 0.65), 4)
+            self.rr(804 + i * 64, 706 - i % 2 * 20, 838 + i * 64, 728 - i % 2 * 20, 4, (255, 255, 255), (170, 180, 190), 3)
+        self.d.rectangle(self.B(0, 1380, W, H), fill=(226, 232, 230))
+        for y in (1480, 1610, 1780):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=(200, 210, 210), width=int(4 * K))
+        for x in range(-300, W + 400, 200):
+            self.d.line([((x * 0.6 + 216) * K, 1380 * K), (x * K, H * K)], fill=(200, 210, 210), width=int(4 * K))
+        for x in (560, 960):
+            self.rr(x, 1340, x + 34, 1660, 8, (150, 160, 172), (100, 110, 122), 4)
+        self.rr(500, 1290, 1060, 1350, 20, (236, 242, 246), (130, 142, 156), 6)  # steel table
+
+    def bg_park(self):             # small square: path, bench, lamp, dog sign and trash can
+        hz = 1040
+        self.sky(hz)
+        for i, (x, h) in enumerate(((-20, 420), (150, 300), (330, 380), (720, 340), (900, 460))):
+            c = [(226, 190, 170), (190, 204, 226), (236, 214, 160)][i % 3]
+            self.d.rectangle(self.B(x, hz - h, x + 160, hz + 20), fill=c)
+            for wy in range(hz - h + 30, hz - 30, 64):
+                for wx in (x + 24, x + 92):
+                    self.rr(wx, wy, wx + 40, wy + 36, 4, shade(c, 0.75))
+        self.lawn(hz)
+        self.tree(170, 1180, 1.05)
+        self.tree(930, 1150, 0.85)
+        self.poly([(380, hz + 30), (560, hz + 30), (1000, H), (60, H)], (232, 212, 176), (206, 180, 140), 6)
+        self.rr(690, 1180, 1010, 1210, 8, (176, 116, 70), (120, 76, 44), 4)      # bench
+        self.rr(690, 1100, 1010, 1130, 8, (176, 116, 70), (120, 76, 44), 4)
+        self.rr(690, 1050, 1010, 1080, 8, (176, 116, 70), (120, 76, 44), 4)
+        for x in (720, 966):
+            self.rr(x, 1040, x + 16, 1290, 4, (70, 76, 90))
+        self.rr(40, 1230, 170, 1420, 14, (70, 140, 200), (40, 90, 140), 6)       # trash can
+        self.rr(26, 1206, 184, 1242, 12, (50, 110, 166), (40, 90, 140), 5)
+        self.rr(560, 560, 578, 1120, 6, (70, 76, 90))                            # lamp post
+        self.ell(526, 480, 612, 572, (255, 240, 180), (70, 76, 90), 6)
+
+    def bg_trashtruck(self):       # street with the back of a garbage truck
+        self.bg_street()
+        g = (52, 140, 96)
+        self.rr(380, 620, 1040, 1420, 40, g, shade(g, 0.6), 8)
+        self.rr(440, 690, 980, 860, 20, shade(g, 1.15), shade(g, 0.7), 5)
+        for k in range(6):
+            self.poly([(440 + k * 92, 890), (486 + k * 92, 890), (466 + k * 92, 930), (420 + k * 92, 930)], (250, 210, 70))
+        self.rr(440, 950, 980, 1330, 20, (40, 44, 52), (24, 26, 32), 8)          # hopper
+        for i in range(13):
+            x, y = 470 + (i % 5) * 96 + (i // 5) * 30, 1290 - (i // 5) * 78
+            c = (110, 200, 120) if i in (3, 8) else shade((84, 88, 108), 0.9 + 0.08 * (i % 4))
+            self.ell(x, y - 84, x + 112, y + 24, c, shade(c, 0.6), 4)
+        for x in (400, 990):
+            self.ell(x, 1346, x + 34, 1380, (236, 70, 60), (150, 30, 30), 4)
+        for x in (440, 840):
+            self.rr(x, 1400, x + 140, 1520, 20, (36, 36, 42), (20, 20, 24), 5)
+        self.rr(370, 1380, 1050, 1420, 10, (90, 96, 108), (50, 54, 64), 5)
+
+    def bg_wedding(self):          # garden wedding: flower arch, aisle, chairs, string lights
+        hz = 1060
+        self.sky(hz)
+        self.hills(hz)
+        self.lawn(hz + 60)
+        self.tree(40, 1160, 1.0)
+        self.tree(1050, 1160, 1.0)
+        self.poly([(430, hz + 110), (650, hz + 110), (860, H), (220, H)], (252, 244, 236), (224, 206, 196), 5)
+        self.d.arc(self.B(290, 430, 790, 1130), 180, 360, fill=(250, 248, 240), width=int(30 * K))
+        for x in (290, 760):
+            self.rr(x, 770, x + 30, 1200, 6, (250, 248, 240), (206, 200, 188), 4)
+        cols = [(240, 130, 150), (255, 255, 255), (250, 200, 110), (220, 90, 120)]
+        for k in range(46):
+            a = math.pi + (k % 23) * math.pi / 22
+            x, y = 540 + math.cos(a) * 236 + self.rnd.uniform(-18, 18), 780 + math.sin(a) * 336 + self.rnd.uniform(-18, 18)
+            self.ell(x - 30, y - 22, x + 30, y + 22, (90, 160, 90))
+            self.ell(x - 20, y - 20, x + 20, y + 20, cols[k % 4], shade(cols[k % 4], 0.75), 3)
+        for k in range(15):
+            x = k * 78
+            y = 250 + math.sin(k / 14 * math.pi) * 110
+            self.ell(x - 15, y - 15, x + 15, y + 15, (255, 226, 130), (200, 160, 70), 3)
+        for r in range(3):
+            for sx in (-1, 1):
+                cx, cy, q = 540 + sx * (330 + r * 70), 1330 + r * 170, 1 + r * 0.2
+                self.rr(cx - 50 * q, cy - 150 * q, cx + 50 * q, cy, 10, (255, 255, 255), (190, 180, 170), 5)
+                self.rr(cx - 56 * q, cy - 20 * q, cx + 56 * q, cy + 6 * q, 6, (236, 226, 214), (190, 180, 170), 4)
+
+
 _bg_cache = {}
 
 
@@ -2023,7 +2332,7 @@ def fx_hearts_or_stars(d, x, y, et, z, kind="stars"):
 
 
 # ---------------------------------------------------------------- scene frame
-OUTDOOR = {"fence", "yard", "street", "sprinklers", "frontdoor"}
+OUTDOOR = {"fence", "yard", "street", "sprinklers", "frontdoor", "park", "trashtruck", "wedding"}
 
 
 def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
@@ -2095,6 +2404,10 @@ def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
                 gx += math.sin(t * 50) * 8
             if p["type"] == "cat":   # keep captions off its face
                 faces.append((gy - 240 * p.get("s", 1) * z, gy - 95 * p.get("s", 1) * z))
+            if p["type"] == "dog":
+                faces.append((gy - 450 * p.get("s", 1) * z, gy - 225 * p.get("s", 1) * z))
+            if p.get("tag"):             # [name, role]: same tag the characters get
+                tags.append((p["tag"][0], p["tag"][1], gx, gy - p.get("tag_h", 490) * p.get("s", 1) * z))
             ox, oy = int(gx - anc[0]), int(gy - anc[1])
             if ox < W and oy < H and ox + layer.width > 0 and oy + layer.height > 0:
                 frame.alpha_composite(layer, (max(0, ox), max(0, oy)), (max(0, -ox), max(0, -oy)))
@@ -2396,6 +2709,15 @@ def sfx(kind, rng):
         tt = np.arange(n) / SR
         f = 120 * np.exp(-tt * 6) + 40
         return (np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.2 * rng.standard_normal(n)) * _env(n, 0.002, 0.18)
+    if kind == "bark":
+        n = int(0.42 * SR)
+        out = np.zeros(n)
+        for st in (0, int(0.2 * SR)):
+            m = int(0.15 * SR)
+            tt = np.arange(m) / SR
+            ph = 2 * np.pi * np.cumsum(620 * np.exp(-tt * 7) + 180) / SR
+            out[st:st + m] += (np.sin(ph) + 0.6 * np.sin(2 * ph) + 0.35 * np.sin(3 * ph) + 0.25 * rng.standard_normal(m)) * _env(m, 0.006, 0.045)
+        return out * 0.9
     if kind == "ding":
         n = int(0.8 * SR)
         tt = np.arange(n) / SR
@@ -2592,10 +2914,10 @@ def render(series_dir, part_no, fps, preview, workers, platform=None):
     for i in range(workers):
         f0, f1 = i * chunk, min(nframes, (i + 1) * chunk)
         if f0 < f1:
-            jobs.append((str(series_dir), part_no, fps, f0, f1, timeline, str(env_path), str(workdir / f"seg{tag}{i}.mp4")))
+            jobs.append((str(series_dir), part_no, fps, f0, f1, timeline, str(env_path), str(workdir / f"seg{part_no}{tag}_{i}.mp4")))
     with Pool(len(jobs)) as pool:
         segs = pool.map(render_range, jobs)
-    lst = workdir / f"segs{tag}.txt"
+    lst = workdir / f"segs{part_no}{tag}.txt"
     lst.write_text("".join(f"file '{pathlib.Path(s).name}'\n" for s in segs), encoding="utf-8")
     out = workdir / f"part{part_no}_v2{tag}{'_preview' if preview else ''}.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio),
