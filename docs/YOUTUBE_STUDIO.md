@@ -20,9 +20,11 @@ pip install tzdata
    - **Público:** "Não, não é conteúdo para crianças";
    - **Conteúdo alterado ou sintético:** "Não" (decisão do dono do canal);
    - **Visibilidade → Programar**, com a data e a hora de Brasília que a lista mostra;
-   - depois que o Studio confirmar o agendamento, rodar o comando `marcar` que aparece na lista.
+   - depois que o Studio confirmar o agendamento, rodar o comando `marcar` que aparece na lista:
+     ele registra o agendamento **e apaga o vídeo do computador** (o YouTube já ficou com a cópia).
 5. `git add automacao/postagem/fila.json`, depois `git commit -m "YouTube agendado no Studio"` e `git pull --rebase`, e por fim `git push`.
-6. Apagar os arquivos de `youtube_upload/` que já foram agendados.
+6. `python automacao/postagem/youtube_manual.py limpar`: apaga qualquer vídeo que tenha sobrado de um vídeo já agendado.
+   Só baixe o lote do dia. Não guarde vídeos no PC: eles continuam no GitHub (branch `midia`) enquanto não são publicados.
 
 ## Regras
 - Só agendar. Nunca curtir, comentar, responder nem mexer em outras configurações do canal.

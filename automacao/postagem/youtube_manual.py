@@ -6,7 +6,8 @@ A nuvem continua produzindo os vídeos em inglês e deixando-os no branch `midia
   python automacao/postagem/youtube_manual.py lista [N]    # próximos N vídeos a agendar (padrão 7)
   python automacao/postagem/youtube_manual.py baixar [N]   # baixa esses vídeos em youtube_upload/
   python automacao/postagem/youtube_manual.py marcar <serie> <parte> <due_at>
-        # registra em fila.json que a parte foi agendada no Studio (due_at exatamente como a lista mostra)
+        # registra em fila.json que a parte foi agendada no Studio e APAGA o vídeo baixado (libera espaço)
+  python automacao/postagem/youtube_manual.py limpar       # apaga de youtube_upload/ tudo que já foi agendado
 
 Depois de marcar: git add automacao/postagem/fila.json && git commit && git push.
 No Windows, o fuso precisa do pacote tzdata (pip install tzdata).
@@ -84,6 +85,29 @@ def marcar(serie, parte, due_at):
                           "manual": True, "video": hospedagem.url(serie, parte)})
     agendar.salvar_fila(fila)
     print(f"✓ marcado: youtube {serie} parte {parte} em {due_at}")
+    apagar(PASTA / hospedagem.nome(serie, parte))
+
+
+def apagar(f):
+    if f.exists():
+        mb = f.stat().st_size / 1e6
+        f.unlink()
+        print(f"🗑 apagado do computador: {f.name} ({mb:.0f} MB)")
+
+
+def limpar():
+    """Apaga os vídeos já agendados (marcados em fila.json) e restos de download incompleto."""
+    if not PASTA.exists():
+        print("youtube_upload/ não existe: nada a limpar")
+        return
+    feitos = {hospedagem.nome(p["serie"], p["parte"]) for p in agendar.carregar_fila()["posts"]
+              if p["plataforma"] == "youtube"}
+    n = 0
+    for f in PASTA.iterdir():
+        if f.is_file() and (f.name in feitos or f.stat().st_size < 100_000):
+            apagar(f)
+            n += 1
+    print(f"limpeza: {n} arquivo(s) apagado(s); ficaram {sum(1 for f in PASTA.iterdir() if f.is_file())}")
 
 
 if __name__ == "__main__":
@@ -92,6 +116,8 @@ if __name__ == "__main__":
         lista(int(sys.argv[2]) if len(sys.argv) > 2 else 7)
     elif cmd == "baixar":
         baixar(int(sys.argv[2]) if len(sys.argv) > 2 else 7)
+    elif cmd == "limpar":
+        limpar()
     elif cmd == "marcar" and len(sys.argv) == 5:
         marcar(*sys.argv[2:5])
     else:
