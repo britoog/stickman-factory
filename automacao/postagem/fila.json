@@ -423,6 +423,15 @@
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cancelar-academia-parte3.mp4"
   },
   {
+   "serie": "cachorro-tres-dias",
+   "parte": 1,
+   "plataforma": "tiktok",
+   "due_at": "2027-01-02T22:30:00Z",
+   "buffer_id": "6b375aec85d68a419c14bd57",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cachorro-tres-dias-parte1-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
    "serie": "uma-parede",
    "parte": 3,
    "plataforma": "instagram",
@@ -446,6 +455,48 @@
    "due_at": "2027-01-03T17:00:00Z",
    "buffer_id": "6b336ce8f01cea63a0e6a5e6",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/moving-day-en-parte3.mp4"
+  },
+  {
+   "serie": "cachorro-tres-dias",
+   "parte": 1,
+   "plataforma": "instagram",
+   "due_at": "2027-01-03T22:00:00Z",
+   "buffer_id": "6b375aeb7dc5efb27319feea",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cachorro-tres-dias-parte1.mp4"
+  },
+  {
+   "serie": "cachorro-tres-dias",
+   "parte": 2,
+   "plataforma": "tiktok",
+   "due_at": "2027-01-03T22:30:00Z",
+   "buffer_id": "6b375aed57624d7ef79e7f58",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cachorro-tres-dias-parte2-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
+   "serie": "cachorro-tres-dias",
+   "parte": 2,
+   "plataforma": "instagram",
+   "due_at": "2027-01-04T22:00:00Z",
+   "buffer_id": "6b375aec7dc5efb27319ff84",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cachorro-tres-dias-parte2.mp4"
+  },
+  {
+   "serie": "cachorro-tres-dias",
+   "parte": 3,
+   "plataforma": "tiktok",
+   "due_at": "2027-01-04T22:30:00Z",
+   "buffer_id": "6b375aefbb0f54f22d4e7c0f",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cachorro-tres-dias-parte3-tiktok.mp4",
+   "variante": "tiktok"
+  },
+  {
+   "serie": "cachorro-tres-dias",
+   "parte": 3,
+   "plataforma": "instagram",
+   "due_at": "2027-01-05T22:00:00Z",
+   "buffer_id": "6b375aee1ce30ac4b7e7118b",
+   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/cachorro-tres-dias-parte3.mp4"
   }
  ]
 }
