@@ -191,6 +191,33 @@ def enviar(plano):
         print(f"✓ {plat:<9} {item['due_at']}  {item['serie']} parte {item['parte']}")
 
 
+def reciclar_erros(dias=14, agora=None):
+    """Posts que o Buffer não conseguiu publicar (status error, ex.: limite diário do YouTube) voltam
+    a ficar pendentes: saem de fila.json e o próximo planejamento agenda de novo."""
+    import buffer
+    agora = agora or dt.datetime.now(UTC)
+    fila = carregar_fila()
+    manter, voltam = [], []
+    for p in fila["posts"]:
+        due = dt.datetime.fromisoformat(p["due_at"].replace("Z", "+00:00"))
+        if agora - dt.timedelta(days=dias) < due < agora and p.get("buffer_id"):
+            try:
+                r = buffer.gql("query($id:PostId!){post(input:{id:$id}){status error{message}}}",
+                               {"id": p["buffer_id"]})["post"]
+            except Exception:
+                r = None
+            if r and r.get("status") == "error":
+                voltam.append((p, (r.get("error") or {}).get("message", "")))
+                continue
+        manter.append(p)
+    if voltam:
+        fila["posts"] = manter
+        salvar_fila(fila)
+    for p, msg in voltam:
+        print(f"↺ {p['plataforma']:<9} {p['serie']} parte {p['parte']}: não publicado ({msg[:90]}); volta pra fila")
+    return voltam
+
+
 def mostrar(plano, titulo):
     print(titulo)
     for p in plano:
@@ -206,7 +233,10 @@ if __name__ == "__main__":
         print(sorted(hospedar(planejar())))
     elif "--status" in sys.argv:
         mostrar(carregar_fila()["posts"], "Fila salva:")
+    elif "--reciclar" in sys.argv:  # só devolve pra fila o que falhou no Buffer
+        reciclar_erros()
     elif "--enviar" in sys.argv:
+        reciclar_erros()
         enviar(planejar())
     else:
         mostrar(planejar(), "Simulação (nada foi enviado):")

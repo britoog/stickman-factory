@@ -248,14 +248,6 @@
    "variante": "tiktok"
   },
   {
-   "serie": "beach-house-en",
-   "parte": 1,
-   "plataforma": "youtube",
-   "due_at": "2026-12-29T17:00:00Z",
-   "buffer_id": "6b336c0513c76ae0622e3ea8",
-   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/beach-house-en-parte1.mp4"
-  },
-  {
    "serie": "casa-de-praia",
    "parte": 2,
    "plataforma": "instagram",
@@ -279,14 +271,6 @@
    "buffer_id": "6b336ca5f01cea63a0e68ddb",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/mudanca-elevador-parte2-tiktok.mp4",
    "variante": "tiktok"
-  },
-  {
-   "serie": "beach-house-en",
-   "parte": 2,
-   "plataforma": "youtube",
-   "due_at": "2026-12-30T17:00:00Z",
-   "buffer_id": "6b336c065a6ad1030a3236bb",
-   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/beach-house-en-parte2.mp4"
   },
   {
    "serie": "casa-de-praia",
@@ -323,14 +307,6 @@
    "variante": "tiktok"
   },
   {
-   "serie": "beach-house-en",
-   "parte": 3,
-   "plataforma": "youtube",
-   "due_at": "2026-12-31T17:00:00Z",
-   "buffer_id": "6b336c07f01cea63a0e644f1",
-   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/beach-house-en-parte3.mp4"
-  },
-  {
    "serie": "cancelar-academia",
    "parte": 1,
    "plataforma": "instagram",
@@ -363,14 +339,6 @@
    "buffer_id": "6b3607ee2d966fc1e30ee50a",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/uma-parede-parte1-tiktok.mp4",
    "variante": "tiktok"
-  },
-  {
-   "serie": "moving-day-en",
-   "parte": 1,
-   "plataforma": "youtube",
-   "due_at": "2027-01-01T17:00:00Z",
-   "buffer_id": "6b336ce62e0f5d2fa0674d02",
-   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/moving-day-en-parte1.mp4"
   },
   {
    "serie": "cancelar-academia",
@@ -407,14 +375,6 @@
    "variante": "tiktok"
   },
   {
-   "serie": "moving-day-en",
-   "parte": 2,
-   "plataforma": "youtube",
-   "due_at": "2027-01-02T17:00:00Z",
-   "buffer_id": "6b336ce72e0f5d2fa0674d0b",
-   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/moving-day-en-parte2.mp4"
-  },
-  {
    "serie": "cancelar-academia",
    "parte": 3,
    "plataforma": "instagram",
@@ -447,14 +407,6 @@
    "buffer_id": "6b3607f1bb0f54f22dbce18b",
    "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/uma-parede-parte3-tiktok.mp4",
    "variante": "tiktok"
-  },
-  {
-   "serie": "moving-day-en",
-   "parte": 3,
-   "plataforma": "youtube",
-   "due_at": "2027-01-03T17:00:00Z",
-   "buffer_id": "6b336ce8f01cea63a0e6a5e6",
-   "video": "https://raw.githubusercontent.com/britoog/stickman-factory/midia/moving-day-en-parte3.mp4"
   },
   {
    "serie": "cachorro-tres-dias",
