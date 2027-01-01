@@ -45,5 +45,7 @@ dobro. No PC, renderize e teste; quem agenda é a nuvem.
 ## Tarefas de navegador (Claude no Chrome)
 - **ManyChat (plano Free):** para cada Reel novo, abrir a automação "Link da central (QUERO/RECEITA)",
   "+ Novo Gatilho", escolher o Reel, palavras QUERO e RECEITA, salvar. Não iniciar teste nem assinatura.
+- **YouTube Studio (todo dia):** o plano Free do Buffer não publica mais no YouTube, então o PC agenda.
+  Passo a passo em `docs/YOUTUBE_STUDIO.md`.
 - **PerfectPay:** produto novo em "configuração" → abrir pela busca (código em
   `produtos/<slug>/perfectpay.json`) e clicar em enviar para análise.

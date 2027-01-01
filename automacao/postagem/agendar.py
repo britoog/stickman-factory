@@ -167,6 +167,8 @@ def enviar(plano):
         if item["plataforma"] in fora:
             continue
         plat, c = item["plataforma"], CFG["canais"][item["plataforma"]]
+        if c.get("manual"):
+            continue  # agendado à mão (youtube_manual.py); o vídeo fica no branch midia esperando
         if not c["channel_id"]:
             print(f"! {plat}: channel_id vazio em config.json (rode `python3 buffer.py canais`)")
             continue

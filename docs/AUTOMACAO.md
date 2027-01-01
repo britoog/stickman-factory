@@ -74,7 +74,12 @@ SERIES=series/<slug> PART=1 python3 tools/sheet.py
   (alterne: história nova PT e EN entram juntas).
 - Rode `python3 automacao/postagem/agendar.py --enviar`. Ele:
   1. publica no branch `midia` todo vídeo ainda não postado (e tira os antigos);
-  2. agenda no Buffer o que couber (limite de 10 por canal, 2 horários por dia — no YouTube só 1 post por dia, contado em UTC e no fuso do canal, limite do Buffer —, partes em dias seguidos);
+  2. agenda no Buffer o que couber no Instagram e no TikTok (limite de 10 por canal, 2 horários por dia, partes em dias seguidos);
+     **o YouTube é `"manual"` em config.json**: o plano Free do Buffer não publica mais no YouTube, então a rotina
+     só renderiza e deixa os vídeos EN no branch `midia`; a sessão do PC agenda no YouTube Studio
+     (`docs/YOUTUBE_STUDIO.md`). Não tente o YouTube pelo Buffer nem troque o plano. No resumo, diga quantos
+     vídeos EN estão esperando (`python3 automacao/postagem/youtube_manual.py lista 30`);
+     antes de agendar, o `--enviar` devolve pra fila os posts que o Buffer não conseguiu publicar;
   3. grava o que foi agendado em `automacao/postagem/fila.json`.
 - Se a chamada ao Buffer falhar com erro de campo/tipo, rode `python3 automacao/postagem/buffer.py schema`
   (e `schema <NomeDoTipo>`) e ajuste `montar_input` em `buffer.py` ao formato real. Se o erro for de

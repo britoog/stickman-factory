@@ -34,7 +34,9 @@
       "categoria_id": "23",
       "privacidade": "public",
       "selo_ia": false,
-      "max_por_dia": 1
+      "max_por_dia": 1,
+      "manual": true,
+      "_manual": "O plano Free do Buffer não publica no YouTube (desde 12/2026): a sessão do PC agenda no YouTube Studio com youtube_manual.py."
     }
   },
   "ordem_series": [
