@@ -1,0 +1,2957 @@
+{
+ "title": "Era só um barulhinho",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.08,
+ "pspeed": 1.08,
+ "product": {
+  "name": "Que Barulho É Esse? O guia do carro pra quem não entende de carro",
+  "keyword": "QUERO",
+  "dir": "produtos/que-barulho-e-esse"
+ },
+ "characters": {
+  "me": {
+   "name": "MURILO",
+   "role": "aumenta o rádio",
+   "shirt": "#5c6bc0",
+   "stripe": "#ffffff",
+   "hair": "spiky",
+   "hair_color": "#b5502a",
+   "skin": "#ffdbac",
+   "pants": "#6d5a48"
+  },
+  "arlindo": {
+   "name": "SEU ARLINDO",
+   "role": "ouvido de trem",
+   "shirt": "#a63a34",
+   "belt": "#e8cfa0",
+   "hair": "short",
+   "hair_color": "#ececec",
+   "beard": "#dcdcdc",
+   "skin": "#c98a5b",
+   "pants": "#44505e",
+   "voice": "pm_santa"
+  },
+  "pacheco": {
+   "name": "PACHECO",
+   "role": "melhor amigo",
+   "shirt": "#aed581",
+   "stripe": "#ffffff",
+   "hair": "cap",
+   "cap": "#7e57c2",
+   "beard": "#2b1d16",
+   "skin": "#e0a878",
+   "pants": "#37474f",
+   "voice": "pm_alex",
+   "pvoice": "cadu"
+  },
+  "solange": {
+   "name": "SOLANGE",
+   "role": "a mecânica",
+   "shirt": "#37474f",
+   "stripe": "#ffca28",
+   "hair": "bun",
+   "hair_color": "#a8321f",
+   "skin": "#8d5a36",
+   "pants": "#37474f",
+   "voice": "pf_dora"
+  },
+  "tenente": {
+   "name": "TENENTE PAES",
+   "role": "zero paciência",
+   "shirt": "#4b5d3a",
+   "belt": "#1c1c1c",
+   "hair": "cap",
+   "cap": "#2f3b24",
+   "glasses": "sun",
+   "skin": "#a86b3c",
+   "pants": "#2f3b24",
+   "voice": "pm_alex",
+   "pvoice": "cadu"
+  },
+  "gui": {
+   "name": "GUI",
+   "role": "fazendo 8 anos",
+   "build": "kid",
+   "shirt": "#ff8a65",
+   "stripe": "#00695c",
+   "hair": "bowl",
+   "hair_color": "#3b2314",
+   "skin": "#f1c27d",
+   "pants": "#1e88e5",
+   "voice": "pf_dora"
+  },
+  "taina": {
+   "name": "TAINÁ",
+   "role": "a esposa",
+   "shirt": "#00acc1",
+   "stripe": "#fff59d",
+   "hair": "long",
+   "hair_color": "#5a3018",
+   "glasses": "round",
+   "skin": "#c98a5b",
+   "pants": "#4a4a68"
+  },
+  "m1": {
+   "shirt": "#ffb74d",
+   "belt": "#5d4037",
+   "hair": "none",
+   "beard": "#5b3a22",
+   "skin": "#e0a878",
+   "pants": "#3e4a5a",
+   "voice": "pm_alex",
+   "pvoice": "cadu"
+  },
+  "m2": {
+   "shirt": "#90caf9",
+   "stripe": "#c62828",
+   "hair": "short",
+   "hair_color": "#8a8f98",
+   "glasses": "round",
+   "skin": "#f0c8a0",
+   "pants": "#3e4a5a",
+   "voice": "pm_santa"
+  },
+  "v1": {
+   "shirt": "#ce93d8",
+   "belt": "#4e342e",
+   "hair": "bun",
+   "hair_color": "#d9a441",
+   "skin": "#f1c27d",
+   "pants": "#5d4037"
+  },
+  "v2": {
+   "shirt": "#80cbc4",
+   "stripe": "#d84315",
+   "hair": "none",
+   "beard": "#9e9e9e",
+   "glasses": "round",
+   "skin": "#6f4528",
+   "pants": "#37474f"
+  },
+  "bird": {
+   "voice": "pf_dora"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "Faltam quatro minutos pras três. E tem um barulho nesse carro.",
+     "bg": "closedstreet",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.66,
+       "y": 0.87,
+       "s": 0.8
+      }
+     ],
+     "card": {
+      "title": "4 MINUTOS",
+      "sub": "...pra achar um barulho"
+     }
+    },
+    {
+     "text": "Se ninguém achar, eu perco trinta mil reais. E o almoço de domingo. Pra sempre.",
+     "bg": "closedstreet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "- R$ 30 MIL",
+       "word": "trinta",
+       "color": "#ff5a5a",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Seis meses antes, era só um barulhinho.",
+     "bg": "carin",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6 MESES ANTES",
+       "word": "Seis",
+       "color": "#ffd23f",
+       "size": 100,
+       "y": 400
+      }
+     ]
+    },
+    {
+     "text": "Tic. Tic. Tic.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.66,
+       0.66
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIC TIC TIC",
+       "word": "Tic.",
+       "color": "#5ee0ff",
+       "size": 130,
+       "sfx": "tick",
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Aí eu fiz o que todo adulto responsável faz. Aumentei o rádio.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "VOLUME 9",
+       "word": "rádio",
+       "color": "#7CFC8A",
+       "size": 130,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Funcionou por seis meses. Conserto grátis.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.56,
+       0.54
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 10
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "grátis"
+      }
+     ]
+    },
+    {
+     "text": "Até o meu sogro resolver comprar o carro.",
+     "bg": "street",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.04,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.52,
+       "y": 0.83,
+       "s": 0.85
+      }
+     ]
+    },
+    {
+     "text": "Trinta mil, à vista. Sábado às três, eu dou uma volta nele.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "arlindo",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SÁBADO, 15H",
+       "word": "Sábado",
+       "color": "#ffd23f",
+       "size": 110,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Um detalhe. O seu Arlindo consertou trem por quarenta anos. De ouvido.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "punch": [
+      {
+       "word": "ouvido",
+       "z": 0.14
+      }
+     ]
+    },
+    {
+     "text": "Ele escuta uma geladeira e diz o ano.",
+     "bg": "kitchen",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Eu tinha dois dias. O primeiro mecânico nem piscou.",
+     "bg": "workshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "m1",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "wrench"
+      },
+      {
+       "id": "me",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Suspensão. Mil e oitocentos.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "m1",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "wrench"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "m1",
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 1.800",
+       "word": "Mil",
+       "color": "#ff5a5a",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "O segundo nem abriu o capô.",
+     "bg": "workshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "m2",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "É o motor. Quatro mil. E os meus sentimentos.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "m2",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "m2",
+     "fx": [
+      {
+       "type": "label",
+       "text": "R$ 4.000",
+       "word": "Quatro",
+       "color": "#ff5a5a",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "Aí me indicaram a Solange. Ela não disse nada. Entrou no carro, e fechou os olhos.",
+     "bg": "carin",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.3,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ]
+    },
+    {
+     "text": "Desliga o motor.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.38,
+       0.38
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.36,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "solange",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ]
+    },
+    {
+     "text": "Eu desliguei.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.66,
+       0.66
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ]
+    },
+    {
+     "text": "Tic. Tic. Tic.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.3,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ],
+     "shake": [
+      {
+       "word": "Tic."
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIC TIC TIC",
+       "word": "Tic.",
+       "color": "#ff5a5a",
+       "size": 150,
+       "sfx": "tick",
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Moço. Esse barulho não é do carro.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.38,
+       0.38
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.36,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "solange",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ]
+    },
+    {
+     "text": "Então era de quê? Descubra amanhã, na parte dois.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.66,
+       0.66
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 2 →",
+       "word": "dois",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "O seu carro também faz um barulhinho? Comenta quero, que o guia vai no seu direct.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "wrench"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "solange",
+     "tiktok_text": "Me segue pra ouvir a parte dois. E desliga o rádio um minutinho, só pra conferir.",
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "Esse robô da polícia veio abrir o meu porta-malas.",
+     "bg": "closedstreet",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.66,
+       0.64
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.64,
+       "y": 0.84,
+       "s": 0.85
+      },
+      {
+       "type": "robot",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0
+      }
+     ],
+     "card": {
+      "title": "CHAMARAM\nUM ROBÔ",
+      "sub": "...por causa de um barulhinho"
+     }
+    },
+    {
+     "text": "E o meu sogro tá assistindo. Sem piscar.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      },
+      {
+       "id": "me",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Duas horas antes, a Solange tinha desmontado o carro inteiro.",
+     "bg": "workshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "wrench"
+      },
+      {
+       "id": "me",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "2 HORAS ANTES",
+       "word": "Duas",
+       "color": "#ffd23f",
+       "size": 100,
+       "y": 400
+      }
+     ]
+    },
+    {
+     "text": "Achei nove canetas, um garfo, e uma multa de dois mil e dezenove.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "solange"
+    },
+    {
+     "text": "O barulho, não. Então eu liguei pro Pacheco, o meu melhor amigo.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me"
+    },
+    {
+     "text": "Tic? Que tic? Eu não conheço nenhum tic.",
+     "bg": "den",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "pacheco"
+    },
+    {
+     "text": "Guarda essa cara. A gente volta nela.",
+     "bg": "den",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.6,
+       1.68
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.54,
+       0.52
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.35,
+     "speaker": "narr"
+    },
+    {
+     "text": "Quinze pras três. Parei na frente da casa do meu sogro, e desliguei o carro.",
+     "bg": "street",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.62,
+       "y": 0.84,
+       "s": 0.85
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "14:45",
+       "word": "Quinze",
+       "color": "#ffd23f",
+       "size": 140,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Um menino parou do lado. Encostou a orelha na lataria.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "gui",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "enter": "left"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.66,
+       "y": 0.84,
+       "s": 0.85
+      }
+     ]
+    },
+    {
+     "text": "Tio. O seu carro tá contando.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "gui",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "gui",
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIC TIC TIC",
+       "word": "carro",
+       "color": "#5ee0ff",
+       "size": 130,
+       "sfx": "tick",
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Em cinco minutos, tinha fita na rua. Em dez, não tinha mais rua.",
+     "bg": "closedstreet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.66,
+       "y": 0.86,
+       "s": 0.8
+      }
+     ]
+    },
+    {
+     "text": "Tiraram quarenta pessoas de casa. E um aniversário inteiro, com bolo e tudo.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.03,
+       1.11
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.18,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "gui",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      },
+      {
+       "id": "v2",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "cake",
+       "x": 0.5,
+       "y": 0.955,
+       "s": 0.8
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "40 PESSOAS",
+       "word": "quarenta",
+       "color": "#ff5a5a",
+       "size": 120,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "De quem é o veículo?",
+     "bg": "closedstreet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "tenente",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "tenente"
+    },
+    {
+     "text": "Quarenta pessoas apontaram pra mim. O aniversariante apontou com as duas mãos.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.03,
+       1.11
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.16,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      },
+      {
+       "id": "gui",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      },
+      {
+       "id": "me",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Aí o meu sogro levantou a mão. Ele tava de olho fechado. Ouvindo.",
+     "bg": "closedstreet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIC TIC TIC",
+       "word": "Ouvindo",
+       "color": "#5ee0ff",
+       "size": 130,
+       "sfx": "tick",
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Esse tic aí... eu conheço.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.55,
+       1.63
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "arlindo"
+    },
+    {
+     "text": "Três horas em ponto. O robô abriu a tampa. A rua inteira se abaixou.",
+     "bg": "closedstreet",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.66,
+       0.64
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.64,
+       "y": 0.84,
+       "s": 0.85,
+       "open": true
+      },
+      {
+       "type": "robot",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "15:00",
+       "word": "Três",
+       "color": "#ff5a5a",
+       "size": 150,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "E lá de dentro, alguém gritou.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "tenente",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "narr"
+    },
+    {
+     "text": "Cuco!",
+     "bg": "trunk",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.5,
+       0.48
+      ]
+     },
+     "chars": [],
+     "pause": 2.0,
+     "speaker": "bird",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.38,
+       "y": 0.595,
+       "s": 0.95,
+       "out": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CUCO!",
+       "word": "Cuco!",
+       "color": "#ffd23f",
+       "size": 170,
+       "sfx": "cuckoo",
+       "y": 360
+      }
+     ]
+    },
+    {
+     "text": "É. Um relógio cuco. E eu sabia exatamente quem tinha feito aquilo. Parte três amanhã.",
+     "bg": "trunk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.95,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.34,
+       "y": 0.595,
+       "s": 0.9,
+       "out": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PARTE 3 →",
+       "word": "três",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Antes que chamem um robô pro seu: comenta quero, que o guia do carro vai no seu direct.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "tenente",
+       "x": 0.34,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "tenente",
+     "tiktok_text": "Me segue pra parte três. O robô também quer saber.",
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ],
+     "props": [
+      {
+       "type": "robot",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "Esse sou eu, pedindo desculpa pra um passarinho de madeira. Na frente de quarenta pessoas.",
+     "bg": "trunk",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.95,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.34,
+       "y": 0.595,
+       "s": 0.9,
+       "out": true
+      }
+     ],
+     "card": {
+      "title": "DESCULPA,\nPASSARINHO",
+      "sub": "...a culpa foi minha"
+     }
+    },
+    {
+     "text": "Porque esse relógio foi o meu sogro que fez. À mão. Presente de casamento.",
+     "bg": "den",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      },
+      {
+       "id": "me",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.53,
+       "y": 0.52,
+       "s": 0.9
+      }
+     ]
+    },
+    {
+     "text": "Oito meses de trabalho. E é a coisa mais feia que eu já vi na vida.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.75,
+       1.83
+      ],
+      "x": [
+       0.53,
+       0.53
+      ],
+      "y": [
+       0.43,
+       0.41
+      ]
+     },
+     "chars": [],
+     "pause": 0.35,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.53,
+       "y": 0.52,
+       "s": 0.9,
+       "out": true
+      }
+     ]
+    },
+    {
+     "text": "Canta de hora em hora. Às três da manhã também.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      },
+      {
+       "id": "taina",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.53,
+       "y": 0.52,
+       "s": 0.9,
+       "out": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CUCO!",
+       "word": "Três",
+       "color": "#ffd23f",
+       "size": 100,
+       "y": 265,
+       "sfx": "cuckoo"
+      }
+     ]
+    },
+    {
+     "text": "Na terceira noite, eu chamei o Pacheco.",
+     "bg": "den",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night"
+    },
+    {
+     "text": "Some com isso. Mas com carinho.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "mood": "night"
+    },
+    {
+     "text": "Deixa comigo. Ninguém nunca vai achar.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "pacheco",
+     "mood": "night"
+    },
+    {
+     "text": "Só que o Pacheco tem preguiça. E tinha a chave do meu carro.",
+     "bg": "trunk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.78,
+       "y": 0.95,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.34,
+       "y": 0.595,
+       "s": 0.9
+      }
+     ]
+    },
+    {
+     "text": "Seis meses. O passarinho cantou mais de quatro mil vezes dentro do meu carro.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 10
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "+ DE 4.000 VEZES",
+       "word": "quatro",
+       "color": "#ff5a5a",
+       "size": 110,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Eu nunca ouvi. O rádio tava alto.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.66,
+       0.66
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 10
+      }
+     ]
+    },
+    {
+     "text": "Você me disse que ele tava no conserto.",
+     "bg": "closedstreet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "arlindo"
+    },
+    {
+     "text": "A rua inteira esperando. Até o robô olhou pra mim.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "robot",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "text": "Seu Arlindo... ele é feio. E eu tive vergonha de dizer.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "me"
+    },
+    {
+     "text": "Feio? Ele é horroroso. E esse é o segundo. O primeiro ficou lá em casa.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "arlindo",
+     "fx": [
+      {
+       "type": "label",
+       "text": "O PRIMEIRO?!",
+       "word": "primeiro",
+       "color": "#ffd23f",
+       "size": 110,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "A minha mulher falou que mandou pro conserto.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.56,
+       0.54
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "arlindo"
+    },
+    {
+     "text": "Espera. Por que o senhor quer trocar de carro?",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me"
+    },
+    {
+     "text": "Porque o meu tá fazendo um tic.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.55,
+       1.63
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "arlindo",
+     "fx": [
+      {
+       "type": "label",
+       "text": "TIC TIC TIC",
+       "word": "tic",
+       "color": "#5ee0ff",
+       "size": 130,
+       "sfx": "tick",
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "O robô abriu o segundo porta-malas.",
+     "bg": "closedstreet",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.66,
+       0.64
+      ]
+     },
+     "chars": [],
+     "pause": 1.3,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.64,
+       "y": 0.84,
+       "s": 0.85,
+       "open": true,
+       "color": "#7fb3a2"
+      },
+      {
+       "type": "robot",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0
+      },
+      {
+       "type": "clock",
+       "x": 0.44,
+       "y": 0.665,
+       "s": 0.42,
+       "out": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CUCO!",
+       "word": "segundo",
+       "color": "#ffd23f",
+       "size": 150,
+       "y": 410,
+       "sfx": "cuckoo"
+      }
+     ]
+    },
+    {
+     "text": "Mais alguém da família tem carro?",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "tenente",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "tenente"
+    },
+    {
+     "text": "Ninguém vendeu nada. Os dois carros tavam ótimos. E eu paguei outro bolo.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "gui",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "cake",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.9
+      }
+     ]
+    },
+    {
+     "text": "O relógio voltou pra parede. Hoje, às três da manhã, ele cantou. E a Tainá só olhou pra mim.",
+     "bg": "den",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "taina",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.53,
+       "y": 0.52,
+       "s": 0.9,
+       "out": true
+      }
+     ]
+    },
+    {
+     "text": "Aí eu fiz o que todo adulto responsável faz. Aumentei o rádio.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "remote"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "me",
+     "mood": "night",
+     "fx": [
+      {
+       "type": "label",
+       "text": "VOLUME 10",
+       "word": "rádio",
+       "color": "#7CFC8A",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Você, não. Comenta quero, que eu te mando o guia pra entender o barulho do seu carro.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "wrench"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "solange",
+     "tiktok_text": "Me segue, que a próxima história já tá no forno. E confere o seu porta-malas.",
+     "fx": [
+      {
+       "type": "cta",
+       "keyword": "QUERO",
+       "word": "comenta",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

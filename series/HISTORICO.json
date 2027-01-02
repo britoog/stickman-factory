@@ -293,6 +293,48 @@
    ],
    "produto": "manual-do-cachorro (QUERO)",
    "status": "agendada 01/01 (Instagram e TikTok); YouTube pendente: plano do Buffer"
+  },
+  {
+   "slug_pt": "barulhinho-no-carro",
+   "slug_en": "little-noise-en",
+   "titulo": "Era só um barulhinho",
+   "area": "carro/família (sogro)",
+   "cenario": "dentro do carro visto do para-brisa, oficina, porta-malas aberto, rua interditada com fita e viatura, sala de casa à noite",
+   "gancho": "relogio (parte 1), flash-forward (partes 2 e 3)",
+   "virada": "escala-absurda (parte 2) + aliado-trai (parte 3), fechando com o sogro tendo o mesmo problema",
+   "narrador": "eu (o Murilo, que aumenta o rádio)",
+   "ritmo": "um som repetido (tic) como personagem, falas curtas de muitos coadjuvantes, final circular",
+   "piadas": [
+    "aumentar o rádio = conserto grátis",
+    "sogro ferroviário escuta geladeira e diz o ano",
+    "'é o motor. E os meus sentimentos'",
+    "desliga o motor e o tic continua",
+    "nove canetas, um garfo e uma multa de 2019",
+    "'guarda essa cara'",
+    "'tio, o seu carro tá contando'",
+    "'em dez minutos, não tinha mais rua'",
+    "aniversariante aponta com as duas mãos",
+    "robô da polícia abre o porta-malas e sai um cuco",
+    "pedir desculpa pra um passarinho de madeira",
+    "amigo preguiçoso esconde o presente embaixo do meu estepe",
+    "4 mil cantadas que ninguém ouviu",
+    "presente feio 'no conserto', duas vezes",
+    "o sogro quer trocar de carro porque o dele faz tic",
+    "'mais alguém da família tem carro?'"
+   ],
+   "fala_final": "Aí eu fiz o que todo adulto responsável faz. Aumentei o rádio.",
+   "elenco": [
+    "Murilo / Miles: camisa índigo com listra branca, cabelo espetado ruivo",
+    "Seu Arlindo / Mr. Barlow: camisa vermelho-tijolo com cinto creme, cabelo e barba brancos",
+    "Pacheco / Doug: camisa verde-clara com listra branca, boné roxo, barba preta",
+    "Solange / Marge: macacão grafite com listra amarela, coque vermelho-escuro",
+    "Tenente Paes / Lt. Parks: farda verde-oliva, boné verde, óculos escuros",
+    "Gui / Ben: menino, camisa laranja com listra verde-escura, cabelo tigela castanho",
+    "Tainá / Tess: camisa ciano com listra amarela, cabelo longo castanho, óculos redondos",
+    "mecânicos sem nome: careca de barba e laranja; grisalho de óculos e azul-claro"
+   ],
+   "produto": "que-barulho-e-esse (QUERO)",
+   "status": "produzida 02/01"
   }
  ]
 }

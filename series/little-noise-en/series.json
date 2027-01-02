@@ -1,0 +1,2951 @@
+{
+ "title": "It Was Just A Little Noise",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "characters": {
+  "me": {
+   "name": "MILES",
+   "role": "turns up the radio",
+   "shirt": "#5c6bc0",
+   "stripe": "#ffffff",
+   "hair": "spiky",
+   "hair_color": "#b5502a",
+   "skin": "#ffdbac",
+   "pants": "#6d5a48"
+  },
+  "arlindo": {
+   "name": "MR. BARLOW",
+   "role": "hears everything",
+   "shirt": "#a63a34",
+   "belt": "#e8cfa0",
+   "hair": "short",
+   "hair_color": "#ececec",
+   "beard": "#dcdcdc",
+   "skin": "#c98a5b",
+   "pants": "#44505e",
+   "voice": "am_santa"
+  },
+  "pacheco": {
+   "name": "DOUG",
+   "role": "best friend",
+   "shirt": "#aed581",
+   "stripe": "#ffffff",
+   "hair": "cap",
+   "cap": "#7e57c2",
+   "beard": "#2b1d16",
+   "skin": "#e0a878",
+   "pants": "#37474f",
+   "voice": "am_puck"
+  },
+  "solange": {
+   "name": "MARGE",
+   "role": "the mechanic",
+   "shirt": "#37474f",
+   "stripe": "#ffca28",
+   "hair": "bun",
+   "hair_color": "#a8321f",
+   "skin": "#8d5a36",
+   "pants": "#37474f",
+   "voice": "bf_emma"
+  },
+  "tenente": {
+   "name": "LT. PARKS",
+   "role": "zero patience",
+   "shirt": "#4b5d3a",
+   "belt": "#1c1c1c",
+   "hair": "cap",
+   "cap": "#2f3b24",
+   "glasses": "sun",
+   "skin": "#a86b3c",
+   "pants": "#2f3b24",
+   "voice": "am_onyx"
+  },
+  "gui": {
+   "name": "BEN",
+   "role": "turning 8",
+   "build": "kid",
+   "shirt": "#ff8a65",
+   "stripe": "#00695c",
+   "hair": "bowl",
+   "hair_color": "#3b2314",
+   "skin": "#f1c27d",
+   "pants": "#1e88e5",
+   "voice": "af_heart"
+  },
+  "taina": {
+   "name": "TESS",
+   "role": "the wife",
+   "shirt": "#00acc1",
+   "stripe": "#fff59d",
+   "hair": "long",
+   "hair_color": "#5a3018",
+   "glasses": "round",
+   "skin": "#c98a5b",
+   "pants": "#4a4a68"
+  },
+  "m1": {
+   "shirt": "#ffb74d",
+   "belt": "#5d4037",
+   "hair": "none",
+   "beard": "#5b3a22",
+   "skin": "#e0a878",
+   "pants": "#3e4a5a",
+   "voice": "am_fenrir"
+  },
+  "m2": {
+   "shirt": "#90caf9",
+   "stripe": "#c62828",
+   "hair": "short",
+   "hair_color": "#8a8f98",
+   "glasses": "round",
+   "skin": "#f0c8a0",
+   "pants": "#3e4a5a",
+   "voice": "bm_george"
+  },
+  "v1": {
+   "shirt": "#ce93d8",
+   "belt": "#4e342e",
+   "hair": "bun",
+   "hair_color": "#d9a441",
+   "skin": "#f1c27d",
+   "pants": "#5d4037"
+  },
+  "v2": {
+   "shirt": "#80cbc4",
+   "stripe": "#d84315",
+   "hair": "none",
+   "beard": "#9e9e9e",
+   "glasses": "round",
+   "skin": "#6f4528",
+   "pants": "#37474f"
+  },
+  "bird": {
+   "voice": "am_puck"
+  }
+ },
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    {
+     "text": "It's four minutes to three. And there is a noise in this car.",
+     "bg": "closedstreet",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.66,
+       "y": 0.87,
+       "s": 0.8
+      }
+     ],
+     "card": {
+      "title": "4 MINUTES",
+      "sub": "...to find one little noise"
+     }
+    },
+    {
+     "text": "If nobody finds it, I lose six thousand dollars. And Sunday lunch. Forever.",
+     "bg": "closedstreet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "- $6,000",
+       "word": "six",
+       "color": "#ff5a5a",
+       "size": 130
+      }
+     ]
+    },
+    {
+     "text": "Six months earlier, it was just a little noise.",
+     "bg": "carin",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "6 MONTHS EARLIER",
+       "word": "Six",
+       "color": "#ffd23f",
+       "size": 100,
+       "y": 400
+      }
+     ]
+    },
+    {
+     "text": "Tick. Tick. Tick.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.66,
+       0.66
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 2
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TICK TICK",
+       "word": "Tick.",
+       "color": "#5ee0ff",
+       "size": 130,
+       "sfx": "tick",
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "So I did what any responsible adult would do. I turned up the radio.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 9
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "VOLUME 9",
+       "word": "radio",
+       "color": "#7CFC8A",
+       "size": 130,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "It worked for six months. Free repair.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.25,
+       1.33
+      ],
+      "x": [
+       0.62,
+       0.62
+      ],
+      "y": [
+       0.56,
+       0.54
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 10
+      }
+     ],
+     "fx": [
+      {
+       "type": "stars",
+       "on": "me",
+       "word": "Free"
+      }
+     ]
+    },
+    {
+     "text": "Until my father-in-law decided to buy the car.",
+     "bg": "street",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.04,
+       1.12
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.84,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.52,
+       "y": 0.83,
+       "s": 0.85
+      }
+     ]
+    },
+    {
+     "text": "Six thousand, cash. Saturday at three, I take it for a spin.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.32,
+       1.4
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "arlindo",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SATURDAY, 3 PM",
+       "word": "Saturday",
+       "color": "#ffd23f",
+       "size": 110,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "One detail. Mister Barlow fixed trains for forty years. By ear.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "punch": [
+      {
+       "word": "ear",
+       "z": 0.14
+      }
+     ]
+    },
+    {
+     "text": "He can listen to a fridge and tell you the year.",
+     "bg": "kitchen",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.2,
+       1.28
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "I had two days. The first mechanic didn't even blink.",
+     "bg": "workshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "m1",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "wrench"
+      },
+      {
+       "id": "me",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Suspension. Four hundred.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "m1",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "wrench"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "m1",
+     "fx": [
+      {
+       "type": "label",
+       "text": "$400",
+       "word": "Four",
+       "color": "#ff5a5a",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "The second one never opened the hood.",
+     "bg": "workshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "m2",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "It's the engine. Nine hundred. And I'm sorry for your loss.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "m2",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "m2",
+     "fx": [
+      {
+       "type": "label",
+       "text": "$900",
+       "word": "Nine",
+       "color": "#ff5a5a",
+       "size": 150
+      }
+     ]
+    },
+    {
+     "text": "Then somebody told me about Marge. She said nothing. She got in the car, and closed her eyes.",
+     "bg": "carin",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.3,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ]
+    },
+    {
+     "text": "Turn off the engine.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.38,
+       0.38
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.36,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "solange",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ]
+    },
+    {
+     "text": "I did.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.66,
+       0.66
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "normal",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ]
+    },
+    {
+     "text": "Tick. Tick. Tick.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.3,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ],
+     "shake": [
+      {
+       "word": "Tick."
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "TICK TICK",
+       "word": "Tick.",
+       "color": "#ff5a5a",
+       "size": 150,
+       "sfx": "tick",
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "Honey. That noise is not the car.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.38,
+       0.38
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.36,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "solange",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ]
+    },
+    {
+     "text": "So what was it? Find out tomorrow, in part two.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.66,
+       0.66
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "face",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 2 →",
+       "word": "two",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Subscribe. And maybe turn your radio down for a second.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "wrench"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "solange",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SUBSCRIBE",
+       "word": "Subscribe",
+       "color": "#ff5a5a",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "scenes": [
+    {
+     "text": "This police robot is here to open my trunk.",
+     "bg": "closedstreet",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.66,
+       0.64
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.64,
+       "y": 0.84,
+       "s": 0.85
+      },
+      {
+       "type": "robot",
+       "x": 0.24,
+       "y": 0.9,
+       "s": 1.0
+      }
+     ],
+     "card": {
+      "title": "THEY SENT\nA ROBOT",
+      "sub": "...because of a little noise"
+     }
+    },
+    {
+     "text": "And my father-in-law is watching. He hasn't blinked once.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      },
+      {
+       "id": "me",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Two hours earlier, Marge had taken the whole car apart.",
+     "bg": "workshop",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hold",
+       "item": "wrench"
+      },
+      {
+       "id": "me",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "2 HOURS EARLIER",
+       "word": "Two",
+       "color": "#ffd23f",
+       "size": 100,
+       "y": 400
+      }
+     ]
+    },
+    {
+     "text": "I found nine pens, a fork, and a parking ticket from twenty nineteen.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "hold",
+       "item": "paper"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "solange"
+    },
+    {
+     "text": "But no noise. So I called Doug, my best friend.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.3,
+       1.38
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "hold",
+       "item": "phone"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me"
+    },
+    {
+     "text": "Tick? What tick? I don't know any tick.",
+     "bg": "den",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "hold",
+       "item": "phone",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "pacheco"
+    },
+    {
+     "text": "Remember that face. We'll come back to it.",
+     "bg": "den",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.6,
+       1.68
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.54,
+       0.52
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.35,
+     "speaker": "narr"
+    },
+    {
+     "text": "Quarter to three. I parked at my father-in-law's house, and turned off the car.",
+     "bg": "street",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.62,
+       "y": 0.84,
+       "s": 0.85
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "2:45 PM",
+       "word": "Quarter",
+       "color": "#ffd23f",
+       "size": 140,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "A kid stopped next to it. He put his ear on the door.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.15,
+       1.23
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "gui",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 0.85,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down",
+       "enter": "left"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.66,
+       "y": 0.84,
+       "s": 0.85
+      }
+     ]
+    },
+    {
+     "text": "Mister. Your car is counting.",
+     "bg": "street",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.45,
+       1.53
+      ],
+      "x": [
+       0.42,
+       0.42
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "gui",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "gui",
+     "fx": [
+      {
+       "type": "label",
+       "text": "TICK TICK",
+       "word": "car",
+       "color": "#5ee0ff",
+       "size": 130,
+       "sfx": "tick",
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "In five minutes, there was tape on the street. In ten, there was no street.",
+     "bg": "closedstreet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.3,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.66,
+       "y": 0.86,
+       "s": 0.8
+      }
+     ]
+    },
+    {
+     "text": "They moved forty people out. And an entire birthday party, cake and all.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.03,
+       1.11
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.18,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "sad",
+       "pose": "down"
+      },
+      {
+       "id": "gui",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      },
+      {
+       "id": "v2",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "cake",
+       "x": 0.5,
+       "y": 0.955,
+       "s": 0.8
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "40 PEOPLE",
+       "word": "forty",
+       "color": "#ff5a5a",
+       "size": 120,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Who owns this vehicle?",
+     "bg": "closedstreet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "tenente",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "tenente"
+    },
+    {
+     "text": "Forty people pointed at me. The birthday boy used both hands.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.03,
+       1.11
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "v1",
+       "x": 0.16,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      },
+      {
+       "id": "gui",
+       "x": 0.42,
+       "y": 0.9,
+       "s": 0.9,
+       "face": "right",
+       "expr": "angry",
+       "pose": "point"
+      },
+      {
+       "id": "me",
+       "x": 0.82,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr"
+    },
+    {
+     "text": "Then my father-in-law raised his hand. His eyes were closed. He was listening.",
+     "bg": "closedstreet",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "fx": [
+      {
+       "type": "label",
+       "text": "TICK TICK",
+       "word": "listening",
+       "color": "#5ee0ff",
+       "size": 130,
+       "sfx": "tick",
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "That tick... I know that tick.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.55,
+       1.63
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "arlindo"
+    },
+    {
+     "text": "Three o'clock sharp. The robot popped the trunk. The whole street ducked.",
+     "bg": "closedstreet",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.66,
+       0.64
+      ]
+     },
+     "chars": [],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.64,
+       "y": 0.84,
+       "s": 0.85,
+       "open": true
+      },
+      {
+       "type": "robot",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "3:00 PM",
+       "word": "Three",
+       "color": "#ff5a5a",
+       "size": 150,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "And from inside, somebody screamed.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.1,
+       1.18
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "tenente",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.74,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "up",
+       "sweat": true
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "narr"
+    },
+    {
+     "text": "Cuckoo!",
+     "bg": "trunk",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.12,
+       1.2
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.5,
+       0.48
+      ]
+     },
+     "chars": [],
+     "pause": 2.0,
+     "speaker": "bird",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.38,
+       "y": 0.595,
+       "s": 0.95,
+       "out": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CUCKOO!",
+       "word": "Cuckoo!",
+       "color": "#ffd23f",
+       "size": 170,
+       "sfx": "cuckoo",
+       "y": 360
+      }
+     ]
+    },
+    {
+     "text": "Yep. A cuckoo clock. And I knew exactly who had made it. Part three, tomorrow.",
+     "bg": "trunk",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.95,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.34,
+       "y": 0.595,
+       "s": 0.9,
+       "out": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "PART 3 →",
+       "word": "three",
+       "color": "#ffd23f",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Subscribe, or the robot opens your trunk next.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "tenente",
+       "x": 0.34,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "tenente",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SUBSCRIBE",
+       "word": "Subscribe",
+       "color": "#ff5a5a",
+       "size": 130,
+       "y": 410
+      }
+     ],
+     "props": [
+      {
+       "type": "robot",
+       "x": 0.76,
+       "y": 0.9,
+       "s": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "scenes": [
+    {
+     "text": "This is me, apologizing to a wooden bird. In front of forty people.",
+     "bg": "trunk",
+     "trans": "fade",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.76,
+       "y": 0.95,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.34,
+       "y": 0.595,
+       "s": 0.9,
+       "out": true
+      }
+     ],
+     "card": {
+      "title": "SORRY,\nLITTLE BIRD",
+      "sub": "...this one's on me"
+     }
+    },
+    {
+     "text": "Because my father-in-law made that clock. By hand. It was our wedding gift.",
+     "bg": "den",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "open"
+      },
+      {
+       "id": "me",
+       "x": 0.8,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.53,
+       "y": 0.52,
+       "s": 0.9
+      }
+     ]
+    },
+    {
+     "text": "Eight months of work. And it's the ugliest thing I have ever seen.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.75,
+       1.83
+      ],
+      "x": [
+       0.53,
+       0.53
+      ],
+      "y": [
+       0.43,
+       0.41
+      ]
+     },
+     "chars": [],
+     "pause": 0.35,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.53,
+       "y": 0.52,
+       "s": 0.9,
+       "out": true
+      }
+     ]
+    },
+    {
+     "text": "It sings every hour. Three in the morning, too.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "shock",
+       "pose": "down"
+      },
+      {
+       "id": "taina",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.53,
+       "y": 0.52,
+       "s": 0.9,
+       "out": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CUCKOO!",
+       "word": "Three",
+       "color": "#ffd23f",
+       "size": 100,
+       "y": 265,
+       "sfx": "cuckoo"
+      }
+     ]
+    },
+    {
+     "text": "On the third night, I called Doug.",
+     "bg": "den",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hips",
+       "enter": "left"
+      },
+      {
+       "id": "me",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night"
+    },
+    {
+     "text": "Make it disappear. But with love.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me",
+     "mood": "night"
+    },
+    {
+     "text": "Leave it to me. Nobody will ever find it.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "pacheco",
+     "mood": "night"
+    },
+    {
+     "text": "But Doug is lazy. And he had my car keys.",
+     "bg": "trunk",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "pacheco",
+       "x": 0.78,
+       "y": 0.95,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.34,
+       "y": 0.595,
+       "s": 0.9
+      }
+     ]
+    },
+    {
+     "text": "Six months. That bird sang over four thousand times inside my car.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "up"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 10
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "4,000+ TIMES",
+       "word": "four",
+       "color": "#ff5a5a",
+       "size": 110,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "text": "I never heard it. The radio was loud.",
+     "bg": "carin",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.66,
+       0.66
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.71,
+       "y": 0.82,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.45,
+     "speaker": "me",
+     "props": [
+      {
+       "type": "dash",
+       "x": 0.5,
+       "y": 0.86,
+       "s": 1.2,
+       "vol": 10
+      }
+     ]
+    },
+    {
+     "text": "You told me it was at the repair shop.",
+     "bg": "closedstreet",
+     "trans": "flash",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "arlindo"
+    },
+    {
+     "text": "The whole street was waiting. Even the robot looked at me.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.62,
+       0.6
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.72,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "shock",
+       "pose": "down",
+       "sweat": true
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "robot",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "text": "Mister Barlow... it's ugly. And I was too ashamed to tell you.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "sad",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "me"
+    },
+    {
+     "text": "Ugly? It's hideous. And that's number two. The first one was for my house.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "arlindo",
+     "fx": [
+      {
+       "type": "label",
+       "text": "THE FIRST ONE?!",
+       "word": "first",
+       "color": "#ffd23f",
+       "size": 110,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "My wife said she sent it to the repair shop.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.5,
+       1.58
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.56,
+       0.54
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "normal",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "arlindo"
+    },
+    {
+     "text": "Wait. Why do you want a new car?",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.55,
+       0.55
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.55,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "wide",
+       "pose": "point"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "me"
+    },
+    {
+     "text": "Because mine has this little tick.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.55,
+       1.63
+      ],
+      "x": [
+       0.45,
+       0.45
+      ],
+      "y": [
+       0.55,
+       0.53
+      ]
+     },
+     "chars": [
+      {
+       "id": "arlindo",
+       "x": 0.45,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "arlindo",
+     "fx": [
+      {
+       "type": "label",
+       "text": "TICK TICK",
+       "word": "tick",
+       "color": "#5ee0ff",
+       "size": 130,
+       "sfx": "tick",
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "The robot opened trunk number two.",
+     "bg": "closedstreet",
+     "trans": "whip",
+     "cam": {
+      "z": [
+       1.08,
+       1.16
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.66,
+       0.64
+      ]
+     },
+     "chars": [],
+     "pause": 1.3,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "car",
+       "x": 0.64,
+       "y": 0.84,
+       "s": 0.85,
+       "open": true,
+       "color": "#7fb3a2"
+      },
+      {
+       "type": "robot",
+       "x": 0.2,
+       "y": 0.9,
+       "s": 1.0
+      },
+      {
+       "type": "clock",
+       "x": 0.44,
+       "y": 0.665,
+       "s": 0.42,
+       "out": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "text": "CUCKOO!",
+       "word": "two",
+       "color": "#ffd23f",
+       "size": 150,
+       "y": 410,
+       "sfx": "cuckoo"
+      }
+     ]
+    },
+    {
+     "text": "Does anyone else in this family own a car?",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.4,
+       1.48
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "tenente",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "angry",
+       "pose": "face"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "tenente"
+    },
+    {
+     "text": "Nobody sold anything. Both cars were fine. And I bought another cake.",
+     "bg": "closedstreet",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.05,
+       1.13
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "gui",
+       "x": 0.26,
+       "y": 0.9,
+       "s": 0.95,
+       "face": "right",
+       "expr": "happy",
+       "pose": "up"
+      },
+      {
+       "id": "me",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "happy",
+       "pose": "open"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "props": [
+      {
+       "type": "cake",
+       "x": 0.5,
+       "y": 0.93,
+       "s": 0.9
+      }
+     ]
+    },
+    {
+     "text": "The clock is back on the wall. Last night, at three, it sang. And Tess just looked at me.",
+     "bg": "den",
+     "trans": "zoom",
+     "cam": {
+      "z": [
+       1.06,
+       1.14
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.28,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "wide",
+       "pose": "down"
+      },
+      {
+       "id": "taina",
+       "x": 0.78,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "left",
+       "expr": "angry",
+       "pose": "hips"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "narr",
+     "mood": "night",
+     "props": [
+      {
+       "type": "clock",
+       "x": 0.53,
+       "y": 0.52,
+       "s": 0.9,
+       "out": true
+      }
+     ]
+    },
+    {
+     "text": "So I did what any responsible adult would do. I turned up the radio.",
+     "bg": "den",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.35,
+       1.43
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "me",
+       "x": 0.5,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "smug",
+       "pose": "hold",
+       "item": "remote"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "me",
+     "mood": "night",
+     "fx": [
+      {
+       "type": "label",
+       "text": "VOLUME 10",
+       "word": "radio",
+       "color": "#7CFC8A",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    },
+    {
+     "text": "Subscribe for the next story. And go check your trunk.",
+     "bg": "workshop",
+     "trans": "cut",
+     "cam": {
+      "z": [
+       1.02,
+       1.1
+      ],
+      "x": [
+       0.5,
+       0.5
+      ],
+      "y": [
+       0.58,
+       0.5599999999999999
+      ]
+     },
+     "chars": [
+      {
+       "id": "solange",
+       "x": 0.36,
+       "y": 0.9,
+       "s": 1.0,
+       "face": "right",
+       "expr": "happy",
+       "pose": "hold",
+       "item": "wrench"
+      }
+     ],
+     "pause": 0.22,
+     "speaker": "solange",
+     "fx": [
+      {
+       "type": "label",
+       "text": "SUBSCRIBE",
+       "word": "Subscribe",
+       "color": "#ff5a5a",
+       "size": 130,
+       "y": 410
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

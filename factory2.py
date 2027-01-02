@@ -301,6 +301,13 @@ def draw_item(d, item, hx, hy, u, t, anim):
         for px_, py_, r_ in ((22, -38, 24), (-8, -70, 10), (12, -84, 11), (34, -84, 11), (54, -68, 10)):
             d.ellipse([hx + (px_ - r_) * u, hy + (py_ - r_) * u, hx + (px_ + r_) * u, hy + (py_ + r_) * u], fill=(255, 244, 226))
         return (hx + 20 * u, hy - 138 * u)
+    if item == "wrench":       # open-end wrench held upright
+        c_ = (168, 176, 190)
+        d.line([hx, hy + 60 * u, hx, hy - 110 * u], fill=shade(c_, 0.6), width=int(30 * u))
+        d.line([hx, hy + 60 * u, hx, hy - 110 * u], fill=c_, width=int(21 * u))
+        d.arc([hx - 44 * u, hy - 186 * u, hx + 44 * u, hy - 98 * u], -45, 225, fill=shade(c_, 0.6), width=int(30 * u))
+        d.arc([hx - 41 * u, hy - 183 * u, hx + 41 * u, hy - 101 * u], -42, 222, fill=c_, width=int(22 * u))
+        return (hx, hy - 180 * u)
     if item == "cat":
         draw_cat(d, hx + 10 * u, hy + 50 * u, u * 0.8)
         return (hx + 10 * u, hy - 90 * u)
@@ -569,6 +576,100 @@ def render_prop(p, t, z):
         if p.get("sock", True):
             d.line([(ox + 20 * u, oy - 270 * u), (ox + 20 * u, oy - 200 * u), (ox + 66 * u, oy - 180 * u)], fill=(226, 240, 250), width=int(40 * u), joint="curve")
         d.ellipse([ox + 128 * u, oy - 250 * u, ox + 196 * u, oy - 182 * u], outline=(255, 255, 255), width=int(13 * u))
+    elif typ == "car":           # small hatchback seen from the side, front to the right; "open": trunk lid up
+        c = rgb(p.get("color", "#e9b44c"))
+        o, lw_ = shade(c, 0.6), max(1, int(7 * u))
+        glass = (184, 224, 240)
+        if p.get("open"):
+            d.line([(ox - 300 * u, oy - 470 * u), (ox - 450 * u, oy - 610 * u)], fill=o, width=int(40 * u))
+            d.line([(ox - 300 * u, oy - 470 * u), (ox - 450 * u, oy - 610 * u)], fill=c, width=int(28 * u))
+        cab = [(-370, -280), (-315, -480), (120, -480), (255, -280)]
+        d.polygon([(ox + a * u, oy + b * u) for a, b in cab], fill=c, outline=o, width=lw_)
+        for w_ in ([(-325, -290), (-285, -445), (-110, -445), (-110, -290)], [(-80, -290), (-80, -445), (105, -445), (205, -290)]):
+            d.polygon([(ox + a * u, oy + b * u) for a, b in w_], fill=glass, outline=o, width=lw_)
+        R(-430, -300, 440, -70, 62, c, 7)
+        d.line([ox - 95 * u, oy - 290 * u, ox - 95 * u, oy - 90 * u], fill=o, width=int(5 * u))
+        R(-60, -240, 0, -224, 6, (236, 238, 242), 2)
+        R(-450, -130, -380, -90, 14, (120, 126, 140), 4)
+        R(390, -130, 462, -90, 14, (120, 126, 140), 4)
+        d.ellipse([ox + 380 * u, oy - 240 * u, ox + 436 * u, oy - 176 * u], fill=(255, 244, 190), outline=o, width=int(5 * u))
+        R(-434, -240, -402, -176, 8, (230, 70, 60), 4)
+        for wx in (-255, 265):
+            d.ellipse([ox + (wx - 88) * u, oy - 168 * u, ox + (wx + 88) * u, oy + 8 * u], fill=(46, 46, 54), outline=(26, 26, 32), width=int(6 * u))
+            d.ellipse([ox + (wx - 42) * u, oy - 122 * u, ox + (wx + 42) * u, oy - 38 * u], fill=(214, 218, 226), outline=(130, 134, 146), width=int(5 * u))
+    elif typ == "dash":          # dashboard + steering wheel, drawn in front of the people in "carin"
+        k = (40, 42, 52)
+        d.ellipse([ox + 75 * u, oy - 385 * u, ox + 365 * u, oy - 95 * u], outline=k, width=int(32 * u))
+        d.line([ox + 90 * u, oy - 235 * u, ox + 350 * u, oy - 235 * u], fill=k, width=int(34 * u))
+        R(-484, -215, 484, 256, 54, (92, 98, 118), 8)
+        R(-484, -215, 484, -165, 24, (70, 76, 94), 5)
+        R(-190, -130, 60, 10, 16, (34, 36, 46), 5)
+        R(-168, -108, 38, -52, 8, (110, 235, 150), 2)
+        vol = int(p.get("vol", 2))
+        for b in range(10):
+            on = b < vol
+            hh = (12 + b * 3) * u
+            d.rectangle([ox + (-158 + b * 19) * u, oy - 60 * u - hh, ox + (-146 + b * 19) * u, oy - 60 * u], fill=(20, 90, 50) if on else (88, 200, 128))
+        for bx in (-150, 20):
+            d.ellipse([ox + (bx - 20) * u, oy - 40 * u, ox + (bx + 20) * u, oy], fill=(210, 214, 224), outline=(110, 114, 126), width=int(5 * u))
+        for bx in (-420, 420):
+            d.ellipse([ox + (bx - 42) * u, oy - 130 * u, ox + (bx + 42) * u, oy - 46 * u], fill=(54, 58, 72), outline=(34, 36, 46), width=int(5 * u))
+    elif typ == "clock":         # homemade (ugly) cuckoo clock; "out": the bird is out, "tilt" via rot
+        wood = (164, 104, 58)
+        sw = math.sin(t * math.pi * 2) * 46
+        d.line([ox, oy - 110 * u, ox + sw * u, oy - 6 * u], fill=(120, 84, 40), width=int(9 * u))
+        d.ellipse([ox + (sw - 26) * u, oy - 30 * u, ox + (sw + 26) * u, oy + 22 * u], fill=(240, 196, 70), outline=(160, 120, 30), width=int(5 * u))
+        R(-140, -390, 140, -90, 8, wood, 8)
+        for a, b in ((-118, -130), (112, -118), (-112, -250)):
+            d.ellipse([ox + (a - 24) * u, oy + (b - 15) * u, ox + (a + 24) * u, oy + (b + 15) * u], fill=(96, 160, 84), outline=(54, 100, 50), width=int(4 * u))
+        d.polygon([(ox + a * u, oy + b * u) for a, b in ((-205, -360), (-14, -545), (196, -388), (172, -352), (-14, -486), (-180, -326))],
+                  fill=(196, 72, 62), outline=(120, 36, 34), width=int(7 * u))
+        d.ellipse([ox - 92 * u, oy - 292 * u, ox + 92 * u, oy - 108 * u], fill=(252, 244, 220), outline=(96, 58, 30), width=int(9 * u))
+        for k in range(12):
+            a = k * math.pi / 6
+            d.ellipse([ox + (math.sin(a) * 74 - 5) * u, oy + (-200 - math.cos(a) * 74 - 5) * u, ox + (math.sin(a) * 74 + 5) * u, oy + (-200 - math.cos(a) * 74 + 5) * u], fill=(96, 58, 30))
+        for a, L, w_ in ((math.pi / 2, 44, 12), (0, 66, 9)):
+            d.line([ox, oy - 200 * u, ox + math.sin(a) * L * u, oy - (200 + math.cos(a) * L) * u], fill=(50, 32, 22), width=int(w_ * u))
+        R(-50, -400, 50, -312, 10, (70, 40, 26), 5)
+        if p.get("out"):
+            bx, by = 14 + math.sin(t * 9) * 8, -372
+            pts = [(-6 + q * 5, -350 - q * 3 + (12 if q % 2 else -12)) for q in range(5)]
+            d.line([(ox + a * u, oy + b * u) for a, b in pts], fill=(150, 156, 168), width=int(7 * u))
+            d.ellipse([ox + (bx - 70) * u, oy + (by - 66) * u, ox + (bx + 70) * u, oy + (by + 66) * u], fill=(90, 178, 226), outline=(40, 104, 150), width=int(6 * u))
+            d.polygon([(ox + (bx - 20) * u, oy + (by + 2) * u), (ox + (bx + 26) * u, oy + (by + 2) * u), (ox + (bx + 4) * u, oy + (by + 46) * u)], fill=(250, 170, 50), outline=(180, 110, 20), width=int(4 * u))
+            for sx, px in ((-1, 9), (1, -9)):        # cross-eyed
+                d.ellipse([ox + (bx + sx * 29 - 24) * u, oy + (by - 44) * u, ox + (bx + sx * 29 + 24) * u, oy + (by + 4) * u], fill="white", outline=(40, 60, 80), width=int(4 * u))
+                d.ellipse([ox + (bx + sx * 29 + px - 9) * u, oy + (by - 28) * u, ox + (bx + sx * 29 + px + 9) * u, oy + (by - 10) * u], fill=(30, 26, 30))
+            for q in (-16, 4, 22):
+                d.line([ox + (bx + q * 0.5) * u, oy + (by - 62) * u, ox + (bx + q) * u, oy + (by - 92) * u], fill=(40, 104, 150), width=int(7 * u))
+        else:
+            d.line([ox, oy - 396 * u, ox, oy - 316 * u], fill=(40, 22, 14), width=int(5 * u))
+    elif typ == "robot":         # little tracked police robot with a camera head and a gripper
+        g = (120, 132, 150)
+        R(-150, -90, 150, 0, 44, (52, 56, 68), 7)
+        for k in range(4):
+            d.ellipse([ox + (-128 + k * 68) * u, oy - 70 * u, ox + (-76 + k * 68) * u, oy - 18 * u], fill=(150, 156, 170), outline=(80, 84, 96), width=int(5 * u))
+        R(-120, -180, 110, -84, 16, (240, 176, 50), 7)
+        for k in range(4):
+            d.polygon([(ox + (-100 + k * 52) * u, oy - 112 * u), (ox + (-76 + k * 52) * u, oy - 112 * u), (ox + (-88 + k * 52) * u, oy - 92 * u), (ox + (-112 + k * 52) * u, oy - 92 * u)], fill=(44, 46, 56))
+        d.line([ox - 40 * u, oy - 180 * u, ox - 40 * u, oy - 300 * u], fill=g, width=int(20 * u))
+        nod = math.sin(t * 2.4) * 8
+        R(-110, -390 + nod, 40, -290 + nod, 24, (226, 230, 238), 7)
+        d.ellipse([ox - 72 * u, oy + (-376 + nod) * u, ox + 0 * u, oy + (-304 + nod) * u], fill=(40, 44, 56), outline=(100, 106, 120), width=int(5 * u))
+        d.ellipse([ox - 50 * u, oy + (-358 + nod) * u, ox - 24 * u, oy + (-332 + nod) * u], fill=(110, 220, 255))
+        sw = math.sin(t * 3) * 14
+        d.line([(ox + 60 * u, oy - 170 * u), (ox + 120 * u, oy - 290 * u), (ox + 220 * u, oy + (-250 + sw) * u)], fill=g, width=int(20 * u), joint="curve")
+        for q in (-1, 1):
+            d.line([(ox + 216 * u, oy + (-250 + sw) * u), (ox + 256 * u, oy + (-250 + sw + q * 34) * u), (ox + 290 * u, oy + (-250 + sw + q * 14) * u)], fill=(70, 76, 90), width=int(13 * u), joint="curve")
+    elif typ == "cake":          # birthday cake with candles
+        R(-170, -14, 170, 12, 10, (240, 242, 246), 5)
+        R(-140, -150, 140, -12, 18, (255, 170, 196), 6)
+        R(-140, -160, 140, -104, 22, (255, 248, 240), 5)
+        for k in range(5):
+            bx = -96 + k * 48
+            R(bx - 7, -218, bx + 7, -156, 4, [(110, 190, 240), (250, 210, 80)][k % 2], 3)
+            fl = math.sin(t * 11 + k) * 4
+            d.ellipse([ox + (bx - 9) * u, oy + (-252 + fl) * u, ox + (bx + 9) * u, oy - 216 * u], fill=(255, 176, 50))
     if p.get("rot"):
         img = img.rotate(p["rot"], resample=Image.BICUBIC, center=(ox, oy - 150 * u))
     img = img.reduce(SS)
@@ -1934,6 +2035,106 @@ class BG:
                 self.rr(cx - 56 * q, cy - 20 * q, cx + 56 * q, cy + 6 * q, 6, (236, 226, 214), (190, 180, 170), 4)
 
 
+    def bg_carin(self):            # inside a car, seen from the windshield (add the "dash" prop in front)
+        self.d.rectangle(self.B(0, 0, W, H), fill=(196, 188, 176))
+        self.rr(-60, 250, W + 60, 1010, 90, (150, 142, 132), (116, 108, 100), 8)
+        self.rr(150, 380, 930, 800, 70, (178, 220, 240), (84, 80, 82), 16)       # rear window
+        self.d.rectangle(self.B(180, 690, 900, 785), fill=(140, 196, 116))
+        for x, c, r in ((230, (244, 214, 170), (176, 84, 70)), (460, (200, 222, 236), (84, 100, 136)), (700, (246, 226, 160), (150, 104, 70))):
+            self.rr(x, 590, x + 150, 740, 4, c, shade(c, 0.7), 4)
+            self.poly([(x - 16, 594), (x + 75, 510), (x + 166, 594)], r, shade(r, 0.65), 4)
+        self.poly([(470, 790), (610, 790), (690, 800), (390, 800)], (110, 112, 124))
+        for x0, x1 in ((-90, 100), (980, 1170)):                                 # side windows
+            self.rr(x0, 420, x1, 900, 40, (178, 220, 240), (84, 80, 82), 12)
+        self.rr(380, 170, 700, 262, 30, (84, 86, 98), (54, 56, 66), 6)           # mirror
+        self.rr(402, 190, 678, 244, 20, (176, 204, 220))
+        seat = (176, 92, 74)
+        self.rr(-40, 850, W + 40, 1500, 80, shade(seat, 0.8), shade(seat, 0.55), 8)
+        for x in (290, 790):
+            self.rr(x - 90, 760, x + 90, 900, 40, seat, shade(seat, 0.6), 7)
+            self.rr(x - 200, 890, x + 200, H, 70, seat, shade(seat, 0.6), 8)
+            self.d.line([((x - 90) * K, 960 * K), ((x - 90) * K, H * K)], fill=shade(seat, 0.78), width=int(7 * K))
+            self.d.line([((x + 90) * K, 960 * K), ((x + 90) * K, H * K)], fill=shade(seat, 0.78), width=int(7 * K))
+
+    def bg_workshop(self):         # repair shop: tool board, tires, lift posts, oil cans
+        wall = (214, 222, 214)
+        self.d.rectangle(self.B(0, 0, W, H), fill=wall)
+        self.d.rectangle(self.B(0, 980, W, 1380), fill=(70, 124, 140))
+        self.d.rectangle(self.B(0, 966, W, 990), fill=(250, 206, 80))
+        for x in (140, 660):
+            self.rr(x, 110, x + 300, 146, 10, (255, 255, 236), (180, 190, 184), 4)
+        self.rr(70, 380, 620, 850, 12, (206, 164, 112), (140, 102, 62), 8)       # tool board
+        for i in range(9):
+            for j in range(7):
+                self.ell(104 + i * 58, 416 + j * 62, 112 + i * 58, 424 + j * 62, (160, 120, 76))
+        g, r = (150, 158, 172), (222, 80, 66)
+        for i, h in enumerate((150, 190, 230)):
+            x = 130 + i * 62
+            self.rr(x, 440, x + 20, 440 + h, 6, g, shade(g, 0.6), 4)
+            self.ell(x - 14, 424, x + 34, 472, g, shade(g, 0.6), 4)
+        self.rr(350, 450, 520, 490, 8, g, shade(g, 0.6), 4)                       # hammer
+        self.rr(420, 490, 448, 680, 6, r, shade(r, 0.6), 4)
+        self.rr(540, 440, 572, 560, 10, r, shade(r, 0.6), 4)
+        self.rr(550, 560, 562, 690, 3, g, shade(g, 0.6), 3)
+        self.rr(120, 740, 560, 766, 6, (150, 104, 60))
+        for i, c in enumerate(((60, 130, 200), (250, 206, 80), (222, 80, 66), (90, 170, 110))):
+            self.rr(140 + i * 104, 690, 200 + i * 104, 742, 6, c, shade(c, 0.6), 4)
+        for x in (700, 1000):                                                     # lift
+            self.rr(x, 300, x + 60, 1400, 8, (236, 130, 50), (160, 80, 26), 6)
+        self.rr(690, 270, 1070, 320, 8, (236, 130, 50), (160, 80, 26), 6)
+        for k in range(4):                                                        # tires
+            y = 1390 - k * 78
+            self.rr(776, y - 74, 984, y, 34, (54, 56, 64), (30, 32, 38), 6)
+            self.rr(800, y - 46, 960, y - 30, 6, (84, 88, 98))
+        self.d.rectangle(self.B(0, 1380, W, H), fill=(168, 172, 176))
+        for y in (1480, 1610, 1780):
+            self.d.line([(0, y * K), (W * K, y * K)], fill=(146, 150, 156), width=int(5 * K))
+        for x in range(-300, W + 400, 220):
+            self.d.line([((x * 0.6 + 216) * K, 1380 * K), (x * K, H * K)], fill=(146, 150, 156), width=int(5 * K))
+        self.ell(120, 1560, 420, 1640, (112, 116, 124))                          # oil stain
+        self.ell(330, 1610, 480, 1660, (112, 116, 124))
+
+    def bg_trunk(self):            # the back of the car with the trunk open and the spare wheel out of its place
+        self.bg_street()
+        c = (233, 180, 76)
+        self.poly([(150, 250), (930, 250), (1010, 640), (70, 640)], c, shade(c, 0.6), 9)      # lid
+        self.poly([(250, 310), (830, 310), (880, 540), (200, 540)], (184, 224, 240), shade(c, 0.6), 7)
+        self.rr(40, 620, 1040, 1480, 70, c, shade(c, 0.6), 9)
+        self.rr(130, 660, 950, 1180, 40, (62, 58, 66), (38, 36, 42), 9)
+        self.poly([(150, 1010), (930, 1010), (950, 1170), (130, 1170)], (104, 96, 104))
+        self.ell(620, 860, 930, 1150, (44, 44, 52), (24, 24, 30), 8)             # spare wheel
+        self.ell(706, 940, 846, 1072, (210, 214, 222), (130, 134, 146), 6)
+        for x in (56, 964):
+            self.rr(x, 760, x + 60, 1000, 18, (230, 70, 60), (150, 30, 30), 5)
+        self.rr(20, 1300, 1060, 1440, 40, (120, 126, 140), (80, 84, 98), 7)
+        self.rr(400, 1210, 680, 1288, 10, (250, 250, 246), (90, 94, 108), 6)
+        for x in (110, 810):
+            self.rr(x, 1440, x + 160, 1600, 24, (44, 44, 52), (24, 24, 30), 6)
+
+    def bg_closedstreet(self):     # the same street, closed: police car, cones and tape
+        self.bg_street()
+        b = (236, 240, 246)
+        self.poly([(640, 1130), (720, 1010), (930, 1010), (1010, 1130)], b, (130, 138, 156), 6)
+        self.poly([(672, 1124), (738, 1034), (812, 1034), (812, 1124)], (160, 206, 230))
+        self.poly([(836, 1124), (836, 1034), (914, 1034), (976, 1124)], (160, 206, 230))
+        self.rr(560, 1120, 1100, 1270, 40, b, (130, 138, 156), 6)
+        self.d.rectangle(self.B(566, 1180, 1100, 1220), fill=(44, 76, 160))
+        self.rr(760, 976, 822, 1012, 10, (226, 60, 56), (140, 30, 30), 4)
+        self.rr(826, 976, 888, 1012, 10, (60, 120, 230), (30, 60, 140), 4)
+        for x in (680, 980):
+            self.ell(x - 56, 1214, x + 56, 1326, (46, 46, 54), (26, 26, 32), 5)
+            self.ell(x - 26, 1244, x + 26, 1296, (214, 218, 226))
+        for y, dy in ((1340, 22), (1420, -14)):                                   # tape
+            for i in range(-1, 19):
+                x, q = i * 62, y + dy * i / 9
+                self.poly([(x, q), (x + 62, q + dy / 9), (x + 62, q + 40 + dy / 9), (x, q + 40)], (250, 206, 50))
+                self.poly([(x + 8, q), (x + 34, q), (x + 18, q + 40), (x - 8, q + 40)], (44, 44, 52))
+        for x in (70, 1010):
+            self.poly([(x - 14, 1330), (x + 14, 1330), (x + 56, 1530), (x - 56, 1530)], (244, 110, 50), (170, 66, 20), 5)
+            self.poly([(x - 30, 1410), (x + 30, 1410), (x + 40, 1456), (x - 40, 1456)], (255, 255, 250))
+            self.rr(x - 76, 1520, x + 76, 1548, 8, (220, 90, 36), (150, 56, 16), 4)
+
+
 _bg_cache = {}
 
 
@@ -2332,7 +2533,7 @@ def fx_hearts_or_stars(d, x, y, et, z, kind="stars"):
 
 
 # ---------------------------------------------------------------- scene frame
-OUTDOOR = {"fence", "yard", "street", "sprinklers", "frontdoor", "park", "trashtruck", "wedding"}
+OUTDOOR = {"fence", "yard", "street", "sprinklers", "frontdoor", "park", "trashtruck", "wedding", "trunk", "closedstreet"}
 
 
 def scene_frame(series, timeline, seg_i, st, t, env, fps, first_seen):
@@ -2717,6 +2918,24 @@ def sfx(kind, rng):
             tt = np.arange(m) / SR
             ph = 2 * np.pi * np.cumsum(620 * np.exp(-tt * 7) + 180) / SR
             out[st:st + m] += (np.sin(ph) + 0.6 * np.sin(2 * ph) + 0.35 * np.sin(3 * ph) + 0.25 * rng.standard_normal(m)) * _env(m, 0.006, 0.045)
+        return out * 0.9
+    if kind == "tick":          # four clock ticks
+        n = int(1.9 * SR)
+        out = np.zeros(n)
+        for j in range(4):
+            m, st = int(0.05 * SR), int(j * 0.45 * SR)
+            tt = np.arange(m) / SR
+            out[st:st + m] += (np.sin(2 * np.pi * (2300 if j % 2 else 1800) * tt) + 0.5 * rng.standard_normal(m)) * _env(m, 0.001, 0.009)
+        return out * 1.5
+    if kind == "cuckoo":        # two-note call, three times
+        n = int(2.5 * SR)
+        out = np.zeros(n)
+        for j in range(3):
+            for f_, off, du in ((740, 0.0, 0.2), (587, 0.26, 0.34)):
+                m, st = int(du * SR), int((j * 0.8 + off) * SR)
+                tt = np.arange(m) / SR
+                w_ = np.minimum(1, tt / 0.02) * np.minimum(1, (du - tt) / 0.06)
+                out[st:st + m] += (np.sin(2 * np.pi * f_ * tt) + 0.25 * np.sin(4 * np.pi * f_ * tt)) * w_
         return out * 0.9
     if kind == "ding":
         n = int(0.8 * SR)

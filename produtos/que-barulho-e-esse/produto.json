@@ -1,0 +1,36 @@
+{
+ "nome": "Que Barulho É Esse? O guia do carro pra quem não entende de carro",
+ "nome_curto": "Que Barulho É Esse?",
+ "descricao": "E-book em PDF pra quem dirige e não entende de mecânica: quando parar na hora, como descrever um barulho, dicionário dos barulhos, cheiros e manchas, luzes do painel, superaquecimento, ronda de dez minutos, óleo, pneus, freios, bateria e correias, como escolher oficina, o que perguntar, como comparar orçamento, direitos do consumidor, o que fazer quando o carro para, trocar o pneu e comprar ou vender um usado. Inclui diário do barulho, ficha do carro, histórico de manutenção e cola do porta-luvas pra imprimir. Não substitui o manual do veículo nem o mecânico.",
+ "chamada": "Pra quem ouviu um barulhinho e aumentou o rádio (como o Murilo).",
+ "serie": "Era só um barulhinho",
+ "palavras": [
+  "QUERO"
+ ],
+ "preco": 27.0,
+ "garantia_dias": 7,
+ "formato_busca": [
+  "e-book",
+  "ebook",
+  "livro digital",
+  "digital"
+ ],
+ "categoria_busca": [
+  "automo",
+  "carro",
+  "veículo",
+  "casa",
+  "educacional",
+  "geral",
+  "outros"
+ ],
+ "imagem": "capa_produto.png",
+ "imagem_site": "mockup_3d.png",
+ "arquivo": "ebook.pdf",
+ "arquivo_titulo": "Que Barulho É Esse? (PDF)",
+ "arquivo_descricao": "Guia do carro: barulhos, luzes do painel, manutenção básica, oficina, emergência e fichas pra imprimir.",
+ "mensagem_email": "Oi! Obrigado pela compra 🚗 O seu guia Que Barulho É Esse? está no link de acesso deste e-mail. Comece pela página \"Pare agora se...\" e salve o número do guincho. Depois, imprima a cola do porta-luvas, no fim do guia. Tem um barulho agora? Vá direto pra Parte 1. Se o freio está estranho ou tem luz vermelha acesa, não rode: chame o guincho. Qualquer dúvida sobre o guia, é só responder este e-mail.",
+ "url_venda": "https://britoog.github.io/stickman-factory/produtos/que-barulho-e-esse/",
+ "pagina": "pagina.md",
+ "criado_em": "2027-01-02"
+}

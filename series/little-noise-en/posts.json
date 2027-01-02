@@ -1,0 +1,27 @@
+{
+ "series": "little-noise-en",
+ "lang": "en-us",
+ "targets": [
+  "youtube"
+ ],
+ "parts": {
+  "1": {
+   "youtube": {
+    "title": "My Car Makes A Noise. I Have 4 Minutes. ⏱️ (Part 1)",
+    "text": "Three mechanics. One tiny tick. And the engine is off.\nPart 2 comes out tomorrow. Subscribe!\n#animation #storytime #car #inlaws #funny #shorts"
+   }
+  },
+  "2": {
+   "youtube": {
+    "title": "They Sent A Police Robot To Open My Trunk 🤖 (Part 2)",
+    "text": "Forty neighbors, one birthday cake, and a noise my father-in-law knows.\nPart 3 tomorrow. Subscribe!\n#animation #storytime #car #inlaws #funny #shorts"
+   }
+  },
+  "3": {
+   "youtube": {
+    "title": "I Had To Apologize To A Wooden Bird 🕰️ (Part 3)",
+    "text": "Turns out the ugliest gift in the family has a twin.\nWhat's the worst gift you ever hid? Subscribe for the next story!\n#animation #storytime #car #inlaws #funny #shorts"
+   }
+  }
+ }
+}
