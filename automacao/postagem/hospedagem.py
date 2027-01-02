@@ -55,6 +55,9 @@ def sincronizar(necessarios):
     git("remote", "add", "origin", remoto)
     tem_branch = subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", BRANCH],
                                 cwd=CACHE, capture_output=True).returncode == 0
+    if not tem_branch and git("ls-remote", "origin", f"refs/heads/{BRANCH}").strip():
+        # o branch existe mas o download falhou: seguir daqui apagaria os vídeos que só existem lá
+        raise RuntimeError(f"não consegui baixar o branch {BRANCH}; nada foi alterado, tente de novo")
     if tem_branch:
         git("checkout", "-q", "FETCH_HEAD")
     git("checkout", "-q", "--orphan", "novo")
