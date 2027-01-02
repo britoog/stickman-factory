@@ -1,0 +1,157 @@
+{
+ "title": "O Filho do Porteiro",
+ "lang": "pt-br",
+ "voice": "pm_alex",
+ "speed": 1.05,
+ "pspeed": 1.02,
+ "characters": {
+  "sindico": {
+   "voice": "pm_santa"
+  },
+  "enzo": {
+   "voice": "pm_santa",
+   "pvoice": "cadu"
+  },
+  "dona": {
+   "voice": "pf_dora"
+  }
+ },
+ "personagens": {
+  "davi": "12 year old brazilian boy, dark brown skin, short curly black hair, faded yellow t-shirt",
+  "pai": "tired 45 year old brazilian doorman, dark brown skin, grey mustache, navy blue doorman uniform",
+  "sindico": "arrogant 55 year old rich man, slicked back grey hair, white linen suit",
+  "enzo": "spoiled 12 year old blond boy, red polo shirt",
+  "dona": "elegant 75 year old woman, white hair in a bun, pearl necklace, emerald dress"
+ },
+ "cenas": [
+  {
+   "text": "Riram do filho do porteiro na frente do prédio inteiro.",
+   "move": "in",
+   "prompt": "sad boy with teary eyes and trembling lips, close-up of {davi} looking down, blurred people laughing behind",
+   "luz": "warm evening light",
+   "seed": 31
+  },
+  {
+   "text": "O nome dele é Davi. Doze anos. Ele mora com o pai num quartinho no subsolo do prédio.",
+   "move": "left",
+   "prompt": "single scene, {pai} with his arm around {davi}, both sitting on a small bed in a tiny basement room",
+   "luz": "dim yellow light",
+   "seed": 32
+  },
+  {
+   "text": "O pai, seu Antônio, é porteiro há vinte anos.",
+   "move": "out",
+   "prompt": "exhausted, {pai} sitting at the doorman desk of a luxury building at night",
+   "luz": "cold night light",
+   "seed": 13
+  },
+  {
+   "text": "E todo fim de tarde, o Davi ficava olhando por uma porta de vidro.",
+   "move": "in",
+   "prompt": "longing eyes, {davi} looking through a glass door, his reflection on the glass",
+   "luz": "golden hour light",
+   "seed": 14
+  },
+  {
+   "text": "Do outro lado, tinha um piano de cauda. Que ninguém nunca tocava.",
+   "move": "up",
+   "prompt": "one single black grand piano in the center of an empty luxurious party hall, chandelier",
+   "luz": "golden sunset light through windows",
+   "seed": 35
+  },
+  {
+   "text": "Até que o síndico pegou ele ali.",
+   "move": "in",
+   "prompt": "angry, {sindico} grabbing the shoulder of scared {davi}, looking down at him",
+   "luz": "warm light",
+   "seed": 16
+  },
+  {
+   "text": "Esse piano custou oitenta mil reais. Filho de funcionário não encosta nele.",
+   "speaker": "sindico",
+   "move": "in",
+   "prompt": "furious shouting face, open mouth, clenched teeth, frowning eyebrows, {sindico} pointing finger at camera",
+   "luz": "dramatic side light",
+   "seed": 17
+  },
+  {
+   "text": "O Davi abaixou a cabeça. Mas naquela mesma noite, às três da manhã, alguém tocou aquele piano.",
+   "move": "right",
+   "prompt": "focused, {davi} playing a black grand piano alone in a dark empty hall",
+   "luz": "blue moonlight through tall windows",
+   "seed": 18
+  },
+  {
+   "text": "Ele aprendeu sozinho. Com vídeos, no celular rachado do pai.",
+   "move": "in",
+   "prompt": "amazed, {davi} lying in bed at night watching a cracked smartphone screen",
+   "luz": "phone screen glow on face",
+   "seed": 19
+  },
+  {
+   "text": "Meses depois, chegou a festa de fim de ano do condomínio.",
+   "move": "out",
+   "prompt": "elegant new year party in a luxurious hall, rich guests with champagne, golden decorations",
+   "luz": "warm festive light",
+   "seed": 20
+  },
+  {
+   "text": "E o pianista contratado não apareceu.",
+   "move": "in",
+   "prompt": "panicking and sweating, {sindico} talking on the phone at a party",
+   "luz": "warm festive light",
+   "seed": 21
+  },
+  {
+   "text": "O filho do porteiro acha que sabe tocar!",
+   "speaker": "enzo",
+   "move": "in",
+   "prompt": "mocking smirk, {enzo} pointing and laughing at a party",
+   "luz": "warm festive light",
+   "seed": 22
+  },
+  {
+   "text": "E o salão inteiro riu.",
+   "move": "out",
+   "prompt": "rich party guests laughing and pointing, luxurious hall",
+   "luz": "warm festive light",
+   "seed": 23
+  },
+  {
+   "text": "O Davi olhou pro pai. O pai baixou os olhos. Se o filho errasse, quem perdia o emprego era ele.",
+   "move": "in",
+   "prompt": "worried frowning face, sad eyes, {pai} holding his cap against his chest, party hall background",
+   "luz": "dim warm light",
+   "seed": 24
+  },
+  {
+   "text": "O Davi sentou no piano.",
+   "move": "up",
+   "prompt": "nervous, {davi} sitting at a black grand piano, hands above the keys, spotlight, crowd watching",
+   "luz": "spotlight",
+   "seed": 25
+  },
+  {
+   "text": "Mas, antes da primeira nota, uma senhora se levantou no fundo do salão.",
+   "move": "in",
+   "prompt": "shocked face, mouth open in surprise, {dona} standing up at a party",
+   "luz": "warm festive light",
+   "seed": 26
+  },
+  {
+   "text": "Essa música que você toca de madrugada... Quem te ensinou? Eu nunca mostrei ela pra ninguém.",
+   "speaker": "dona",
+   "move": "in",
+   "prompt": "teary eyes, close-up of {dona}",
+   "luz": "soft warm light",
+   "seed": 27
+  },
+  {
+   "text": "Parte dois amanhã. Segue, pra não perder.",
+   "move": "in",
+   "prompt": "one boy only, surprised open eyes, portrait of {davi} at a black grand piano, spotlight, dark background",
+   "luz": "spotlight",
+   "seed": 57
+  }
+ ]
+}
